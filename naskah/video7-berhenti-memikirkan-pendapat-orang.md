@@ -2,7 +2,7 @@
 
 **Struktur:** Hook (Cato) · Bagian 1 · Bagian 2 · Tujuh cara (I–VII) · Penutup
 **CTA komentar:** "Saya tidak hidup untuk tepuk tangan."
-**Perkiraan:** ±2.700 kata, ±20 menit
+**Perkiraan:** ±2.300 kata, ±19 menit (File 1: 940 · File 2: 636 · File 3: 721 kata)
 
 > Cara pakai: salin hanya teks narasi ke ElevenLabs. Baris dalam kurung siku `[...]` adalah penanda bab untuk saya, jangan ikut disalin.
 
