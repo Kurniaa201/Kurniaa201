@@ -1,0 +1,63 @@
+# Catatan Proyek — Channel YouTube Stoikisme (faceless)
+
+## 1. Tujuan
+Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi tenang, lukisan klasik, subtitle elegan (referensi @BygonePhilosophy). Durasi 15–30 menit.
+
+**Alur kerja setiap video:**
+1. Claude menulis naskah, dibagi per file ✂️ untuk ElevenLabs.
+2. Pemilik channel merekam voiceover di ElevenLabs (2–3 file mp3) lalu mengunggahnya.
+3. Claude: gabung voiceover → transkripsi & koreksi subtitle → susun visual → musik → render MP4 1080p.
+4. Claude membuat thumbnail (5 varian), deskripsi dengan bab, dan tag.
+5. Jika diminta, varian thumbnail dengan teks lain.
+
+## 2. Aturan dan preferensi tetap
+- **Bahasa:** semua dalam bahasa Indonesia. Nama tokoh ejaan Indonesia (Aleksander, Plutarkhos, Pirrus, Athenodoros, dll.).
+- **Visual:** lukisan/patung The Met (Open Access). Ken Burns pelan. Tidak terlalu gelap. Dilarang: telanjang, adegan religius, foto hitam-putih.
+- **Keterbacaan subtitle:** hindari gambar berlatar putih/terang (koin, terakota, patung latar putih). Patung kepala latar gelap aman.
+- **Musik:** orisinal dari kode, tenang (piano/ambient), seed berbeda tiap video.
+- **Subtitle:** satu baris, kata aktif emas, mengikuti audio, koreksi salah dengar (nama, ejaan baku, angka ditulis huruf), kapital di awal kalimat.
+- **Kartu bab:** angka Romawi emas, garis emas, judul putih.
+- **Thumbnail "bar hitam":** bar hitam di atas dengan teks putih serif tebal (2–4 kata); di bawahnya lukisan terang berwarna yang muncul di video. 1280×720 JPG.
+- **Deskripsi:** hook kisah pembuka, ringkasan, ⏱️ BAB, 📚 SUMBER, kredit The Met & musik orisinal, ajakan komentar dengan satu kalimat khas, ajakan subscribe, hashtag. TAG < 500 karakter.
+- **Batas file kirim:** ±400 MiB → kompres CRF 28 / AAC 160k.
+- **Privasi:** jangan kirim data pribadi ke layanan luar.
+
+## 3. Video yang sudah selesai
+
+| # | Judul | Catatan |
+|---|---|---|
+| 1 | Mengapa Orang Baik Sering DIMANFAATKAN, dan Cara Menghentikannya \| Filosofi Stoikisme | |
+| 2 | Cara MEMBALAS Orang yang Menyakiti Anda dengan Elegan \| Stoikisme | Thumbnail bar hitam pertama |
+| 3 | Semakin Anda TIDAK PEDULI, Semakin Anda Dihargai \| Stoikisme | |
+| 4 | Seni BERHENTI BERUSAHA Menyenangkan Semua Orang \| Stoikisme | Thumb "Berhenti Menyenangkan", "Jangan Menyenangkan Semua" |
+| 5 | KENDALIKAN EMOSI ANDA Sebelum Emosi Mengendalikan Anda \| Stoikisme (18:13) | CTA "Saya yang memegang kendali." |
+| 6 | 9 Kebiasaan Orang yang TIDAK BISA Dimanipulasi \| Stoikisme (21:30) | CTA "Pikiran saya milik saya." |
+
+### Detail video 6
+- Naskah ±2.620 kata. Hook: Helvidius Priskus vs Vespasianus. Bagian 1: "dua tali" manipulasi (Epictetus). Bagian 2: Fabricius dan Pirrus. 9 kebiasaan, Penutup.
+- Bab: 00:00 Hook · 02:03 Bagian 1 · 03:56 Bagian 2 · 05:47 I · 07:39 II · 09:28 III · 10:53 IV · 12:47 V · 13:53 VI · 15:28 VII · 16:50 VIII · 18:05 IX · 19:50 Penutup
+- 196 adegan, musik calm seed 83.
+- Thumbnail "Tidak Bisa Dimanipulasi" (dm1–dm5) dan "Jangan Mau Dikendalikan" (jd1–jd5). Gambar Met: 436838, 436178, 436581, 436105, 441768. Rekomendasi A/B: dm1 vs jd1.
+- Teks thumbnail cadangan belum dibuat: "Mereka Tak Bisa Mengendalikanmu".
+
+### Seed musik terpakai
+- Video 6: 83 (seed video lain tidak tercatat — pakai seed baru tiap video).
+
+## 4. Konteks teknis
+- Remotion 4.0.290 + React 18.3.1. Komposisi 1920×1080, 30 fps, membaca `src/timeline.json`.
+- `src/Thumbnail.tsx`: record `BAR` berisi varian `{img, text, pos, scale, origin, size, filter}`, render dengan `--props='{"variant":"dm1"}'`, lalu ffmpeg scale ke 1280×720.
+- Pipeline:
+  1. ffmpeg concat voiceover dengan jeda 0,9 detik.
+  2. Whisper medium (`transcribe.py`) → timestamp per kata.
+  3. `parts-vN.json`: peta koreksi kata, adegan tematik `(waktu, id gambar, c = contain)`, kartu bab, file musik.
+  4. `build_timeline.py parts-vN.json src/timeline-vN.json`.
+  5. Render Remotion CRF 20, lalu kompres versi kirim (≤400 MiB).
+- Musik: `make_music_calm.py <detik> <out.wav> <seed>` (butuh scipy).
+- Pool gambar Met: lukisan Eropa & Yunani-Romawi; filter kecerahan ≥45, saturasi ≥25, rasio aspek ≥0,55; tinjau lewat contact sheet.
+- Loudness akhir ±−17 LUFS.
+
+> Kode pipeline hilang saat container lama direset (1 Des 2026) dan akan dibangun ulang lalu di-commit ke repo ini. File besar (mp3, mp4, gambar) tidak di-commit.
+
+## 5. Hal yang masih terbuka
+- Pecah video2-full / video3-full (±2,2 GB) untuk diunduh — belum diminta (file sudah hilang bersama container lama).
+- Video 7: sedang memilih judul.
