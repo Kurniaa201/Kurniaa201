@@ -28,11 +28,9 @@ const SceneView: React.FC<{ sc: Scene; t: number }> = ({ sc, t }) => {
     <AbsoluteFill style={{ opacity: op }}>
       {sc.fit === "contain" ? (
         <>
-          <Img src={src} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover",
-            filter: "blur(40px) brightness(0.8) saturate(1.15)", transform: "scale(1.15)" }} />
+          <Img src={staticFile(sc.img.replace("img/", "img/blur/"))} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover" }} />
           <AbsoluteFill style={{ transform: tf }}>
-            <Img src={src} style={{ width: "100%", height: "100%", objectFit: "contain",
-              filter: "drop-shadow(0 10px 40px rgba(0,0,0,0.6))" }} />
+            <Img src={src} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
           </AbsoluteFill>
         </>
       ) : (

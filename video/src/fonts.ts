@@ -9,7 +9,7 @@ let loaded = false;
 export const loadFonts = () => {
   if (loaded || typeof document === "undefined") return;
   loaded = true;
-  const h = delayRender("fonts");
+  const h = delayRender("fonts", { timeoutInMilliseconds: 120000 });
   Promise.all(faces.map(([fam, f, w]) => {
     const ff = new FontFace(fam, `url(${staticFile(f)})`, { weight: w });
     return ff.load().then((x) => (document as any).fonts.add(x));

@@ -7,7 +7,17 @@ loadFonts();
 // img: file di public/, pos: object-position, scale/origin: zoom, size: ukuran huruf, filter: CSS filter.
 type V = { img: string; text: string; pos?: string; scale?: number; origin?: string; size?: number; filter?: string; bar?: number };
 export const BAR: Record<string, V> = {
-  a1: { img: "img/437244.jpg", text: "Contoh Judul" },
+  // Video 7 — BERHENTI Memikirkan Pendapat Orang Lain
+  bb1: { img: "img/435691.jpg", text: "Biarkan Mereka Bicara", pos: "center 40%", size: 168 },
+  bm1: { img: "img/435691.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 40%", size: 138 },
+  bb2: { img: "img/438011.jpg", text: "Biarkan Mereka Bicara", pos: "center 30%", size: 168 },
+  bm2: { img: "img/438011.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 30%", size: 138 },
+  bb3: { img: "img/437812.jpg", text: "Biarkan Mereka Bicara", pos: "center 45%", size: 168 },
+  bm3: { img: "img/437812.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 45%", size: 138 },
+  bb4: { img: "img/437588.jpg", text: "Biarkan Mereka Bicara", pos: "center 60%", scale: 1.8, origin: "55% 92%", size: 168 },
+  bm4: { img: "img/437588.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 60%", scale: 1.8, origin: "55% 92%", size: 138 },
+  bb5: { img: "img/437925.jpg", text: "Biarkan Mereka Bicara", pos: "center 35%", size: 168 },
+  bm5: { img: "img/437925.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 35%", size: 138 },
 };
 
 export const Thumbnail: React.FC<{ variant: string }> = ({ variant }) => {
