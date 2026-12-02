@@ -13,6 +13,7 @@ ap.add_argument("timeline"); ap.add_argument("public"); ap.add_argument("out")
 ap.add_argument("--crf", type=int, default=20); ap.add_argument("--preset", default="medium")
 ap.add_argument("--from", dest="t0", type=float, default=0); ap.add_argument("--to", dest="t1", type=float, default=None)
 ap.add_argument("--fonts", default=None)
+ap.add_argument("--subsize", type=int, default=76, help="ukuran huruf subtitle (video 7-8 awal: 64)")
 a = ap.parse_args()
 T = json.load(open(a.timeline)); PUB = a.public
 FPS = T["fps"]; W, H = 1920, 1080; XF = T["xfade"]
@@ -29,7 +30,7 @@ GOLD = "&H006AC4E9&"; WHITE = "&H00FFFFFF&"
 ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
        "[V4+ Styles]",
        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-       "Style: Sub,Cormorant Garamond,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,2,2,40,40,88,1",
+       f"Style: Sub,Cormorant Garamond,{a.subsize},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3.4,2.4,2,40,40,80,1",
        "Style: Num,Cinzel,112,&H006AC4E9,&H006AC4E9,&H00000000,&H80000000,-1,0,0,0,100,100,8,0,1,0,3,5,0,0,0,1",
        "Style: Title,Cormorant Garamond,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,0,3,5,0,0,0,1",
        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
