@@ -1,0 +1,8 @@
+node_modules/
+video/public/img/
+video/public/*.wav
+video/public/*.mp3
+video/out/
+*.mp4
+*.wav
+*.mp3

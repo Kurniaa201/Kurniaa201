@@ -1,0 +1,419 @@
+{
+ "words": "/home/user/work/v7/words.json",
+ "duration": 1116.26,
+ "script": [
+  "../naskah/video7-elevenlabs-1.txt",
+  "../naskah/video7-elevenlabs-2.txt"
+ ],
+ "imgdir": "../video/public/img",
+ "voiceFile": "voice.wav",
+ "musicFile": "music.wav",
+ "musicVolume": 0.16,
+ "seed": 107,
+ "sceneLen": 6.0,
+ "maxChars": 44,
+ "scenes": [
+  {
+   "at": "Roma, sekitar enam puluh lima",
+   "img": 438670
+  },
+  {
+   "at": "Toga putih yang bersih",
+   "img": 441768
+  },
+  {
+   "at": "Lalu lewatlah seorang pria muda",
+   "img": 438644
+  },
+  {
+   "at": "Orang-orang menatapnya",
+   "img": 437812
+  },
+  {
+   "at": "Pria itu bernama Marcus Porcius Cato",
+   "img": 437481
+  },
+  {
+   "at": "Kebanyakan dari kita melakukan yang sebaliknya",
+   "img": 436322
+  },
+  {
+   "at": "Kita menahan pendapat di tengah rapat",
+   "img": 436884
+  },
+  {
+   "at": "Dalam video ini, kita akan belajar",
+   "img": 437468
+  },
+  {
+   "at": "Jawabannya jauh lebih tua dari Roma",
+   "img": 435809
+  },
+  {
+   "at": "Masalahnya, dunia sudah berubah",
+   "img": 435839
+  },
+  {
+   "at": "Marcus Aurelius, kaisar Roma",
+   "img": 435906
+  },
+  {
+   "at": "Coba renungkan kalimat itu",
+   "img": 438011
+  },
+  {
+   "at": "Epictetus, filsuf yang dulunya seorang budak",
+   "img": 437472
+  },
+  {
+   "at": "Reputasi. Apa yang orang lain",
+   "img": 435691
+  },
+  {
+   "at": "Namanya Zeno.",
+   "img": 435673
+  },
+  {
+   "at": "Suatu hari, kapalnya",
+   "img": 435570
+  },
+  {
+   "at": "Dalam sekejap, ia kehilangan",
+   "img": 435908
+  },
+  {
+   "at": "Di Athena yang asing itu",
+   "img": 438949
+  },
+  {
+   "at": "Zeno pun menjadi murid Krates",
+   "img": 437467
+  },
+  {
+   "at": "Maka Krates memberinya sebuah tugas",
+   "img": 438101
+  },
+  {
+   "at": "Orang-orang menoleh.",
+   "img": 437588
+  },
+  {
+   "at": "Bertahun-tahun kemudian, Zeno mendirikan",
+   "img": 437475
+  },
+  {
+   "at": "Para filsuf Stoa suka memakai gambaran",
+   "img": 435858
+  },
+  {
+   "at": "Pendapat orang lain adalah angin itu",
+   "img": 438144
+  },
+  {
+   "at": "Ketika Sokrates dipenjara",
+   "img": 436105
+  },
+  {
+   "at": "Seneca pernah mengutip",
+   "img": 437941
+  },
+  {
+   "at": "Epictetus memberikan sebuah nasihat",
+   "img": 436885
+  },
+  {
+   "at": "Ketika kritik datang",
+   "img": 437895
+  },
+  {
+   "at": "Lalu ia memberikan sebuah perumpamaan",
+   "img": 437043
+  },
+  {
+   "at": "Begitu pula seharusnya kita",
+   "img": 437042
+  },
+  {
+   "at": "Ini sangat relevan hari ini",
+   "img": 437925
+  },
+  {
+   "at": "Epictetus bertanya kepada murid-muridnya",
+   "img": 437585
+  },
+  {
+   "at": "Begitu juga dengan hal lain",
+   "img": 437817
+  },
+  {
+   "at": "Marcus Aurelius adalah orang paling berkuasa",
+   "img": 438645
+  },
+  {
+   "at": "Ia memikirkan istana kaisar-kaisar",
+   "img": 437471
+  },
+  {
+   "at": "Kita membayangkan diri kita berada",
+   "img": 436597
+  },
+  {
+   "at": "Di Athena, ada seorang negarawan",
+   "img": 437039
+  },
+  {
+   "at": "Fokion lalu menoleh",
+   "img": 437219
+  },
+  {
+   "at": "Mari kita kembali kepada Cato muda",
+   "img": 438670
+  },
+  {
+   "at": "Maka berhentilah mencoba",
+   "img": 438951
+  },
+  {
+   "at": "Karena pendapat orang lain akan datang",
+   "img": 438849
+  },
+  {
+   "at": "Jika video ini bermanfaat",
+   "img": 436005
+  }
+ ],
+ "chapters": [
+  {
+   "at": "Mari kita mulai dengan sebuah pertanyaan",
+   "num": "BAGIAN I",
+   "title": "Mengapa Kita Begitu Peduli"
+  },
+  {
+   "at": "Para filsuf Stoa tidak hanya berbicara",
+   "num": "BAGIAN II",
+   "title": "Zeno dan Panci Sup Kacang"
+  },
+  {
+   "at": "Cara pertama.",
+   "num": "I",
+   "title": "Pisahkan Apa yang Milik Anda"
+  },
+  {
+   "at": "Cara kedua.",
+   "num": "II",
+   "title": "Pilih Hakim Anda dengan Cermat"
+  },
+  {
+   "at": "Cara ketiga.",
+   "num": "III",
+   "title": "Saat Dikritik, Cari Kebenarannya"
+  },
+  {
+   "at": "Cara keempat.",
+   "num": "IV",
+   "title": "Berhentilah Tampil, Mulailah Menjadi"
+  },
+  {
+   "at": "Cara kelima.",
+   "num": "V",
+   "title": "Bayarlah Harga dari Pilihan Anda"
+  },
+  {
+   "at": "Cara keenam.",
+   "num": "VI",
+   "title": "Ingat Bahwa Semua Akan Dilupakan"
+  },
+  {
+   "at": "Cara ketujuh.",
+   "num": "VII",
+   "title": "Jadikan Nurani Anda Hakim Terakhir"
+  },
+  {
+   "at": "Mari kita kembali kepada Cato muda",
+   "num": "PENUTUP",
+   "title": "Biarlah Mereka Tidak Mencela Hidupku"
+  }
+ ],
+ "pool": [
+  435570,
+  435599,
+  435615,
+  435626,
+  435646,
+  435647,
+  435673,
+  435684,
+  435691,
+  435707,
+  435708,
+  435749,
+  435750,
+  435809,
+  435839,
+  435842,
+  435843,
+  435858,
+  435862,
+  435868,
+  435870,
+  435872,
+  435879,
+  435905,
+  435906,
+  435908,
+  435979,
+  436005,
+  436012,
+  436062,
+  436064,
+  436080,
+  436081,
+  436084,
+  436085,
+  436086,
+  436105,
+  436120,
+  436223,
+  436322,
+  436329,
+  436441,
+  436448,
+  436454,
+  436489,
+  436535,
+  436556,
+  436557,
+  436558,
+  436559,
+  436597,
+  436598,
+  436599,
+  436600,
+  436601,
+  436647,
+  436648,
+  436704,
+  436774,
+  436826,
+  436827,
+  436830,
+  436831,
+  436832,
+  436849,
+  436863,
+  436884,
+  436885,
+  436904,
+  436927,
+  436947,
+  436969,
+  436974,
+  437039,
+  437040,
+  437041,
+  437042,
+  437043,
+  437079,
+  437094,
+  437097,
+  437099,
+  437102,
+  437103,
+  437159,
+  437161,
+  437179,
+  437191,
+  437192,
+  437219,
+  437299,
+  437300,
+  437301,
+  437304,
+  437313,
+  437314,
+  437426,
+  437430,
+  437431,
+  437433,
+  437436,
+  437460,
+  437461,
+  437467,
+  437468,
+  437471,
+  437472,
+  437474,
+  437475,
+  437481,
+  437514,
+  437515,
+  437517,
+  437547,
+  437548,
+  437549,
+  437585,
+  437586,
+  437588,
+  437589,
+  437590,
+  437636,
+  437643,
+  437656,
+  437658,
+  437659,
+  437680,
+  437682,
+  437683,
+  437760,
+  437779,
+  437812,
+  437817,
+  437836,
+  437852,
+  437860,
+  437895,
+  437925,
+  437935,
+  437941,
+  437953,
+  437968,
+  437987,
+  437998,
+  438011,
+  438015,
+  438023,
+  438030,
+  438100,
+  438101,
+  438102,
+  438106,
+  438116,
+  438117,
+  438129,
+  438130,
+  438144,
+  438374,
+  438375,
+  438380,
+  438449,
+  438510,
+  438551,
+  438618,
+  438634,
+  438641,
+  438644,
+  438645,
+  438670,
+  438677,
+  438738,
+  438849,
+  438949,
+  438951,
+  440727,
+  441768,
+  901617
+ ],
+ "replace": {
+  "berlangganlah": "subscribe"
+ }
+}
