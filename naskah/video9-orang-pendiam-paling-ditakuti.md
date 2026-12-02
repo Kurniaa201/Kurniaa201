@@ -1,15 +1,14 @@
 # Video 9 — Mengapa Orang yang PENDIAM Justru Paling Ditakuti | Stoikisme
 
-**Panjang:** ±2.907 kata, ±25 menit (tempo narasi video 8 ±115 kata/menit)  
-File 1: 6.538 karakter, 948 kata (HOOK s.d. I)  
-File 2: 7.054 karakter, 1.012 kata (II s.d. IV)  
-File 3: 6.651 karakter, 947 kata (V s.d. PENUTUP)  
+**Panjang:** ±2.810 kata, ±24 menit (tempo narasi video 8 ±115 kata/menit)  
+File 1: 9.703 karakter, 1.404 kata (HOOK s.d. pertengahan III, berakhir di kutipan Seneca tentang amarah)  
+File 2: 9.866 karakter, 1.406 kata (lanjutan III mulai "Coba bayangkan situasi ini" s.d. PENUTUP)  
 **Konsep:** gaya "Stoic Core" (lihat `naskah/KONSEP-NASKAH.md`). Hook berisi kejadian sehari-hari (rapat, grup keluarga, tongkrongan, "Kok diam saja?"), CTA subscribe di awal, bagian dasar "mengapa diam terasa kuat", lalu enam alasan. Setiap alasan berisi pertanyaan pembuka, prinsip Stoa, kutipan atau kisah, contoh sehari-hari, analogi, manfaat, latihan, dan kalimat penutup "Jadi, saat…".
 **CTA komentar:** "Saya memilih kata-kata saya."
 
 **Sumber:** Epictetus, *Enchiridion* 33.2 dan 46 · Diogenes Laertius VII.23 (Zeno) · Seneca, *Surat* 3 dan 113.30 · Seneca, *Tentang Amarah* 2.29 dan 3.36 · Plutarkhos, *Tentang Banyak Bicara* 17 (jawaban "Jika") · Marcus Aurelius, *Meditasi* 10.16
 
-> Penanda dalam kurung siku `[...]` hanya untuk saya. Untuk ElevenLabs, pakai file `video9-elevenlabs-*.txt` yang sudah bersih.
+> Penanda dalam kurung siku `[...]` hanya untuk saya. Untuk ElevenLabs, pakai file `video9-elevenlabs-1.txt` dan `video9-elevenlabs-2.txt` yang sudah bersih.
 
 ---
 
@@ -17,7 +16,7 @@ File 3: 6.651 karakter, 947 kata (V s.d. PENUTUP)
 
 Pernahkah Anda berada di sebuah ruangan, di mana semua orang berlomba untuk berbicara? Di rapat kantor, semua orang ingin terdengar paling pintar. Di grup keluarga, semua orang ingin pendapatnya paling benar. Di tongkrongan, semua orang ingin ceritanya paling lucu.
 
-Tetapi ada satu orang yang berbeda. Ia duduk tenang. Ia mendengarkan. Ia jarang menyela. Dan anehnya, ketika akhirnya ia membuka mulut, ruangan itu mendadak hening. Semua orang menoleh. Semua orang mendengarkan.
+Tetapi ada satu orang yang berbeda. Ia duduk tenang. Ia mendengarkan. Dan anehnya, ketika akhirnya ia membuka mulut, ruangan itu mendadak hening. Semua orang menoleh. Semua orang mendengarkan.
 
 Pernahkah Anda bertemu orang seperti itu? Atasan yang tidak pernah membentak, tetapi semua orang segan kepadanya. Seorang ayah yang jarang berbicara, tetapi satu tatapannya sudah cukup membuat anak-anaknya mengerti. Atau teman yang tidak pernah ikut bergosip, dan justru karena itu, tidak ada yang berani bergosip di depannya.
 
@@ -39,7 +38,7 @@ Mari kita mulai.
 
 Sebelum masuk ke enam alasan itu, kita perlu memahami satu hal. Mengapa diam terasa begitu kuat? Dan mengapa kebanyakan dari kita justru takut pada diam?
 
-Sejak kecil, kita belajar bahwa berbicara adalah cara untuk diterima. Anak yang aktif dipuji. Anak yang pendiam ditanya, "Kenapa? Ada masalah?" Di sekolah, keaktifan diukur dari seberapa sering kita mengangkat tangan. Di tempat kerja, orang yang paling banyak bicara sering dianggap paling percaya diri. Perlahan, kita menyimpulkan bahwa diam berarti kalah.
+Sejak kecil, kita belajar bahwa berbicara adalah cara untuk diterima. Anak yang aktif dipuji. Anak yang pendiam ditanya, "Kenapa? Ada masalah?" Di tempat kerja, orang yang paling banyak bicara sering dianggap paling percaya diri. Perlahan, kita menyimpulkan bahwa diam berarti kalah.
 
 Selain itu, otak manusia tidak suka ketidakpastian. Saat seseorang berbicara, kita bisa menilainya. Kita tahu apa yang ia pikirkan, apa yang ia inginkan, dan di mana kelemahannya. Tetapi saat seseorang diam, otak kita kehilangan pegangan. Kita mulai menebak-nebak. Apa yang ia pikirkan? Apakah ia setuju? Apakah ia tahu sesuatu yang tidak aku tahu? Ketidakpastian itulah yang membuat orang lain merasa segan.
 
@@ -63,13 +62,13 @@ Seneca hidup di tengah istana Roma yang penuh intrik, di mana satu kalimat yang 
 
 Coba lihat di kehidupan sehari-hari. Di kantor, ada rekan kerja yang setiap pagi menceritakan semua masalahnya. Pertengkaran dengan pasangan, utang, rencana pindah kerja. Tanpa sadar, ia sudah memberikan peta lengkap tentang dirinya kepada semua orang. Semua orang tahu tombol mana yang harus ditekan untuk membuatnya marah, sedih, atau panik.
 
-Lalu ada rekan kerja lain yang ramah dan sopan, tetapi jarang membicarakan urusan pribadinya. Orang tidak tahu persis apa rencananya. Orang tidak tahu apa yang bisa membuatnya terguncang. Dan karena itu, orang berpikir dua kali sebelum mencoba mempermainkannya.
+Lalu ada rekan kerja lain yang ramah dan sopan, tetapi jarang membicarakan urusan pribadinya. Orang tidak tahu persis apa rencananya. Dan karena itu, orang berpikir dua kali sebelum mencoba mempermainkannya.
 
 Bayangkan dua pemain kartu. Pemain pertama memegang kartunya terbuka, menghadap ke arah lawan. Pemain kedua memegang kartunya rapat di dada. Siapa yang lebih sulit dikalahkan? Orang yang pendiam belum tentu punya kartu yang lebih bagus. Ia hanya tidak memperlihatkannya.
 
 Ketika Anda tidak lagi membuka semua kartu Anda, sesuatu akan berubah. Orang-orang yang suka memanipulasi akan kesulitan menemukan celah. Gosip tentang Anda akan berkurang, karena memang tidak ada bahannya. Dan Anda akan merasa lebih aman di dalam diri sendiri.
 
-Latihannya sederhana. Mulai minggu ini, sebelum menceritakan sesuatu yang pribadi, tanyakan pada diri Anda, "Apakah orang ini perlu tahu? Dan apa yang akan terjadi jika cerita ini sampai ke orang lain?" Jika Anda ragu, simpan dulu. Anda selalu bisa menceritakannya besok. Tetapi kata yang sudah keluar tidak bisa ditarik kembali.
+Latihannya sederhana. Mulai minggu ini, sebelum menceritakan sesuatu yang pribadi, tanyakan pada diri Anda, "Apakah orang ini perlu tahu? Dan apa yang akan terjadi jika cerita ini sampai ke orang lain?" Jika Anda ragu, simpan dulu. Tetapi kata yang sudah keluar tidak bisa ditarik kembali.
 
 Jadi, saat Anda merasa ingin menceritakan segalanya hanya untuk mengisi keheningan, ingatlah pemain kartu yang tenang itu. Anda tidak harus membuka semua kartu Anda untuk diterima.
 
@@ -77,13 +76,13 @@ Jadi, saat Anda merasa ingin menceritakan segalanya hanya untuk mengisi kehening
 
 Alasan kedua. Orang yang pendiam mendengar lebih banyak.
 
-Pernahkah Anda berbicara dengan seseorang yang jelas tidak benar-benar mendengarkan? Ia hanya menunggu Anda selesai, agar bisa menceritakan kisahnya sendiri. Matanya ke mana-mana. Jawabannya tidak nyambung. Dan Anda pulang dengan perasaan bahwa percakapan itu sia-sia.
+Pernahkah Anda berbicara dengan seseorang yang jelas tidak benar-benar mendengarkan? Ia hanya menunggu Anda selesai, agar bisa menceritakan kisahnya sendiri. Jawabannya tidak nyambung. Dan Anda pulang dengan perasaan bahwa percakapan itu sia-sia.
 
 Zeno dari Kition, pendiri sekolah Stoa, pernah menegur seorang pemuda yang terlalu banyak bicara. Menurut kisah yang dicatat oleh Diogenes Laertius, Zeno berkata, "Kita diberi dua telinga dan hanya satu mulut, agar kita lebih banyak mendengar daripada berbicara."
 
 Orang yang terus berbicara hanya mendengar apa yang sudah ia tahu. Orang yang diam mendengar hal-hal baru. Ia mendengar apa yang dikatakan, dan juga apa yang tidak dikatakan. Nada suara yang berubah. Jeda yang terlalu lama. Mata yang menghindar.
 
-Bayangkan sebuah rapat. Dua orang sibuk berdebat dengan suara keras. Sementara itu, satu orang hanya memperhatikan. Ia melihat siapa yang mulai lelah. Ia melihat siapa yang sebenarnya setuju, tetapi gengsi mengakuinya. Ia melihat inti masalah yang terlewat oleh kedua orang itu. Di akhir rapat, ia mengucapkan satu atau dua kalimat yang langsung menyelesaikan perdebatan. Dan semua orang bertanya-tanya, bagaimana ia bisa melihat sesuatu yang tidak mereka lihat?
+Bayangkan sebuah rapat. Dua orang sibuk berdebat dengan suara keras. Sementara itu, satu orang hanya memperhatikan. Ia melihat siapa yang sebenarnya setuju, tetapi gengsi mengakuinya. Ia melihat inti masalah yang terlewat oleh kedua orang itu. Di akhir rapat, ia mengucapkan satu atau dua kalimat yang langsung menyelesaikan perdebatan. Dan semua orang bertanya-tanya, bagaimana ia bisa melihat sesuatu yang tidak mereka lihat?
 
 Jawabannya sederhana. Ia tidak sibuk berbicara. Ia sibuk memperhatikan.
 
@@ -115,7 +114,7 @@ Bayangkan seorang pemancing di tepi kolam. Ia melempar umpan berkali-kali. Tetap
 
 Ketika Anda tidak lagi mudah terpancing, orang-orang di sekitar Anda akan mulai berubah. Para penyindir akan berhenti, karena sindiran mereka tidak menghasilkan apa-apa. Dan orang lain yang melihat ketenangan Anda akan diam-diam menaruh hormat.
 
-Latihannya, gunakan aturan sepuluh detik. Setiap kali Anda merasa terpancing, entah oleh komentar langsung atau oleh pesan di ponsel, tunggu sepuluh detik sebelum menjawab. Tarik napas. Perhatikan panas di dada Anda. Lalu tanyakan, "Apakah jawaban ini akan membuatku bangga besok pagi?"
+Latihannya, gunakan aturan sepuluh detik. Setiap kali Anda merasa terpancing, tunggu sepuluh detik sebelum menjawab. Tarik napas. Perhatikan panas di dada Anda. Lalu tanyakan, "Apakah jawaban ini akan membuatku bangga besok pagi?"
 
 Jadi, saat seseorang mencoba memancing emosi Anda, ingatlah ikan yang bijak itu. Biarkan umpan itu lewat. Ketenangan Anda adalah jawaban yang tidak bisa mereka balas.
 
@@ -123,7 +122,7 @@ Jadi, saat seseorang mencoba memancing emosi Anda, ingatlah ikan yang bijak itu.
 
 Alasan keempat. Kata-kata orang yang pendiam punya bobot.
 
-Pernahkah Anda memperhatikan, ada orang yang berbicara sepanjang hari, tetapi tidak ada yang benar-benar mendengarkannya? Komentarnya ada di setiap topik. Pendapatnya muncul di setiap obrolan. Dan lama-lama, kata-katanya terdengar seperti suara latar, seperti bunyi kipas angin yang tidak lagi kita sadari.
+Pernahkah Anda memperhatikan, ada orang yang berbicara sepanjang hari, tetapi tidak ada yang benar-benar mendengarkannya? Pendapatnya muncul di setiap obrolan. Dan lama-lama, kata-katanya terdengar seperti suara latar, seperti bunyi kipas angin yang tidak lagi kita sadari.
 
 Sebaliknya, ada orang yang jarang berbicara. Tetapi sekali ia berbicara, semua orang berhenti dan mendengarkan. Mengapa? Karena orang sudah tahu, kalau ia sampai membuka mulut, pasti ada sesuatu yang penting.
 
@@ -135,7 +134,7 @@ Di kehidupan sehari-hari, hal ini juga berlaku. Seorang ibu yang setiap hari men
 
 Bayangkan uang. Jika sebuah negara mencetak uang terus-menerus tanpa batas, nilai uang itu akan jatuh. Kata-kata Anda bekerja dengan cara yang sama. Semakin sering Anda mengobralnya, semakin rendah nilainya. Semakin Anda menjaganya, semakin tinggi nilainya.
 
-Ketika Anda mulai menjaga kata-kata Anda, orang-orang akan mulai menunggu apa yang akan Anda katakan. Pendapat Anda akan dicari, bukan dihindari. Dan setiap kalimat Anda akan diingat lebih lama.
+Ketika Anda mulai menjaga kata-kata Anda, orang-orang akan mulai menunggu apa yang akan Anda katakan.
 
 Latihannya, sebelum berbicara di rapat, di grup, atau di tengah obrolan, ajukan tiga pertanyaan kepada diri Anda. Apakah ini benar? Apakah ini perlu? Apakah ini lebih baik daripada diam? Jika jawabannya tidak, simpan kata-kata itu. Anda tidak kehilangan apa pun.
 
@@ -145,7 +144,7 @@ Jadi, saat Anda merasa harus berkomentar tentang segala hal, ingatlah jawaban "J
 
 Alasan kelima. Orang yang pendiam tidak butuh pengakuan.
 
-Pernahkah Anda merasa harus menceritakan setiap pencapaian Anda? Mengunggah setiap keberhasilan. Menyebutkan jabatan Anda di setiap perkenalan. Menceritakan pengorbanan Anda, agar orang tahu betapa keras Anda bekerja. Dan ketika tidak ada yang memuji, Anda merasa kosong, seolah usaha Anda tidak ada artinya.
+Pernahkah Anda merasa harus menceritakan setiap pencapaian Anda? Mengunggah setiap keberhasilan. Menceritakan pengorbanan Anda, agar orang tahu betapa keras Anda bekerja. Dan ketika tidak ada yang memuji, Anda merasa kosong, seolah usaha Anda tidak ada artinya.
 
 Inilah kelemahan yang sering tidak disadari. Orang yang haus pengakuan sangat mudah dikendalikan. Cukup beri ia pujian, dan ia akan melakukan apa saja. Cukup tahan pujian itu, dan ia akan gelisah. Siapa pun yang memegang pujian, memegang kendali atas dirinya.
 
@@ -167,17 +166,17 @@ Alasan keenam, dan inilah yang paling dalam. Orang yang pendiam telah menguasai 
 
 Pernahkah Anda bertanya-tanya, mengapa kelima alasan tadi bisa terjadi? Jawabannya adalah satu hal yang sama. Mereka sudah menguasai diri mereka sendiri.
 
-Banyak orang mengira bahwa kekuatan adalah kemampuan untuk mengendalikan orang lain. Memerintah, menekan, berbicara paling keras. Tetapi Seneca menulis sesuatu yang membalik pandangan itu. "Menguasai diri sendiri adalah kekuasaan yang paling besar."
+Banyak orang mengira bahwa kekuatan adalah kemampuan untuk mengendalikan orang lain. Tetapi Seneca menulis sesuatu yang membalik pandangan itu. "Menguasai diri sendiri adalah kekuasaan yang paling besar."
 
-Coba pikirkan. Orang yang bisa menahan kata-katanya, juga bisa menahan amarahnya. Orang yang bisa menahan amarahnya, juga bisa menahan godaannya. Dan orang yang bisa menahan godaannya, tidak bisa dibeli, tidak bisa disuap, dan tidak bisa dipermainkan. Orang seperti inilah yang paling sulit dihadapi. Bukan karena ia berbahaya, tetapi karena tidak ada satu pun pegangan untuk menggoyahkannya.
+Orang yang bisa menahan kata-katanya, juga bisa menahan amarahnya. Orang yang bisa menahan amarahnya, juga bisa menahan godaannya. Dan orang yang bisa menahan godaannya, tidak bisa dibeli, tidak bisa disuap, dan tidak bisa dipermainkan. Orang seperti inilah yang paling sulit dihadapi. Bukan karena ia berbahaya, tetapi karena tidak ada satu pun pegangan untuk menggoyahkannya.
 
 Lihatlah Marcus Aurelius. Ia adalah kaisar Roma, salah satu orang paling berkuasa di dunia pada zamannya. Tetapi tulisan-tulisannya yang paling terkenal tidak ia tulis untuk diumumkan kepada rakyat. Ia menuliskannya untuk dirinya sendiri, di malam-malam yang sunyi, di perkemahan militer dekat Sungai Donau. Catatan itu kini kita kenal sebagai Meditasi. Di dalamnya, ia tidak memerintah orang lain. Ia memerintah dirinya sendiri. Salah satu kalimatnya berbunyi, "Jangan lagi membuang waktu berdebat tentang seperti apa orang baik itu. Jadilah orang baik."
 
 Di kehidupan sehari-hari, Anda mungkin pernah bertemu orang seperti ini. Seseorang yang menghadapi masalah besar, kehilangan pekerjaan, jatuh sakit, atau dikhianati, tetapi tidak mengeluh ke sana kemari. Ia diam. Ia mencerna. Ia bangkit perlahan. Kekuatannya lahir dari ribuan keputusan kecil untuk menahan diri.
 
-Bayangkan sebuah gunung. Gunung tidak pernah berteriak. Gunung tidak pernah membuktikan apa-apa. Angin datang dan pergi. Hujan datang dan pergi. Orang-orang datang, memotret, lalu pergi. Gunung tetap diam di tempatnya. Dan justru karena diamnya itu, semua orang memandangnya dengan kagum dan segan.
+Bayangkan sebuah gunung. Gunung tidak pernah berteriak. Angin datang dan pergi. Gunung tetap diam di tempatnya. Dan justru karena diamnya itu, semua orang memandangnya dengan kagum dan segan.
 
-Ketika Anda mulai menguasai diri sendiri, Anda tidak lagi perlu menang dalam setiap perdebatan. Anda tidak lagi perlu didengar setiap saat. Anda tidak lagi perlu disetujui semua orang. Dan anehnya, justru saat itulah orang-orang mulai mendengarkan Anda.
+Ketika Anda mulai menguasai diri sendiri, Anda tidak lagi perlu menang dalam setiap perdebatan. Anda tidak lagi perlu disetujui semua orang. Dan anehnya, justru saat itulah orang-orang mulai mendengarkan Anda.
 
 Latihannya, setiap malam sebelum tidur, lakukan apa yang dilakukan Seneca. Ia memeriksa harinya sendiri. Tanyakan tiga hal. Kapan hari ini aku berbicara, padahal seharusnya diam? Kapan aku diam, padahal seharusnya berbicara? Dan apa yang akan aku lakukan dengan lebih baik besok? Tulis jawabannya di sebuah buku kecil. Dalam beberapa minggu, Anda akan melihat perubahan yang nyata.
 
