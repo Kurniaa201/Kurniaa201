@@ -32,13 +32,15 @@ while pos < dur + 2:
     deg = prog[i % len(prog)]; base = root + deg - 12
     chord = [mtof(base + q) for q in qual(deg)]
     L = int(bar * 2 * SR); a = int(pos * SR)
+    if a >= N: break
     p = pad(chord, L + int(2 * SR)); e = min(N, a + len(p)); mix[a:e, 0] += 0.5 * p[:e - a]; mix[a:e, 1] += 0.5 * p[:e - a][::-1][::-1]
     scale = [root + 12 + x for x in (0, 2, 3, 5, 7, 8, 10, 12, 14, 15)]
     for b in range(8):  # melodi piano jarang
         if rng.random() < 0.55:
             n = rng.choice(scale + [root + 12 + q + deg for q in qual(deg)])
-            st = int((pos + b * bar / 4 + rng.uniform(-0.03, 0.03)) * SR)
+            st = int((pos + b * bar / 4 + rng.uniform(-0.03, 0.03)) * SR); st = max(0, st)
             nt = piano(mtof(n)) * rng.uniform(0.18, 0.3); e2 = min(N, st + len(nt))
+            if st >= N: continue
             pan = rng.uniform(0.3, 0.7)
             mix[st:e2, 0] += nt[:e2 - st] * (1 - pan); mix[st:e2, 1] += nt[:e2 - st] * pan
     bn = piano(mtof(base - 12), int(6 * SR)) * 0.25; e3 = min(N, a + len(bn))

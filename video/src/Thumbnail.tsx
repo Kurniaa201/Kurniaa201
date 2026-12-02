@@ -7,6 +7,17 @@ loadFonts();
 // img: file di public/, pos: object-position, scale/origin: zoom, size: ukuran huruf, filter: CSS filter.
 type V = { img: string; text: string; pos?: string; scale?: number; origin?: string; size?: number; filter?: string; bar?: number };
 export const BAR: Record<string, V> = {
+  // Video 8 — 5 Cara Bersikap Saat Anda DIREMEHKAN
+  sd1: { img: "img/435868.jpg", text: "Saat Anda Diremehkan", pos: "center 35%", size: 168 },
+  tj1: { img: "img/435868.jpg", text: "Tenang Itu Jawaban", pos: "center 35%", size: 176 },
+  sd2: { img: "img/437887.jpg", text: "Saat Anda Diremehkan", pos: "center 25%", size: 168 },
+  tj2: { img: "img/437887.jpg", text: "Tenang Itu Jawaban", pos: "center 25%", size: 176 },
+  sd3: { img: "img/435981.jpg", text: "Saat Anda Diremehkan", pos: "center 8%", size: 168 },
+  tj3: { img: "img/435981.jpg", text: "Tenang Itu Jawaban", pos: "center 8%", size: 176 },
+  sd4: { img: "img/437817.jpg", text: "Saat Anda Diremehkan", pos: "center 55%", size: 168 },
+  tj4: { img: "img/437817.jpg", text: "Tenang Itu Jawaban", pos: "center 55%", size: 176 },
+  sd5: { img: "img/436884.jpg", text: "Saat Anda Diremehkan", pos: "center 40%", size: 168 },
+  tj5: { img: "img/436884.jpg", text: "Tenang Itu Jawaban", pos: "center 40%", size: 176 },
   // Video 7 — BERHENTI Memikirkan Pendapat Orang Lain
   bb1: { img: "img/435691.jpg", text: "Biarkan Mereka Bicara", pos: "center 40%", size: 168 },
   bm1: { img: "img/435691.jpg", text: "Berhenti Memikirkan Mereka", pos: "center 40%", size: 138 },

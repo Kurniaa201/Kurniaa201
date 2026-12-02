@@ -1,0 +1,456 @@
+{
+ "words": "/home/user/work/v8/words.json",
+ "duration": 1879.72,
+ "script": [
+  "../naskah/video8-elevenlabs-1.txt",
+  "../naskah/video8-elevenlabs-2.txt",
+  "../naskah/video8-elevenlabs-3.txt"
+ ],
+ "imgdir": "../video/public/img",
+ "voiceFile": "voice.wav",
+ "musicFile": "music.wav",
+ "musicVolume": 0.16,
+ "seed": 211,
+ "sceneLen": 7.8,
+ "maxChars": 44,
+ "replace": {},
+ "scenes": [
+  {
+   "at": "Pernahkah Anda merasa diremehkan, padahal",
+   "img": 438123
+  },
+  {
+   "at": "Pernahkah Anda menyampaikan sebuah ide",
+   "img": 435868
+  },
+  {
+   "at": "Pernahkah Anda duduk di acara keluarga",
+   "img": 437817
+  },
+  {
+   "at": "Atau pernahkah Anda bercerita tentang mimpi",
+   "img": 435691
+  },
+  {
+   "at": "Atau mungkin sesuatu yang lebih halus",
+   "img": 436322
+  },
+  {
+   "at": "Anda tersenyum. Anda pura-pura",
+   "img": 435981
+  },
+  {
+   "at": "Tetapi bagaimana jika saya katakan",
+   "img": 437191
+  },
+  {
+   "at": "Dua ribu tahun yang lalu, para filsuf Stoa",
+   "img": 437475
+  },
+  {
+   "at": "Sebelum kita mulai, jangan lupa",
+   "img": 436455
+  },
+  {
+   "at": "Jawabannya dimulai sejak kita masih kecil",
+   "img": 436821
+  },
+  {
+   "at": "Lalu kita dewasa.",
+   "img": 435839
+  },
+  {
+   "at": "Seneca, filsuf Stoa dari Roma, menulis",
+   "img": 438670
+  },
+  {
+   "at": "Bayangkan sebuah goresan kecil",
+   "img": 435979
+  },
+  {
+   "at": "Dan di zaman sekarang, goresan itu",
+   "img": 437588
+  },
+  {
+   "at": "Pernahkah Anda merasa darah naik",
+   "img": 436006
+  },
+  {
+   "at": "Misalnya, Anda sedang rapat",
+   "img": 436884
+  },
+  {
+   "at": "Seneca menceritakan sebuah kisah tentang Cato",
+   "img": 437481
+  },
+  {
+   "at": "Bayangkan sebuah danau yang tenang",
+   "img": 437941
+  },
+  {
+   "at": "Atau bayangkan situasi di rumah",
+   "img": 437636
+  },
+  {
+   "at": "Kembali ke acara keluarga tadi",
+   "img": 437779
+  },
+  {
+   "at": "Atau di tempat kerja.",
+   "img": 437755
+  },
+  {
+   "at": "Pikirkan matahari.",
+   "img": 436827
+  },
+  {
+   "at": "Epictetus juga memberikan nasihat",
+   "img": 437472
+  },
+  {
+   "at": "Ingat teman yang tertawa",
+   "img": 437812
+  },
+  {
+   "at": "Bayangkan seseorang yang memakai kacamata",
+   "img": 439333
+  },
+  {
+   "at": "Hal yang sama berlaku di media sosial",
+   "img": 436904
+  },
+  {
+   "at": "Marcus Aurelius, orang paling berkuasa",
+   "img": 438644
+  },
+  {
+   "at": "Marcus Aurelius juga mengajarkan",
+   "img": 435906
+  },
+  {
+   "at": "Di Athena, ada seorang penulis komedi",
+   "img": 437925
+  },
+  {
+   "at": "Ketenangan tidak hanya terdengar",
+   "img": 437887
+  },
+  {
+   "at": "Kadang, ketenangan juga bisa disertai",
+   "img": 438949
+  },
+  {
+   "at": "Bayangkan sebuah anak panah",
+   "img": 436086
+  },
+  {
+   "at": "Siapkan satu atau dua kalimat",
+   "img": 436965
+  },
+  {
+   "at": "Pikirkan sebatang pohon.",
+   "img": 437514
+  },
+  {
+   "at": "Ingat Kleanthes, murid Stoa",
+   "img": 437041
+  },
+  {
+   "at": "Kleanthes tidak membantah.",
+   "img": 437468
+  },
+  {
+   "at": "Bayangkan diri Anda setahun dari sekarang",
+   "img": 440729
+  },
+  {
+   "at": "Ada satu kebiasaan dari Seneca",
+   "img": 438951
+  },
+  {
+   "at": "Kita sudah membahas lima cara",
+   "img": 436005
+  },
+  {
+   "at": "Mulai hari ini, cobalah satu perubahan",
+   "img": 436832
+  },
+  {
+   "at": "Jadi, lain kali Anda duduk di acara keluarga",
+   "img": 437161
+  },
+  {
+   "at": "Jika video ini bermanfaat bagi Anda",
+   "img": 438849
+  }
+ ],
+ "chapters": [
+  {
+   "at": "Sebelum kita masuk ke lima cara itu",
+   "num": "PENGANTAR",
+   "title": "Mengapa Diremehkan Terasa Menyakitkan"
+  },
+  {
+   "at": "Cara pertama. Kuasai seni",
+   "num": "I",
+   "title": "Kuasai Seni Tidak Bereaksi"
+  },
+  {
+   "at": "Cara kedua. Berhentilah sibuk",
+   "num": "II",
+   "title": "Berhenti Sibuk Membuktikan Diri"
+  },
+  {
+   "at": "Cara ketiga. Pahami",
+   "num": "III",
+   "title": "Pahami dari Mana Peremehan Datang"
+  },
+  {
+   "at": "Cara keempat. Jadikan",
+   "num": "IV",
+   "title": "Jadikan Ketenangan sebagai Jawaban"
+  },
+  {
+   "at": "Cara kelima. Dan inilah",
+   "num": "V",
+   "title": "Biarkan Waktu dan Hasil Berbicara"
+  },
+  {
+   "at": "Kita sudah membahas lima cara",
+   "num": "PENUTUP",
+   "title": "Siapa yang Ingin Aku Jadi?"
+  }
+ ],
+ "pool": [
+  435570,
+  435599,
+  435615,
+  435626,
+  435627,
+  435646,
+  435647,
+  435673,
+  435684,
+  435691,
+  435702,
+  435707,
+  435708,
+  435723,
+  435749,
+  435750,
+  435809,
+  435839,
+  435842,
+  435843,
+  435857,
+  435858,
+  435862,
+  435868,
+  435870,
+  435872,
+  435879,
+  435905,
+  435906,
+  435908,
+  435923,
+  435964,
+  435979,
+  435981,
+  436005,
+  436006,
+  436012,
+  436023,
+  436025,
+  436033,
+  436057,
+  436062,
+  436063,
+  436064,
+  436080,
+  436081,
+  436084,
+  436085,
+  436086,
+  436105,
+  436119,
+  436120,
+  436192,
+  436223,
+  436322,
+  436329,
+  436441,
+  436448,
+  436451,
+  436454,
+  436455,
+  436489,
+  436490,
+  436535,
+  436553,
+  436555,
+  436556,
+  436557,
+  436558,
+  436559,
+  436596,
+  436597,
+  436598,
+  436599,
+  436600,
+  436601,
+  436647,
+  436648,
+  436652,
+  436653,
+  436704,
+  436774,
+  436784,
+  436787,
+  436817,
+  436821,
+  436826,
+  436827,
+  436830,
+  436831,
+  436832,
+  436838,
+  436849,
+  436863,
+  436884,
+  436885,
+  436904,
+  436927,
+  436947,
+  436955,
+  436965,
+  436969,
+  436974,
+  436995,
+  437030,
+  437039,
+  437040,
+  437041,
+  437042,
+  437043,
+  437079,
+  437094,
+  437097,
+  437099,
+  437102,
+  437103,
+  437159,
+  437161,
+  437171,
+  437179,
+  437191,
+  437192,
+  437219,
+  437299,
+  437300,
+  437301,
+  437302,
+  437304,
+  437313,
+  437314,
+  437426,
+  437430,
+  437431,
+  437433,
+  437436,
+  437460,
+  437461,
+  437467,
+  437468,
+  437471,
+  437472,
+  437474,
+  437475,
+  437481,
+  437510,
+  437514,
+  437515,
+  437517,
+  437518,
+  437545,
+  437546,
+  437547,
+  437548,
+  437549,
+  437585,
+  437586,
+  437588,
+  437589,
+  437590,
+  437636,
+  437640,
+  437643,
+  437647,
+  437656,
+  437658,
+  437659,
+  437680,
+  437682,
+  437683,
+  437755,
+  437760,
+  437779,
+  437812,
+  437817,
+  437836,
+  437846,
+  437852,
+  437860,
+  437887,
+  437888,
+  437895,
+  437925,
+  437935,
+  437941,
+  437953,
+  437968,
+  437973,
+  437987,
+  437990,
+  437998,
+  438011,
+  438015,
+  438023,
+  438030,
+  438100,
+  438101,
+  438102,
+  438106,
+  438116,
+  438117,
+  438123,
+  438129,
+  438130,
+  438144,
+  438374,
+  438375,
+  438380,
+  438449,
+  438510,
+  438551,
+  438618,
+  438634,
+  438635,
+  438641,
+  438644,
+  438645,
+  438670,
+  438677,
+  438738,
+  438820,
+  438849,
+  438949,
+  438951,
+  439333,
+  440727,
+  440729,
+  441364,
+  441768,
+  839044,
+  901617
+ ]
+}
