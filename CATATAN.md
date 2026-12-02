@@ -61,3 +61,13 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 ## 5. Hal yang masih terbuka
 - Pecah video2-full / video3-full (±2,2 GB) untuk diunduh — belum diminta (file sudah hilang bersama container lama).
 - Video 7: sedang memilih judul.
+
+## 6. Konsep naskah (mulai video 8)
+Naskah mengikuti gaya lima video referensi channel. Kerangka lengkapnya ada di `naskah/KONSEP-NASKAH.md`:
+- hook "Pernahkah Anda…" berisi kejadian sehari-hari;
+- CTA subscribe di awal;
+- bagian dasar "Mengapa…";
+- poin bernomor, masing-masing berisi pertanyaan pembuka, prinsip Stoa, kutipan atau kisah singkat, contoh sehari-hari, analogi, manfaat, latihan, dan kalimat penutup "Jadi, saat…";
+- penutup berisi rangkuman, pergeseran pertanyaan, CTA komentar, dan terima kasih.
+
+Target panjang: ±125 kata per menit.
