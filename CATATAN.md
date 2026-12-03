@@ -38,6 +38,14 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 | 5 | KENDALIKAN EMOSI ANDA Sebelum Emosi Mengendalikan Anda \| Stoikisme (18:13) | CTA "Saya yang memegang kendali." |
 | 6 | 9 Kebiasaan Orang yang TIDAK BISA Dimanipulasi \| Stoikisme (21:30) | CTA "Pikiran saya milik saya." |
 
+### Detail video 3
+- Thumbnail gaya teks tebal (`out-v3/`, script `projects/thumbs-v3.py`):
+  - Set A "SEMAKIN ANDA / TIDAK PEDULI / SEMAKIN ANDA / DIHARGAI" (tp1–tp5) dan set B "BERHENTI / MENGEJAR / PENGAKUAN" (mp1–mp5).
+  - Gambar: 1 Young Man (Bronzino), 2 Young Man (Cosmè Tura, profil), 3 Self-Portrait (G. H. Harlow), 4 Portrait of a Man (Corneille de Lyon), 5 Portrait of a Man (Quinten Massys).
+  - Konsep: lukisan melebar untuk 1, 3, 5; hitam pekat untuk 2 dan 4.
+  - Daftar gambar video 3 tidak tersimpan, jadi dipilih potret Met yang sesuai tema.
+  - Rekomendasi A/B: tp1 vs mp1.
+
 ### Detail video 4
 - Thumbnail gaya teks tebal (`out-v4/`, script `projects/thumbs-v4.py`):
   - Set A "SENI / BERHENTI BERUSAHA / MENYENANGKAN / SEMUA ORANG" (sb1–sb5) dan set B "ANDA / TIDAK HARUS / DISUKAI" (td1–td5).
