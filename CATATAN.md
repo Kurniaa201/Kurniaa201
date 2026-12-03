@@ -78,6 +78,12 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
   - Daftar gambar video 5 tidak tersimpan, jadi dipilih potret Met yang sesuai tema.
   - Rekomendasi A/B: ke1 vs eb1.
 
+### Detail video 10
+- Judul: Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme (target 25 menit).
+- Naskah `naskah/video10-menjauh-dari-orang-toxic.md`: ±3.157 kata, tujuh tanda kedewasaan, 3 file ElevenLabs.
+- CTA "Saya menjaga ketenangan saya."
+- Status: menunggu mp3 dari ElevenLabs.
+
 ### Detail video 6
 - Naskah ±2.620 kata. Hook: Helvidius Priskus vs Vespasianus. Bagian 1: "dua tali" manipulasi (Epictetus). Bagian 2: Fabricius dan Pirrus. 9 kebiasaan, Penutup.
 - Bab: 00:00 Hook · 02:03 Bagian 1 · 03:56 Bagian 2 · 05:47 I · 07:39 II · 09:28 III · 10:53 IV · 12:47 V · 13:53 VI · 15:28 VII · 16:50 VIII · 18:05 IX · 19:50 Penutup
