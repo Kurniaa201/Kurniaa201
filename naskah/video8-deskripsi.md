@@ -46,5 +46,6 @@ stoikisme, filsafat stoa, diremehkan, cara menghadapi orang yang meremehkan, saa
 ## Thumbnail (gaya teks tebal, lukisan dari video)
 - Set A, "5 CARA / BERSIKAP SAAT ANDA / DIREMEHKAN": cb1 (Bertel Thorvaldsen, Vernet), cb2 (Eugène Murer, Renoir), cb3 (Portrait of a Man, Fra Bartolomeo), cb4 (Seated Peasant, Cézanne), cb5 (Edmond Cavé, Ingres)
 - Set B, "TENANG / ITU / JAWABAN": tj1–tj5, memakai gambar yang sama
+- Konsep per gambar (sama untuk set B/tj): lukisan melebar di belakang teks: cb1, cb3, cb4; latar hitam pekat: cb2, cb5
 - Rekomendasi uji A/B: **cb1 vs tj1**
 - Arsip gaya bar hitam: `out-v8/bar/` (sd1–sd5, tj1–tj5)

@@ -49,5 +49,6 @@ stoikisme, filsafat stoa, berhenti memikirkan pendapat orang lain, pendapat oran
 ## Thumbnail (gaya teks tebal, lukisan dari video)
 - Set A, "BERHENTI / MEMIKIRKAN PENDAPAT / ORANG LAIN": bp1 (Rodolfo Gonzaga, Mantegna), bp2 (Paman Dominique, Cézanne), bp3 (Francesco Sassetti dan putranya, Ghirlandaio), bp4 (The Love Letter, Fragonard), bp5 (Roman Girl at a Fountain, Bonnat)
 - Set B, "BIARKAN / MEREKA / BICARA": bb1–bb5, memakai gambar yang sama
+- Konsep per gambar (sama untuk set B/bb): lukisan melebar di belakang teks: bp2, bp3, bp4, bp5; latar hitam pekat: bp1
 - Rekomendasi uji A/B: **bp2 vs bb2**
 - Arsip gaya bar hitam: `out-v7/bar/` (bb1–bb5, bm1–bm5)

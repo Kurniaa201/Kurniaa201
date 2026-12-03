@@ -46,5 +46,6 @@ stoikisme, filsafat stoa, orang pendiam, kekuatan diam, pendiam tapi disegani, i
 ## Thumbnail (gaya teks tebal, lukisan dari video)
 - Set A, "MENGAPA / ORANG PENDIAM / PALING / DITAKUTI": pk1 (Albert Grenier, Toulouse-Lautrec), pk2 (Portrait of a Man, Ghirlandaio), pk3 (Jean-Baptiste Faure, Manet), pk4 (Portrait of a Man, Rosselli), pk5 (Lukas Spielhausen, Cranach)
 - Set B, "DIAM / ADALAH / KEKUATAN": dk1–dk5, memakai gambar yang sama
+- Konsep per gambar (sama untuk set B/dk): lukisan melebar di belakang teks: pk1, pk3, pk5; latar hitam pekat: pk2, pk4
 - Rekomendasi uji A/B: **pk3 vs dk3**
 - Arsip: `out-v9/bar/` (gaya bar hitam), `out-v9/patung/` (gaya patung)

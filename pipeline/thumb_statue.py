@@ -4,7 +4,8 @@ patung marmer The Met di kanan dengan warna biru dingin + cahaya tepi oranye.
 
 Pakai: python thumb_statue.py cutout.png out.jpg spec.json
   cutout.png : patung tanpa latar (rembg), RGBA
-  spec.json  : {"mode": "painting" (lukisan dari video, input = jpg) atau default patung (input = png tanpa latar),
+  spec.json  : {"mode": "wide" (lukisan berlanjut di belakang teks, bayangan lembut; "pw", "fxpos", "shade") atau
+                "painting" (latar hitam pekat, lukisan di kanan memudar ke hitam) (lukisan dari video, input = jpg) atau default patung (input = png tanpa latar),
                 "focus": [fx, fy], "zoom": 1.0, "lfade": 0.32  (khusus mode lukisan),
                 "lines": [["TEKS","g"|"w"], ...], "scale": 1.0, "cx": 0.70, "top": 0.04, "flip": false,
                 "rim": "right"|"left", "maxsize": 120}
@@ -29,7 +30,35 @@ glow = np.exp(-(((xx - cx) / (0.30 * W)) ** 2 + ((yy - 0.42 * H) / (0.55 * H)) *
 bg += glow[..., None] * np.array([14, 24, 40], np.float32)          # kabut biru tua di belakang patung
 
 sm = lambda e0, e1, v: (lambda q: q * q * (3 - 2 * q))(np.clip((v - e0) / (e1 - e0), 0, 1))
-if S.get("mode") == "painting":
+if S.get("mode") == "wide":
+    # ---------- lukisan lebar: wajah di kanan, lukisan berlanjut di belakang teks dengan bayangan gelap ----------
+    # bukan blur, bukan cermin: bagian kiri lukisan yang asli, hanya digelapkan bertahap.
+    im = Image.open(cut_p).convert("RGB")
+    pw = S.get("pw", 0.86) * W                       # lebar lukisan di bingkai
+    z = pw / im.width
+    iw, ih = int(im.width * z), int(im.height * z)
+    im = im.resize((iw, ih), Image.LANCZOS)
+    fx, fy = S.get("focus", [0.5, 0.33])
+    ox = int(S.get("fxpos", 0.63) * W - fx * iw)      # wajah di posisi x ini
+    if ox + iw < W: ox = W - iw                      # lukisan selalu sampai ke tepi kanan
+    oy = int(np.clip(fy * ih - 0.42 * H, 0, max(ih - H, 0)))
+    canvas = np.zeros((H, W, 3), np.float32)
+    x0 = max(ox, 0); x1 = min(ox + iw, W)
+    crop = np.asarray(im.crop((x0 - ox, oy, x1 - ox, oy + H))).astype(np.float32)
+    canvas[:, x0:x1] = crop[:, :x1 - x0]
+    tone = np.array(S.get("tone", [12, 12, 15]), np.float32)
+    if x0 > 0:                                        # sisa di kiri: tepi lukisan memudar perlahan ke warna gelap (tanpa garis)
+        canvas[:, :x0] = tone
+        fe = min(int(S.get("edgefade", 0.18) * W), x1 - x0)
+        ramp = sm(0.0, 1.0, np.linspace(0, 1, fe, dtype=np.float32))[None, :, None]
+        canvas[:, x0:x0 + fe] = tone * (1 - ramp) + canvas[:, x0:x0 + fe] * ramp
+    canvas = np.clip((canvas - 128) * S.get("contrast", 1.06) + 128 + S.get("bright", 3), 0, 255)
+    gx = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+    dark = S.get("shade", 0.74)                       # kegelapan maks di sisi teks (1 = hitam pekat)
+    sh = dark * (1 - sm(S.get("s0", 0.30), S.get("s1", 0.58), gx))
+    sh = sh + 0.30 * sm(0.78, 1.0, np.linspace(0, 1, H, dtype=np.float32))[:, None]   # sedikit gelap di bawah
+    out = canvas * (1 - np.clip(sh, 0, 0.95)[..., None]) + tone * np.clip(sh, 0, 0.95)[..., None]
+elif S.get("mode") == "painting":
     # ---------- lukisan dari video: menempati sisi kanan, memudar ke hitam di kiri ----------
     im = Image.open(cut_p).convert("RGB")
     rx0 = int(S.get("px", 0.42) * W); rw, rh = W - rx0, H
