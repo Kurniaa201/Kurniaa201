@@ -12,7 +12,15 @@ Diam sering dianggap kelemahan. Tetapi para filsuf Stoa, yaitu Epictetus, Seneca
 Dalam video ini, Anda akan belajar mengapa kita begitu takut pada keheningan, lalu enam alasan mengapa orang yang pendiam justru paling disegani. Setiap alasan disertai contoh sehari-hari dan latihan sederhana yang bisa langsung Anda praktikkan. Anda juga akan mendengar nasihat Zeno tentang dua telinga dan satu mulut, jawaban satu kata orang-orang Sparta kepada Raja Filipus, dan perumpamaan Epictetus tentang domba yang tidak memamerkan rumputnya.
 
 ⏱️ BAB
-{BAB}
+00:00 Pembuka: Kekuatan orang yang jarang bicara
+02:23 Pengantar: Mengapa Diam Terasa Begitu Kuat
+04:29 I. Mereka Tidak Bisa Ditebak
+07:04 II. Mereka Mendengar Lebih Banyak
+09:37 III. Mereka Tidak Mudah Dipancing
+12:31 IV. Kata-Kata Mereka Punya Bobot
+14:49 V. Mereka Tidak Butuh Pengakuan
+17:26 VI. Mereka Menguasai Diri Sendiri
+20:30 Penutup: Apakah Ini Perlu Dikatakan?
 
 📚 SUMBER
 • Epictetus, *Enchiridion*, 33 dan 46
