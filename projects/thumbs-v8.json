@@ -1,0 +1,90 @@
+{
+ "out": "out-v8",
+ "imgdir": "video/public/img",
+ "base": {
+  "mode": "full",
+  "maxsize": 132,
+  "bw": 0.42,
+  "dark": 0.3,
+  "shade": [
+   0.12,
+   0.62
+  ],
+  "at": [
+   0.68,
+   0.42
+  ]
+ },
+ "texts": {
+  "cb": {
+   "lines": [
+    [
+     "5 CARA",
+     "g",
+     150
+    ],
+    [
+     "BERSIKAP SAAT ANDA",
+     "w"
+    ],
+    [
+     "DIREMEHKAN",
+     "g"
+    ]
+   ]
+  },
+  "tj": {
+   "lines": [
+    [
+     "TENANG",
+     "g"
+    ],
+    [
+     "ITU",
+     "w"
+    ],
+    [
+     "JAWABAN",
+     "g"
+    ]
+   ]
+  }
+ },
+ "images": [
+  {
+   "img": 437887,
+   "focus": [
+    0.45,
+    0.22
+   ]
+  },
+  {
+   "img": 438011,
+   "focus": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "img": 435615,
+   "focus": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "img": 437990,
+   "focus": [
+    0.42,
+    0.16
+   ]
+  },
+  {
+   "img": 436704,
+   "focus": [
+    0.42,
+    0.3
+   ]
+  }
+ ]
+}
