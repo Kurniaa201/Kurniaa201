@@ -4,7 +4,7 @@ patung marmer The Met di kanan dengan warna biru dingin + cahaya tepi oranye.
 
 Pakai: python thumb_statue.py cutout.png out.jpg spec.json
   cutout.png : patung tanpa latar (rembg), RGBA
-  spec.json  : {"mode": "painting" (lukisan dari video, input = jpg) atau default patung (input = png tanpa latar),
+  spec.json  : {"mode": "full" (satu lukisan penuh, sisi kiri dibayangi; "at", "dark", "shade") atau "painting" (lukisan dari video, input = jpg) atau default patung (input = png tanpa latar),
                 "focus": [fx, fy], "zoom": 1.0, "lfade": 0.32  (khusus mode lukisan),
                 "lines": [["TEKS","g"|"w"], ...], "scale": 1.0, "cx": 0.70, "top": 0.04, "flip": false,
                 "rim": "right"|"left", "maxsize": 120}
@@ -29,10 +29,82 @@ glow = np.exp(-(((xx - cx) / (0.30 * W)) ** 2 + ((yy - 0.42 * H) / (0.55 * H)) *
 bg += glow[..., None] * np.array([14, 24, 40], np.float32)          # kabut biru tua di belakang patung
 
 sm = lambda e0, e1, v: (lambda q: q * q * (3 - 2 * q))(np.clip((v - e0) / (e1 - e0), 0, 1))
-if S.get("mode") == "painting":
-    # ---------- lukisan dari video: menempati sisi kanan, memudar ke hitam di kiri ----------
+if S.get("mode") == "full":
+    # ---------- satu lukisan utuh; bayangan gelap transparan di sisi kiri (tanpa blur/cermin) ----------
     im = Image.open(cut_p).convert("RGB")
-    rx0 = int(S.get("px", 0.42) * W); rw, rh = W - rx0, H
+    ar = im.width / im.height
+    if ar >= W / H * 0.92:                       # cukup lebar: isi seluruh bingkai
+        z = max(W / im.width, H / im.height) * S.get("zoom", 1.0)
+    else:                                        # potret: tampilkan utuh setinggi bingkai, rata kanan
+        z = H / im.height * S.get("zoom", 1.3)
+    iw, ih = int(im.width * z), int(im.height * z)
+    im = im.resize((iw, ih), Image.LANCZOS)
+    fx, fy = S.get("focus", [0.5, 0.4])
+    out = np.zeros((H, W, 3), np.float32) + np.array(S.get("bgcol", [16, 16, 19]), np.float32)
+    if iw >= W:
+        cx0 = int(np.clip(fx * iw - W / 2, 0, iw - W)); cy0 = int(np.clip(fy * ih - H / 2, 0, ih - H))
+        out[:] = np.asarray(im.crop((cx0, cy0, cx0 + W, cy0 + H))).astype(np.float32)
+    else:
+        cy0 = int(np.clip(fy * ih - H / 2, 0, ih - H))
+        pc = np.asarray(im.crop((0, cy0, iw, cy0 + H))).astype(np.float32)
+        x0 = W - iw - int(S.get("rmargin", 0) * W)
+        # sisi kiri yang kosong diisi warna gelap dari tepi lukisan itu sendiri (bukan blur/cermin)
+        edge = pc[:, :max(4, iw // 40)].mean(axis=(0, 1))
+        out[:, :x0] = edge * S.get("edgek", 0.45)
+        out[:, x0:x0 + iw] = pc
+    out = np.clip((out - 128) * S.get("contrast", 1.05) + 128 + S.get("bright", 0), 0, 255)
+    gx = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+    dark = S.get("dark", 0.80) * (1 - sm(S.get("d0", 0.22), S.get("d1", 0.62), gx))   # bayangan kiri, tidak pekat
+    out = out * (1 - dark[..., None]) + np.array([6, 7, 9], np.float32) * dark[..., None]
+elif S.get("mode") == "full":
+    # ---------- satu lukisan memenuhi seluruh bingkai; sisi kiri diberi bayangan gelap (bukan blur/cermin) ----------
+    im = Image.open(cut_p).convert("RGB")
+    fx, fy = S.get("focus", [0.5, 0.35])           # titik wajah/subjek pada lukisan (0..1)
+    tx_, ty_ = S.get("at", [0.68, 0.42])            # posisi subjek yang diinginkan di thumbnail
+    z = max(W / im.width, H / im.height)
+    z = max(z, tx_ * W / max(fx * im.width, 1), (1 - tx_) * W / max((1 - fx) * im.width, 1)) * S.get("zoom", 1.0)
+    iw, ih = int(im.width * z), int(im.height * z)
+    im = im.resize((iw, ih), Image.LANCZOS)
+    cx0 = int(np.clip(fx * iw - tx_ * W, 0, iw - W)); cy0 = int(np.clip(fy * ih - ty_ * H, 0, ih - H))
+    pc = np.asarray(im.crop((cx0, cy0, cx0 + W, cy0 + H))).astype(np.float32)
+    pc = np.clip((pc - 128) * S.get("contrast", 1.06) + 128 + S.get("bright", 3), 0, 255)
+    g0, g1 = S.get("shade", [0.12, 0.62])          # rentang gradasi bayangan dari kiri
+    dmin = S.get("dark", 0.30)                       # kecerahan tersisa di sisi paling gelap
+    m = dmin + (1 - dmin) * sm(g0, g1, np.linspace(0, 1, W, dtype=np.float32))[None, :]
+    m = m * (1 - 0.30 * sm(0.80, 1.0, np.linspace(0, 1, H, dtype=np.float32))[:, None])
+    out = pc * m[..., None]
+elif S.get("mode") == "wide":
+    # ---------- lukisan lebar: wajah di kanan, lukisan berlanjut di belakang teks dengan bayangan gelap ----------
+    # bukan blur, bukan cermin: bagian kiri lukisan yang asli, hanya digelapkan bertahap.
+    im = Image.open(cut_p).convert("RGB")
+    pw = S.get("pw", 0.86) * W                       # lebar lukisan di bingkai
+    z = pw / im.width
+    iw, ih = int(im.width * z), int(im.height * z)
+    im = im.resize((iw, ih), Image.LANCZOS)
+    fx, fy = S.get("focus", [0.5, 0.33])
+    ox = int(S.get("fxpos", 0.63) * W - fx * iw)      # wajah di posisi x ini
+    if ox + iw < W: ox = W - iw                      # lukisan selalu sampai ke tepi kanan
+    oy = int(np.clip(fy * ih - 0.42 * H, 0, max(ih - H, 0)))
+    canvas = np.zeros((H, W, 3), np.float32)
+    x0 = max(ox, 0); x1 = min(ox + iw, W)
+    crop = np.asarray(im.crop((x0 - ox, oy, x1 - ox, oy + H))).astype(np.float32)
+    canvas[:, x0:x1] = crop[:, :x1 - x0]
+    tone = np.array(S.get("tone", [12, 12, 15]), np.float32)
+    if x0 > 0:                                        # sisa di kiri: tepi lukisan memudar perlahan ke warna gelap (tanpa garis)
+        canvas[:, :x0] = tone
+        fe = min(int(S.get("edgefade", 0.18) * W), x1 - x0)
+        ramp = sm(0.0, 1.0, np.linspace(0, 1, fe, dtype=np.float32))[None, :, None]
+        canvas[:, x0:x0 + fe] = tone * (1 - ramp) + canvas[:, x0:x0 + fe] * ramp
+    canvas = np.clip((canvas - 128) * S.get("contrast", 1.06) + 128 + S.get("bright", 3), 0, 255)
+    gx = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+    dark = S.get("shade", 0.74)                       # kegelapan maks di sisi teks (1 = hitam pekat)
+    sh = dark * (1 - sm(S.get("s0", 0.30), S.get("s1", 0.58), gx))
+    sh = sh + 0.30 * sm(0.78, 1.0, np.linspace(0, 1, H, dtype=np.float32))[:, None]   # sedikit gelap di bawah
+    out = canvas * (1 - np.clip(sh, 0, 0.95)[..., None]) + tone * np.clip(sh, 0, 0.95)[..., None]
+elif S.get("mode") == "painting":
+    # ---------- lukisan dari video: wajah di kanan, bayangan hitam transparan di kiri ----------
+    im = Image.open(cut_p).convert("RGB")
+    rx0 = int(S.get("px", 0.25) * W); rw, rh = W - rx0, H
     z = max(rw / im.width, rh / im.height) * S.get("zoom", 1.0)
     iw, ih = int(im.width * z), int(im.height * z)
     im = im.resize((iw, ih), Image.LANCZOS)
@@ -40,11 +112,29 @@ if S.get("mode") == "painting":
     cx0 = int(np.clip(fx * iw - rw / 2, 0, iw - rw)); cy0 = int(np.clip(fy * ih - rh / 2, 0, ih - rh))
     pc = np.asarray(im.crop((cx0, cy0, cx0 + rw, cy0 + rh))).astype(np.float32)
     pc = np.clip((pc - 128) * S.get("contrast", 1.08) + 128 + S.get("bright", 4), 0, 255)
-    ax = sm(0.0, S.get("lfade", 0.32), np.linspace(0, 1, rw, dtype=np.float32))[None, :]
     ay = 1 - 0.45 * sm(0.75, 1.0, np.linspace(0, 1, rh, dtype=np.float32))[:, None]
-    out = bg.copy()
-    a_ = (ax * np.ones((rh, 1), np.float32))[..., None]
-    out[:, rx0:] = out[:, rx0:] * (1 - a_) + pc * ay[..., None] * a_
+    pc = pc * ay[..., None]
+    # sisi kiri (di balik bayangan): pakai bagian asli lukisan di sebelah kiri potongan bila ada;
+    # bila tidak ada (lukisan potret), ulangi pita tipis latar di tepi kiri lukisan (bukan cermin wajah)
+    canvas = np.zeros((H, W, 3), np.float32)
+    canvas[:, rx0:] = pc
+    if rx0 > 0:
+        full = np.asarray(im).astype(np.float32)
+        if cx0 >= rx0:
+            left = full[cy0:cy0 + rh, cx0 - rx0:cx0]
+            left = np.clip((left - 128) * S.get("contrast", 1.08) + 128 + S.get("bright", 4), 0, 255) * ay[..., None]
+        else:
+            sw = max(8, int(S.get("strip", 0.10) * rw))
+            strip = pc[:, :sw]
+            tile = np.concatenate([strip[:, ::-1], strip], axis=1)
+            reps = rx0 // tile.shape[1] + 2
+            left = np.tile(tile, (1, reps, 1))[:, -rx0:]
+        canvas[:, :rx0] = left
+    # bayangan hitam transparan di sisi teks: pekat di kiri, memudar ke kanan (tanpa blur)
+    gx = np.linspace(0, 1, W, dtype=np.float32)[None, :]
+    dm = S.get("dark", 0.78) * (1 - sm(S.get("d0", 0.30), S.get("d1", 0.62), gx))
+    dm = np.repeat(dm, H, axis=0)[..., None]
+    out = canvas * (1 - dm) + bg * dm
 else:
     # ---------- patung ----------
     im = Image.open(cut_p).convert("RGBA")
