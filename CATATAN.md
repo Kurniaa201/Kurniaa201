@@ -38,6 +38,14 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 | 5 | KENDALIKAN EMOSI ANDA Sebelum Emosi Mengendalikan Anda \| Stoikisme (18:13) | CTA "Saya yang memegang kendali." |
 | 6 | 9 Kebiasaan Orang yang TIDAK BISA Dimanipulasi \| Stoikisme (21:30) | CTA "Pikiran saya milik saya." |
 
+### Detail video 5
+- Thumbnail gaya teks tebal (`out-v5/`, script `projects/thumbs-v5.py`):
+  - Set A "KENDALIKAN / EMOSI ANDA / SEBELUM EMOSI / MENGENDALIKAN ANDA" (ke1–ke5) dan set B "EMOSI / BUKAN / TUAN ANDA" (eb1–eb5).
+  - Gambar: 1 Self-Portrait with a Straw Hat (van Gogh), 2 Portrait of a Man (Courbet; tepi kanan dipotong 6% karena bingkai), 3 Bearded Man with a Velvet Cap (Flinck), 4 Study Head of an Old Man (van Dyck), 5 Man in Profile (pelukis Italia).
+  - Konsep: lukisan melebar untuk 1 dan 3; hitam pekat untuk 2, 4, 5.
+  - Daftar gambar video 5 tidak tersimpan, jadi dipilih potret Met yang sesuai tema.
+  - Rekomendasi A/B: ke1 vs eb1.
+
 ### Detail video 6
 - Naskah ±2.620 kata. Hook: Helvidius Priskus vs Vespasianus. Bagian 1: "dua tali" manipulasi (Epictetus). Bagian 2: Fabricius dan Pirrus. 9 kebiasaan, Penutup.
 - Bab: 00:00 Hook · 02:03 Bagian 1 · 03:56 Bagian 2 · 05:47 I · 07:39 II · 09:28 III · 10:53 IV · 12:47 V · 13:53 VI · 15:28 VII · 16:50 VIII · 18:05 IX · 19:50 Penutup
