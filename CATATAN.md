@@ -60,7 +60,7 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 
 ## 5. Hal yang masih terbuka
 - Pecah video2-full / video3-full (±2,2 GB) untuk diunduh — belum diminta (file sudah hilang bersama container lama).
-- Video 9: "Mengapa Orang yang PENDIAM Justru Paling Ditakuti | Stoikisme" — naskah selesai (6 alasan, CTA "Saya memilih kata-kata saya."), voiceover masuk (2 file, 22:08), sedang dirender. Musik seed 307, timeline seed 307, 181 adegan.
+- Video 9: "Mengapa Orang yang PENDIAM Justru Paling Ditakuti | Stoikisme" — naskah selesai (6 alasan, CTA "Saya memilih kata-kata saya."), selesai dan terkirim (22:08, 252 MiB, −17,0 LUFS). Musik seed 307, timeline seed 307, 181 adegan.
 
 ## 6. Konsep naskah (mulai video 8)
 Naskah mengikuti gaya lima video referensi channel. Kerangka lengkapnya ada di `naskah/KONSEP-NASKAH.md`:
