@@ -19,7 +19,7 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 - **Kartu bab:** angka Romawi emas, garis emas, judul putih.
 - **Thumbnail "bar hitam":** bar hitam di atas dengan teks putih serif tebal (2–4 kata); di bawahnya lukisan terang berwarna yang muncul di video. 1280×720 JPG.
 - **Deskripsi:** hook kisah pembuka, ringkasan, ⏱️ BAB, 📚 SUMBER, kredit The Met & musik orisinal, ajakan komentar dengan satu kalimat khas, ajakan subscribe, hashtag. TAG < 500 karakter.
-- **Thumbnail gaya "teks tebal" (mulai video 9, sesuai video populer channel):** teks Montserrat Black bertumpuk di kiri (emas/putih), garis oranye, "S T O I K I S M E"; **lukisan yang muncul di video** (potret wajah, versi resolusi tinggi dari The Met) mengisi bingkai dengan wajah di kanan dan berlanjut di belakang teks dengan bayangan gelap bertahap (tidak hitam pekat, tanpa blur, tanpa efek cermin). Script: `pipeline/thumb_statue.py lukisan.jpg out.jpg spec.json` dengan `"mode": "wide"`; contoh spesifikasi di `projects/thumbs-v7-v9.py`.
+- **Thumbnail gaya "teks tebal" (mulai video 9, sesuai video populer channel):** latar hitam; teks Montserrat Black bertumpuk di kiri (emas/putih), garis oranye, "S T O I K I S M E"; di kanan **lukisan yang muncul di video** (biasanya potret wajah), memudar ke hitam di sisi kiri. Script: `pipeline/thumb_statue.py lukisan.jpg out.jpg spec.json` dengan `"mode": "painting"`. (Varian patung marmer The Met juga tersedia, tetapi pemilik channel memilih lukisan dari video.)
 - **Batas file kirim:** ±400 MiB → kompres CRF 28 / AAC 160k.
 - **Privasi:** jangan kirim data pribadi ke layanan luar.
 
