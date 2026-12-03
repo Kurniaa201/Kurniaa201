@@ -102,11 +102,12 @@ img = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
 
 # ---------- teks ----------
 d = ImageDraw.Draw(img)
-blockW = int(0.40 * W); tx = int(S.get("tx", 0.235) * W)
+blockW = int(S.get("bw", 0.40) * W); tx = int(S.get("tx", 0.235) * W)
 maxsize = int(S.get("maxsize", 120) * SS)
 rows = []
-for text, c in S["lines"]:
-    size = maxsize
+for ln in S["lines"]:
+    text, c = ln[0], ln[1]
+    size = int(ln[2] * SS) if len(ln) > 2 else maxsize   # batas ukuran per baris (opsional)
     while True:
         f = ImageFont.truetype(FONTS + "Montserrat-900.ttf", size)
         b = d.textbbox((0, 0), text, font=f)

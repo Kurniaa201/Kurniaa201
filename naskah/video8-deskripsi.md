@@ -43,7 +43,8 @@ Dalam video ini, Anda akan belajar mengapa diremehkan terasa begitu menyakitkan,
 ## Tag (346 karakter)
 stoikisme, filsafat stoa, diremehkan, cara menghadapi orang yang meremehkan, saat diremehkan, tidak dihargai, percaya diri, mental kuat, marcus aurelius, epictetus, seneca, sokrates, kleanthes, stoikisme indonesia, filosofi teras, ketenangan batin, kesehatan mental, pengembangan diri, motivasi hidup, cara tidak baper, self improvement, stoicism
 
-## Thumbnail
-- Set A, "Saat Anda Diremehkan": sd1 (The Card Players), sd2 (Bertel Thorvaldsen), sd3 (Reverie), sd4 (pesta keluarga), sd5 (The Chess Players)
-- Set B, "Tenang Itu Jawaban": tj1–tj5, memakai gambar yang sama
-- Rekomendasi uji A/B: **sd2 vs tj2**
+## Thumbnail (gaya teks tebal, lukisan dari video)
+- Set A, "5 CARA / BERSIKAP SAAT ANDA / DIREMEHKAN": cb1 (Bertel Thorvaldsen, Vernet), cb2 (Eugène Murer, Renoir), cb3 (Portrait of a Man, Fra Bartolomeo), cb4 (Seated Peasant, Cézanne), cb5 (Edmond Cavé, Ingres)
+- Set B, "TENANG / ITU / JAWABAN": tj1–tj5, memakai gambar yang sama
+- Rekomendasi uji A/B: **cb1 vs tj1**
+- Arsip gaya bar hitam: `out-v8/bar/` (sd1–sd5, tj1–tj5)
