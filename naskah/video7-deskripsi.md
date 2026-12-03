@@ -46,7 +46,8 @@ Dalam video ini, kita belajar dari para filsuf Stoa, yaitu Epictetus, Seneca, Ma
 ## Tag (413 karakter)
 stoikisme, filsafat stoa, berhenti memikirkan pendapat orang lain, pendapat orang lain, apa kata orang, tidak peduli omongan orang, percaya diri, marcus aurelius, epictetus, seneca, cato, zeno, sokrates, stoikisme indonesia, filosofi teras, ketenangan batin, kesehatan mental, pengembangan diri, motivasi hidup, cara tidak overthinking, mental kuat, filsafat yunani, kebijaksanaan kuno, self improvement, stoicism
 
-## Thumbnail
-- Set A, "Biarkan Mereka Bicara": bb1 (Gossip), bb2 (Eugène Murer), bb3 (Dance in the Country), bb4 (Drawing the Eel), bb5 (The French Comedians)
-- Set B, "Berhenti Memikirkan Mereka": bm1–bm5, memakai gambar yang sama
-- Rekomendasi uji A/B: **bb2 vs bm2** (gambar sama, teks berbeda)
+## Thumbnail (gaya teks tebal, lukisan dari video)
+- Set A, "BERHENTI / MEMIKIRKAN PENDAPAT / ORANG LAIN": bp1 (Rodolfo Gonzaga, Mantegna), bp2 (Paman Dominique, Cézanne), bp3 (Francesco Sassetti dan putranya, Ghirlandaio), bp4 (The Love Letter, Fragonard), bp5 (Roman Girl at a Fountain, Bonnat)
+- Set B, "BIARKAN / MEREKA / BICARA": bb1–bb5, memakai gambar yang sama
+- Rekomendasi uji A/B: **bp2 vs bb2**
+- Arsip gaya bar hitam: `out-v7/bar/` (bb1–bb5, bm1–bm5)
