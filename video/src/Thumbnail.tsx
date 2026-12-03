@@ -7,6 +7,17 @@ loadFonts();
 // img: file di public/, pos: object-position, scale/origin: zoom, size: ukuran huruf, filter: CSS filter.
 type V = { img: string; text: string; pos?: string; scale?: number; origin?: string; size?: number; filter?: string; bar?: number };
 export const BAR: Record<string, V> = {
+  // Video 9 — Mengapa Orang yang PENDIAM Justru Paling Ditakuti
+  pd1: { img: "img/437836.jpg", text: "Pendiam Paling Ditakuti", pos: "center 14%", size: 168 },
+  dk1: { img: "img/437836.jpg", text: "Diam Adalah Kekuatan", pos: "center 14%", size: 168 },
+  pd2: { img: "img/436490.jpg", text: "Pendiam Paling Ditakuti", pos: "center 12%", size: 168 },
+  dk2: { img: "img/436490.jpg", text: "Diam Adalah Kekuatan", pos: "center 12%", size: 168 },
+  pd3: { img: "img/436955.jpg", text: "Pendiam Paling Ditakuti", pos: "center 20%", size: 168 },
+  dk3: { img: "img/436955.jpg", text: "Diam Adalah Kekuatan", pos: "center 20%", size: 168 },
+  pd4: { img: "img/437510.jpg", text: "Pendiam Paling Ditakuti", pos: "center 18%", size: 168 },
+  dk4: { img: "img/437510.jpg", text: "Diam Adalah Kekuatan", pos: "center 18%", size: 168 },
+  pd5: { img: "img/436033.jpg", text: "Pendiam Paling Ditakuti", pos: "center 10%", size: 168 },
+  dk5: { img: "img/436033.jpg", text: "Diam Adalah Kekuatan", pos: "center 10%", size: 168 },
   // Video 8 — 5 Cara Bersikap Saat Anda DIREMEHKAN
   sd1: { img: "img/435868.jpg", text: "Saat Anda Diremehkan", pos: "center 35%", size: 168 },
   tj1: { img: "img/435868.jpg", text: "Tenang Itu Jawaban", pos: "center 35%", size: 176 },
