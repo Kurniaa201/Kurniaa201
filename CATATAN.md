@@ -38,6 +38,14 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 | 5 | KENDALIKAN EMOSI ANDA Sebelum Emosi Mengendalikan Anda \| Stoikisme (18:13) | CTA "Saya yang memegang kendali." |
 | 6 | 9 Kebiasaan Orang yang TIDAK BISA Dimanipulasi \| Stoikisme (21:30) | CTA "Pikiran saya milik saya." |
 
+### Detail video 1
+- Thumbnail gaya teks tebal (`out-v1/`, script `projects/thumbs-v1.py`):
+  - Set A "MENGAPA / ORANG BAIK / SERING / DIMANFAATKAN" (ob1–ob5) dan set B "BAIK / BUKAN BERARTI / LEMAH" (bl1–bl5).
+  - Gambar: 1 Charles Burney (Gainsborough), 2 Winckelmann (Mengs), 3 Géricault (Horace Vernet), 4 Crussol-Florensac (Vigée Le Brun), 5 Samuel P. Avery (Madrazo).
+  - Konsep: lukisan melebar untuk 1, 2, 5; hitam pekat untuk 3 dan 4.
+  - Daftar gambar video 1 tidak tersimpan, jadi dipilih potret Met yang sesuai tema.
+  - Rekomendasi A/B: ob2 vs bl2.
+
 ### Detail video 2
 - Thumbnail gaya teks tebal (`out-v2/`, script `projects/thumbs-v2.py`):
   - Set A "CARA / MEMBALAS / ORANG YANG MENYAKITI / DENGAN ELEGAN" (cm1–cm5) dan set B "JANGAN / MENJADI / SEPERTI MEREKA" (js1–js5; Meditasi 6.6).
