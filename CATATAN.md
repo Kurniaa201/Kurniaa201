@@ -79,8 +79,8 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
   - Rekomendasi A/B: ke1 vs eb1.
 
 ### Detail video 10
-- Judul: Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme (target 25 menit).
-- Naskah `naskah/video10-menjauh-dari-orang-toxic.md`: ±3.157 kata, tujuh tanda kedewasaan, 3 file ElevenLabs.
+- Judul: Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme (target 30 menit, awalnya 25 menit).
+- Naskah `naskah/video10-menjauh-dari-orang-toxic.md`: ±3.847 kata, delapan tanda kedewasaan, 3 file ElevenLabs.
 - CTA "Saya menjaga ketenangan saya."
 - Status: menunggu mp3 dari ElevenLabs.
 

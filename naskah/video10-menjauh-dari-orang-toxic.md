@@ -1,22 +1,23 @@
 # Video 10 — Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme
 
-**Panjang:** ±3.157 kata, ±25 menit (tempo narasi video 9 ±127 kata/menit)  
-File 1: 8.017 karakter, 1.164 kata (HOOK s.d. II)  
-File 2: 7.573 karakter, 1.077 kata (III s.d. V)  
-File 3: 6.313 karakter, 916 kata (VI s.d. PENUTUP)  
+**Panjang:** ±3.847 kata, ±30 menit (tempo narasi video 9 ±127 kata/menit)  
+File 1: 9.212 karakter, 1.334 kata (HOOK s.d. II)  
+File 2: 8.031 karakter, 1.142 kata (III s.d. V)  
+File 3: 9.478 karakter, 1.371 kata (VI s.d. PENUTUP)  
 **Konsep:** gaya "Stoic Core" (lihat `naskah/KONSEP-NASKAH.md`).
 - Hook berisi kejadian sehari-hari: grup chat, teman yang selalu merendahkan, keluarga, rekan kerja.
 - CTA subscribe di awal.
 - Bagian dasar: apa itu orang toxic dan mengapa kita bertahan.
-- Tujuh tanda kedewasaan. Tanda terakhir berbalik ke diri sendiri: berani bercermin.
+- Delapan tanda kedewasaan. Tanda terakhir berbalik ke diri sendiri: berani bercermin.
 
 **CTA komentar:** "Saya menjaga ketenangan saya."
 
 **Sumber:**
-- Epictetus, *Enchiridion* 1, 30, dan 51
+- Epictetus, *Enchiridion* 1, 30, 33.9, dan 51
 - Epictetus, *Diskursus* 3.16 (jelaga)
 - Seneca, *Surat-Surat Moral* 7
 - Seneca, *Tentang Ketenangan Jiwa* 7
+- Seneca, *Tentang Amarah* 2.32 dan 3.36
 - Marcus Aurelius, *Meditasi* 2.1, 4.3, 5.17, dan 6.6
 
 > Penanda dalam kurung siku `[...]` hanya untuk saya. Untuk ElevenLabs, pakai file `video10-elevenlabs-1.txt` s.d. `-3.txt` yang sudah bersih.
@@ -37,7 +38,7 @@ Banyak orang mengira bahwa menjauh dari seseorang adalah tanda kelemahan. Tanda 
 
 Ini bukan tentang membenci orang lain. Ini bukan tentang merasa lebih suci dari siapa pun. Ini tentang menghargai hidup Anda sendiri, sampai Anda tidak lagi membiarkan siapa pun meracuninya.
 
-Para filsuf Stoa sudah membicarakan hal ini sejak dua ribu tahun yang lalu. Dalam video ini, kita akan membahas tujuh tanda kedewasaan yang terlihat dari cara seseorang menjauh dari orang toxic. Dan tanda yang terakhir mungkin akan mengejutkan Anda, karena tanda itu tidak berbicara tentang orang lain, tetapi tentang diri kita sendiri. Jadi, tonton sampai akhir.
+Para filsuf Stoa sudah membicarakan hal ini sejak dua ribu tahun yang lalu. Dalam video ini, kita akan membahas delapan tanda kedewasaan yang terlihat dari cara seseorang menjauh dari orang toxic. Dan tanda yang terakhir mungkin akan mengejutkan Anda, karena tanda itu tidak berbicara tentang orang lain, tetapi tentang diri kita sendiri. Jadi, tonton sampai akhir.
 
 Sebelum kita mulai, jangan lupa subscribe dan nyalakan lonceng notifikasi, agar Anda tidak ketinggalan video berikutnya tentang kebijaksanaan para filsuf Stoa.
 
@@ -45,11 +46,15 @@ Mari kita mulai.
 
 [PENGANTAR — Mengapa kita bertahan]
 
-Sebelum masuk ke tujuh tanda itu, kita perlu menjawab dua pertanyaan. Siapa sebenarnya orang toxic itu? Dan mengapa kita sering sulit meninggalkannya?
+Sebelum masuk ke delapan tanda itu, kita perlu menjawab dua pertanyaan. Siapa sebenarnya orang toxic itu? Dan mengapa kita sering sulit meninggalkannya?
 
 Orang toxic bukanlah orang yang sekadar berbeda pendapat dengan Anda. Bukan juga orang yang sesekali sedang buruk suasana hatinya. Semua orang pernah mengalami hari yang buruk. Orang toxic adalah orang yang polanya terus berulang. Ia merendahkan, memanipulasi, menguras, atau membuat Anda merasa bersalah, lagi dan lagi. Setelah bertemu dengannya, Anda bukan menjadi lebih baik, tetapi menjadi lebih kecil.
 
 Lalu, mengapa kita bertahan? Ada beberapa alasan. Kita takut dianggap sombong. Kita takut sendirian. Kita merasa sudah terlalu lama bersama, sayang kalau ditinggalkan. Dan yang paling sering, kita berharap. Kita berharap suatu hari ia akan berubah, asalkan kita cukup sabar.
+
+Ada juga alasan yang lebih halus. Kita sudah terbiasa. Rasa sakit yang sudah lama kita kenal terkadang terasa lebih aman daripada kedamaian yang belum pernah kita rasakan. Kita bahkan bisa merasa bersalah saat mulai bahagia tanpa mereka.
+
+Lalu, bagaimana cara mengenalinya? Perhatikan tiga hal sederhana. Pertama, bagaimana perasaan Anda sebelum bertemu dengannya. Apakah Anda merasa cemas, waspada, atau harus menyiapkan diri? Kedua, bagaimana perasaan Anda saat bersamanya. Apakah Anda bisa menjadi diri sendiri, atau harus selalu berhati-hati memilih kata? Dan ketiga, bagaimana perasaan Anda setelahnya. Apakah Anda pulang dengan hati yang lebih ringan, atau dengan pertanyaan, "Apa yang salah dengan diriku?" Jika ketiga jawaban itu terus mengarah ke hal yang sama, Anda sudah tahu jawabannya.
 
 Marcus Aurelius, kaisar Roma yang menulis catatan pribadinya di tengah perang, pernah menulis kalimat yang terdengar keras, tetapi sangat jujur. "Mengejar hal yang mustahil adalah kegilaan. Dan mustahil orang yang buruk tidak melakukan hal-hal yang buruk."
 
@@ -57,7 +62,7 @@ Marcus tidak sedang membenci siapa pun. Ia hanya berhenti menipu dirinya sendiri
 
 Bayangkan Anda menyiram sebuah tanaman setiap hari dengan air yang tercemar, lalu bertanya-tanya mengapa daunnya terus menguning. Masalahnya bukan pada tanamannya. Masalahnya ada pada airnya. Begitu pula dengan hidup Anda. Terkadang, Anda tidak perlu mengubah diri Anda menjadi lebih kuat. Anda hanya perlu mengganti sumber airnya.
 
-Sekarang, mari kita lihat tujuh tanda kedewasaan itu.
+Sekarang, mari kita lihat delapan tanda kedewasaan itu.
 
 [I — Anda berhenti berusaha mengubah mereka]
 
@@ -70,6 +75,8 @@ Dalam Stoikisme, ada satu prinsip yang menjadi dasar dari segalanya. Epictetus m
 Orang yang belum dewasa percaya bahwa jika ia cukup baik, cukup sabar, atau cukup keras berusaha, maka orang lain pasti akan berubah. Orang yang dewasa memahami bahwa perubahan adalah keputusan pribadi. Tidak ada yang bisa membuat orang lain berubah, kecuali orang itu sendiri yang memilihnya.
 
 Coba lihat di kehidupan sehari-hari. Ada seseorang yang bertahan dalam pertemanan di mana ia selalu menjadi bahan ejekan. Ia berpikir, "Kalau aku lebih lucu, lebih asyik, lebih berguna, mungkin mereka akan menghargaiku." Lalu ia berusaha keras. Tetapi ejekan itu tidak pernah berhenti. Karena masalahnya tidak pernah ada pada dirinya.
+
+Atau seseorang yang terus bertahan dalam sebuah hubungan, sambil berkata, "Dia sebenarnya baik, hanya sedang banyak masalah." Satu tahun berlalu, lalu dua tahun, lalu lima tahun. Masalahnya selalu ada, dan alasannya selalu baru. Kesabaran memang indah. Tetapi kesabaran tidak berarti membiarkan diri Anda terus disakiti, sambil berharap suatu hari orang itu akan sadar dengan sendirinya.
 
 Bayangkan Anda mencoba mengajari ikan untuk memanjat pohon. Anda bisa berusaha seumur hidup, tetapi ikan itu tetap tidak akan memanjat. Dan jika Anda terus memaksanya, Anda berdua sama-sama tersiksa.
 
@@ -139,6 +146,8 @@ Di kehidupan sehari-hari, Anda mungkin melihat dua orang yang sama-sama keluar d
 
 Bayangkan Anda digigit ular. Lalu, alih-alih mengobati luka Anda, Anda justru mengejar ular itu ke dalam hutan, ingin membalasnya. Semakin jauh Anda berlari, semakin cepat racun itu menyebar ke seluruh tubuh Anda. Yang Anda butuhkan bukan balas dendam. Yang Anda butuhkan adalah obat.
 
+Dan perlu diingat, memaafkan tidak sama dengan kembali. Anda bisa memaafkan seseorang dengan sepenuh hati, dan tetap memutuskan untuk tidak memberinya kesempatan menyakiti Anda lagi. Memaafkan adalah urusan hati Anda. Kembali atau tidak adalah urusan akal sehat Anda. Seneca menulis bahwa tanda dari jiwa yang besar adalah kemampuan untuk mengabaikan hinaan yang ditujukan kepadanya. Jiwa yang besar tidak sibuk membalas, karena ia sibuk menyembuhkan diri.
+
 Ketika Anda berhenti membalas, Anda tidak sedang kalah. Anda sedang memutus rantai. Racun itu berhenti di tangan Anda, dan tidak berpindah ke orang lain.
 
 Latihannya, setiap kali Anda tergoda untuk membalas, tanyakan satu hal. "Apakah balasan ini akan membuatku lebih tenang, atau justru membuatku semakin mirip dengan orang itu?" Lalu pilih jawaban yang membuat Anda tetap menjadi diri Anda sendiri.
@@ -167,9 +176,31 @@ Latihannya, pikirkan satu orang yang tidak bisa Anda tinggalkan sepenuhnya. Lalu
 
 Jadi, saat Anda merasa terjebak dengan seseorang, ingatlah api unggun itu. Anda tidak harus memadamkannya. Anda hanya perlu mengatur jarak Anda.
 
-[VI — Anda tidak takut sendirian]
+[VI — Anda tidak butuh kata terakhir]
 
-Tanda keenam. Anda tidak lagi takut sendirian.
+Tanda keenam. Anda tidak lagi butuh kata terakhir.
+
+Pernahkah Anda terjebak dalam perdebatan yang tidak ada ujungnya? Anda menjelaskan, ia membantah. Anda menjelaskan lagi, ia memutarbalikkan kata-kata Anda. Sampai larut malam, Anda masih mengetik pesan yang panjang, berharap kali ini ia akan mengerti.
+
+Orang toxic sering kali tidak mencari kebenaran. Ia mencari reaksi. Setiap penjelasan yang Anda berikan adalah bahan bakar baru baginya. Dan selama Anda masih merasa harus menang, ia akan selalu punya cara untuk menyeret Anda kembali.
+
+Epictetus memberi contoh yang sangat cerdas. Jika seseorang memberi tahu Anda bahwa orang lain sedang menjelek-jelekkan Anda, jangan sibuk membela diri. Cukup jawab, "Rupanya ia belum tahu kesalahan-kesalahanku yang lain. Kalau tahu, ia pasti tidak hanya menyebut yang itu."
+
+Perhatikan betapa ringannya jawaban itu. Tidak ada amarah. Tidak ada pembelaan yang panjang. Epictetus tidak merasa perlu meluruskan pendapat semua orang tentang dirinya. Ia tahu siapa dirinya, dan itu sudah cukup.
+
+Di kehidupan sehari-hari, ini juga berlaku saat Anda memutuskan untuk menjauh. Banyak orang merasa harus memberi penjelasan yang sempurna. Mereka menulis pesan perpisahan yang panjang, menunggu orang itu mengakui kesalahannya, lalu kecewa karena pengakuan itu tidak pernah datang. Padahal, Anda tidak membutuhkan persetujuan siapa pun untuk menjaga diri Anda. Cukup satu kalimat yang sopan dan jelas. Atau terkadang, cukup dengan perlahan tidak lagi hadir.
+
+Bayangkan dua orang yang menarik tali dari dua ujung yang berlawanan. Selama keduanya terus menarik, tali itu akan tetap tegang, dan keduanya akan sama-sama lelah. Tetapi ketika salah satu dari mereka melepaskan talinya, permainan itu selesai saat itu juga. Yang melepaskan bukanlah yang kalah. Yang melepaskan adalah yang bebas.
+
+Ketika Anda tidak lagi butuh kata terakhir, Anda akan terkejut betapa banyak waktu dan energi yang kembali kepada Anda. Malam-malam yang dulu habis untuk berdebat, kini bisa Anda pakai untuk beristirahat.
+
+Latihannya, saat Anda terpancing untuk menjelaskan diri kepada seseorang yang jelas tidak ingin mengerti, berhenti sejenak. Tanyakan, "Apakah penjelasan ini akan mengubah sesuatu, atau hanya memperpanjang pertengkaran?" Jika jawabannya yang kedua, letakkan ponsel Anda, dan biarkan percakapan itu selesai.
+
+Jadi, saat seseorang terus memancing Anda untuk berdebat, ingatlah tali itu. Lepaskan, dan Anda akan bebas.
+
+[VII — Anda tidak takut sendirian]
+
+Tanda ketujuh. Anda tidak lagi takut sendirian.
 
 Pernahkah Anda bertahan dalam sebuah pertemanan, hanya karena takut tidak punya teman lain? Anda tahu mereka sering menyakiti Anda. Tetapi bayangan duduk sendirian di akhir pekan, tanpa ada yang mengajak, terasa jauh lebih menakutkan.
 
@@ -189,9 +220,9 @@ Latihannya, sisihkan satu malam dalam seminggu untuk sendirian, dengan sengaja. 
 
 Jadi, saat Anda takut kehilangan teman yang salah, ingatlah gelas itu. Kosongkan dulu, agar yang jernih bisa masuk.
 
-[VII — Anda berani bercermin]
+[VIII — Anda berani bercermin]
 
-Tanda ketujuh, dan inilah yang paling dalam. Anda berani bercermin.
+Tanda kedelapan, dan inilah yang paling dalam. Anda berani bercermin.
 
 Sejauh ini, kita sudah berbicara tentang orang lain. Tentang orang yang merendahkan, menguras, dan menyakiti. Tetapi orang yang benar-benar dewasa tidak berhenti di sana. Ia juga berani bertanya kepada dirinya sendiri, "Apakah aku pernah menjadi orang toxic bagi orang lain?"
 
@@ -203,6 +234,8 @@ Epictetus juga menulis sebuah pertanyaan yang sangat tajam. "Sampai kapan Anda a
 
 Di kehidupan sehari-hari, ini bisa terlihat dalam hal-hal kecil. Mungkin Anda adalah orang yang selalu membawa kabar buruk ke grup keluarga. Mungkin Anda yang selalu menyela saat orang lain bercerita. Mungkin Anda yang selalu mengungkit kesalahan lama pasangan Anda. Tidak ada manusia yang sempurna. Tetapi orang dewasa mau melihat, mengakui, dan memperbaiki.
 
+Seneca sendiri melakukan ini setiap malam. Setelah lampu dipadamkan dan suasana rumah sudah hening, ia memeriksa seluruh harinya. Ia tidak menyembunyikan apa pun dari dirinya sendiri, dan tidak melewatkan apa pun. Ia menulis bahwa tidur yang datang setelah pemeriksaan diri seperti itu adalah tidur yang paling tenang.
+
 Bayangkan sebuah sungai. Anda bisa menghabiskan seumur hidup untuk mengeluhkan sampah yang dibuang orang lain ke hulu. Tetapi jika Anda sendiri juga membuang sampah ke sungai yang sama, air itu tidak akan pernah jernih. Membersihkan sungai dimulai dari tangan Anda sendiri.
 
 Ketika Anda berani bercermin, sesuatu yang indah akan terjadi. Anda tidak hanya menjauh dari racun. Anda juga berhenti menjadi racun. Dan orang-orang baik akan mulai datang kepada Anda, karena mereka merasa aman berada di dekat Anda.
@@ -213,9 +246,11 @@ Jadi, saat Anda memutuskan untuk menjauh dari orang toxic, ingatlah sungai itu. 
 
 [PENUTUP]
 
-Kita sudah membahas tujuh tanda kedewasaan. Anda berhenti berusaha mengubah orang lain, karena itu di luar kendali Anda. Anda sadar bahwa lingkungan membentuk siapa diri Anda. Anda menjaga ketenangan batin seperti menjaga harta. Anda tidak lagi membalas racun dengan racun. Anda bisa menjaga jarak tanpa harus membenci. Anda tidak lagi takut sendirian. Dan yang paling dalam, Anda berani bercermin, agar Anda sendiri tidak menjadi racun bagi orang lain.
+Kita sudah membahas delapan tanda kedewasaan. Anda berhenti berusaha mengubah orang lain, karena itu di luar kendali Anda. Anda sadar bahwa lingkungan membentuk siapa diri Anda. Anda menjaga ketenangan batin seperti menjaga harta. Anda tidak lagi membalas racun dengan racun. Anda bisa menjaga jarak tanpa harus membenci. Anda tidak lagi butuh kata terakhir. Anda tidak lagi takut sendirian. Dan yang paling dalam, Anda berani bercermin, agar Anda sendiri tidak menjadi racun bagi orang lain.
 
 Tetapi ingatlah satu hal penting. Menjauh dari orang toxic bukan berarti menjauh dari setiap orang yang membuat Anda tidak nyaman. Ada orang yang menegur kita karena peduli. Ada sahabat yang berkata jujur, meskipun pahit. Mereka bukan racun. Mereka adalah obat. Kedewasaan adalah kemampuan untuk membedakan keduanya.
+
+Dan jika saat ini Anda sedang berada di tengah hubungan yang menyakitkan, Anda tidak harus mengambil keputusan besar hari ini juga. Mulailah dari langkah kecil. Satu batas. Satu malam untuk diri sendiri. Satu percakapan yang tidak Anda lanjutkan. Kedewasaan tidak lahir dalam satu hari. Ia tumbuh dari keputusan-keputusan kecil yang Anda ambil, setiap hari.
 
 Jadi, mulai hari ini, cobalah satu perubahan kecil. Alih-alih bertanya, "Bagaimana caranya agar dia berubah?", mulailah bertanya, "Lingkungan seperti apa yang pantas untuk hidupku?"
 
