@@ -43,7 +43,8 @@ Dalam video ini, Anda akan belajar mengapa kita begitu takut pada keheningan, la
 ## Tag (355 karakter)
 stoikisme, filsafat stoa, orang pendiam, kekuatan diam, pendiam tapi disegani, introvert, cara agar disegani, cara agar dihormati, menguasai diri, pengendalian diri, marcus aurelius, epictetus, seneca, zeno, stoikisme indonesia, filosofi teras, ketenangan batin, kesehatan mental, pengembangan diri, motivasi hidup, mental kuat, self improvement, stoicism
 
-## Thumbnail
-- Set A, "Pendiam Paling Ditakuti": pd1 (Albert Grenier, Toulouse-Lautrec), pd2 (Portrait of a Man, Ghirlandaio), pd3 (Jean-Baptiste Faure, Manet), pd4 (Portrait of a Man, Rosselli), pd5 (Lukas Spielhausen, Cranach)
-- Set B, "Diam Adalah Kekuatan": dk1–dk5, memakai gambar yang sama
-- Rekomendasi uji A/B: **pd1 vs dk1**
+## Thumbnail (gaya teks tebal, lukisan dari video)
+- Set A, "MENGAPA / ORANG PENDIAM / PALING / DITAKUTI": pk1 (Albert Grenier, Toulouse-Lautrec), pk2 (Portrait of a Man, Ghirlandaio), pk3 (Jean-Baptiste Faure, Manet), pk4 (Portrait of a Man, Rosselli), pk5 (Lukas Spielhausen, Cranach)
+- Set B, "DIAM / ADALAH / KEKUATAN": dk1–dk5, memakai gambar yang sama
+- Rekomendasi uji A/B: **pk3 vs dk3**
+- Arsip: `out-v9/bar/` (gaya bar hitam), `out-v9/patung/` (gaya patung)

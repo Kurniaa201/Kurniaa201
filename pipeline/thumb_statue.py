@@ -4,7 +4,9 @@ patung marmer The Met di kanan dengan warna biru dingin + cahaya tepi oranye.
 
 Pakai: python thumb_statue.py cutout.png out.jpg spec.json
   cutout.png : patung tanpa latar (rembg), RGBA
-  spec.json  : {"lines": [["TEKS","g"|"w"], ...], "scale": 1.0, "cx": 0.70, "top": 0.04, "flip": false,
+  spec.json  : {"mode": "painting" (lukisan dari video, input = jpg) atau default patung (input = png tanpa latar),
+                "focus": [fx, fy], "zoom": 1.0, "lfade": 0.32  (khusus mode lukisan),
+                "lines": [["TEKS","g"|"w"], ...], "scale": 1.0, "cx": 0.70, "top": 0.04, "flip": false,
                 "rim": "right"|"left", "maxsize": 120}
 """
 import sys, json
@@ -26,55 +28,73 @@ cx = S.get("cx", 0.70) * W
 glow = np.exp(-(((xx - cx) / (0.30 * W)) ** 2 + ((yy - 0.42 * H) / (0.55 * H)) ** 2))
 bg += glow[..., None] * np.array([14, 24, 40], np.float32)          # kabut biru tua di belakang patung
 
-# ---------- patung ----------
-im = Image.open(cut_p).convert("RGBA")
-if S.get("flip"): im = im.transpose(Image.FLIP_LEFT_RIGHT)
-bbox = im.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
-im = im.crop(bbox)
-th = int(H * 1.08 * S.get("scale", 1.0))
-tw = int(im.width * th / im.height)
-im = im.resize((tw, th), Image.LANCZOS)
-a = np.asarray(im).astype(np.float32) / 255
-rgb, al = a[..., :3], a[..., 3]
-
-L = 0.299 * rgb[..., 0] + 0.587 * rgb[..., 1] + 0.114 * rgb[..., 2]
-L8 = (np.clip(L, 0, 1) * 255).astype(np.uint8)
-L = cv2.createCLAHE(clipLimit=2.2, tileGridSize=(8, 8)).apply(L8).astype(np.float32) / 255
-L = np.clip((L - 0.10) / 0.82, 0, 1) ** 1.35
-
-def lerp(c0, c1, t): return np.array(c0, np.float32) * (1 - t[..., None]) + np.array(c1, np.float32) * t[..., None]
 sm = lambda e0, e1, v: (lambda q: q * q * (3 - 2 * q))(np.clip((v - e0) / (e1 - e0), 0, 1))
-col = lerp((5, 9, 16), (54, 76, 106), sm(0.0, 0.6, L))
-col = col * (1 - sm(0.6, 1.0, L)[..., None]) + lerp((54, 76, 106), (186, 206, 228), sm(0.6, 1.0, L)) * sm(0.6, 1.0, L)[..., None]
+if S.get("mode") == "painting":
+    # ---------- lukisan dari video: menempati sisi kanan, memudar ke hitam di kiri ----------
+    im = Image.open(cut_p).convert("RGB")
+    rx0 = int(S.get("px", 0.42) * W); rw, rh = W - rx0, H
+    z = max(rw / im.width, rh / im.height) * S.get("zoom", 1.0)
+    iw, ih = int(im.width * z), int(im.height * z)
+    im = im.resize((iw, ih), Image.LANCZOS)
+    fx, fy = S.get("focus", [0.5, 0.35])
+    cx0 = int(np.clip(fx * iw - rw / 2, 0, iw - rw)); cy0 = int(np.clip(fy * ih - rh / 2, 0, ih - rh))
+    pc = np.asarray(im.crop((cx0, cy0, cx0 + rw, cy0 + rh))).astype(np.float32)
+    pc = np.clip((pc - 128) * S.get("contrast", 1.08) + 128 + S.get("bright", 4), 0, 255)
+    ax = sm(0.0, S.get("lfade", 0.32), np.linspace(0, 1, rw, dtype=np.float32))[None, :]
+    ay = 1 - 0.45 * sm(0.75, 1.0, np.linspace(0, 1, rh, dtype=np.float32))[:, None]
+    out = bg.copy()
+    a_ = (ax * np.ones((rh, 1), np.float32))[..., None]
+    out[:, rx0:] = out[:, rx0:] * (1 - a_) + pc * ay[..., None] * a_
+else:
+    # ---------- patung ----------
+    im = Image.open(cut_p).convert("RGBA")
+    if S.get("flip"): im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    bbox = im.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+    im = im.crop(bbox)
+    th = int(H * 1.08 * S.get("scale", 1.0))
+    tw = int(im.width * th / im.height)
+    im = im.resize((tw, th), Image.LANCZOS)
+    a = np.asarray(im).astype(np.float32) / 255
+    rgb, al = a[..., :3], a[..., 3]
 
-# cahaya tepi oranye dari satu sisi
-k = int(0.06 * tw)
-side = S.get("rim", "right")
-sh = np.zeros_like(al)
-if side == "right": sh[:, :-k] = al[:, k:]
-else: sh[:, k:] = al[:, :-k]
-rim = np.clip(al - sh, 0, 1)
-rim = cv2.GaussianBlur(rim, (0, 0), k * 0.8) * 2.6
-rim = np.clip(rim, 0, 1) * (0.35 + 0.65 * L) * al
-# sedikit cahaya hangat di atas kepala
-top = np.zeros_like(al); top[k:, :] = al[:-k, :]
-rimt = cv2.GaussianBlur(np.clip(al - top, 0, 1), (0, 0), k) * 1.2 * (0.3 + 0.7 * L) * al
-gx = np.linspace(0, 1, tw, dtype=np.float32)[None, :]
-spill = sm(0.45, 1.0, gx if side == 'right' else 1 - gx) * (0.15 + 0.85 * L) * al * 0.45
-col = col * (1 - 0.5 * spill[..., None]) + spill[..., None] * np.array([235, 120, 40], np.float32)
-col = col + rim[..., None] * np.array([255, 128, 38], np.float32) * 1.35 + rimt[..., None] * np.array([255, 150, 70], np.float32) * 0.5
+    L = 0.299 * rgb[..., 0] + 0.587 * rgb[..., 1] + 0.114 * rgb[..., 2]
+    L8 = (np.clip(L, 0, 1) * 255).astype(np.uint8)
+    L = cv2.createCLAHE(clipLimit=2.2, tileGridSize=(8, 8)).apply(L8).astype(np.float32) / 255
+    L = np.clip((L - 0.10) / 0.82, 0, 1) ** 1.35
 
-# pudar ke hitam di bawah (menyembunyikan alas/penyangga) dan di sisi kiri
-fy = 1 - sm(0.70, 0.97, np.linspace(0, 1, th, dtype=np.float32))[:, None]
-fx = sm(0.0, S.get("lfade", 0.22), np.linspace(0, 1, tw, dtype=np.float32))[None, :] if side == "right" else 1
-alpha = al * fy * fx
-ox = int(cx - tw / 2); oy = int(S.get("top", 0.04) * H)
+    def lerp(c0, c1, t): return np.array(c0, np.float32) * (1 - t[..., None]) + np.array(c1, np.float32) * t[..., None]
+    sm = lambda e0, e1, v: (lambda q: q * q * (3 - 2 * q))(np.clip((v - e0) / (e1 - e0), 0, 1))
+    col = lerp((5, 9, 16), (54, 76, 106), sm(0.0, 0.6, L))
+    col = col * (1 - sm(0.6, 1.0, L)[..., None]) + lerp((54, 76, 106), (186, 206, 228), sm(0.6, 1.0, L)) * sm(0.6, 1.0, L)[..., None]
 
-out = bg.copy()
-x0, y0 = max(ox, 0), max(oy, 0); x1, y1 = min(ox + tw, W), min(oy + th, H)
-sub_a = alpha[y0 - oy:y1 - oy, x0 - ox:x1 - ox][..., None]
-sub_c = col[y0 - oy:y1 - oy, x0 - ox:x1 - ox]
-out[y0:y1, x0:x1] = out[y0:y1, x0:x1] * (1 - sub_a) + sub_c * sub_a
+    # cahaya tepi oranye dari satu sisi
+    k = int(0.06 * tw)
+    side = S.get("rim", "right")
+    sh = np.zeros_like(al)
+    if side == "right": sh[:, :-k] = al[:, k:]
+    else: sh[:, k:] = al[:, :-k]
+    rim = np.clip(al - sh, 0, 1)
+    rim = cv2.GaussianBlur(rim, (0, 0), k * 0.8) * 2.6
+    rim = np.clip(rim, 0, 1) * (0.35 + 0.65 * L) * al
+    # sedikit cahaya hangat di atas kepala
+    top = np.zeros_like(al); top[k:, :] = al[:-k, :]
+    rimt = cv2.GaussianBlur(np.clip(al - top, 0, 1), (0, 0), k) * 1.2 * (0.3 + 0.7 * L) * al
+    gx = np.linspace(0, 1, tw, dtype=np.float32)[None, :]
+    spill = sm(0.45, 1.0, gx if side == 'right' else 1 - gx) * (0.15 + 0.85 * L) * al * 0.45
+    col = col * (1 - 0.5 * spill[..., None]) + spill[..., None] * np.array([235, 120, 40], np.float32)
+    col = col + rim[..., None] * np.array([255, 128, 38], np.float32) * 1.35 + rimt[..., None] * np.array([255, 150, 70], np.float32) * 0.5
+
+    # pudar ke hitam di bawah (menyembunyikan alas/penyangga) dan di sisi kiri
+    fy = 1 - sm(0.70, 0.97, np.linspace(0, 1, th, dtype=np.float32))[:, None]
+    fx = sm(0.0, S.get("lfade", 0.22), np.linspace(0, 1, tw, dtype=np.float32))[None, :] if side == "right" else 1
+    alpha = al * fy * fx
+    ox = int(cx - tw / 2); oy = int(S.get("top", 0.04) * H)
+
+    out = bg.copy()
+    x0, y0 = max(ox, 0), max(oy, 0); x1, y1 = min(ox + tw, W), min(oy + th, H)
+    sub_a = alpha[y0 - oy:y1 - oy, x0 - ox:x1 - ox][..., None]
+    sub_c = col[y0 - oy:y1 - oy, x0 - ox:x1 - ox]
+    out[y0:y1, x0:x1] = out[y0:y1, x0:x1] * (1 - sub_a) + sub_c * sub_a
 # vignette
 r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
 out *= (1 - 0.35 * sm(0.7, 1.5, r))[..., None]
