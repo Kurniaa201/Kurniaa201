@@ -44,6 +44,12 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 - 196 adegan, musik calm seed 83.
 - Thumbnail "Tidak Bisa Dimanipulasi" (dm1–dm5) dan "Jangan Mau Dikendalikan" (jd1–jd5). Gambar Met: 436838, 436178, 436581, 436105, 441768. Rekomendasi A/B: dm1 vs jd1.
 - Teks thumbnail cadangan belum dibuat: "Mereka Tak Bisa Mengendalikanmu".
+- Thumbnail gaya teks tebal (`out-v6/`, script `projects/thumbs-v6.py`):
+  - Set A "9 KEBIASAAN / ORANG YANG TIDAK BISA / DIMANIPULASI" (dm1–dm5) dan set B "JANGAN / MAU / DIKENDALIKAN" (jd1–jd5).
+  - Gambar: 1 The Fortune-Teller (La Tour), 2 Comte d'Angiviller (Greuze), 3 Portrait of a Man (Frans Hals), 4 Portrait of an Old Man (El Greco), 5 Venetian Senator (Catena).
+  - Konsep: lukisan melebar untuk 1, 2, 3, 5; hitam pekat untuk 4.
+  - Daftar gambar lengkap video 6 tidak tersimpan; hanya 1 dan 2 yang pasti muncul di video.
+  - Rekomendasi A/B: dm1 vs jd1.
 
 ### Seed musik terpakai
 - Video 6: 83 (seed video lain tidak tercatat — pakai seed baru tiap video).
