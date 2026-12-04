@@ -82,7 +82,10 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
 - Judul: Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme (target 30 menit, awalnya 25 menit).
 - Naskah `naskah/video10-menjauh-dari-orang-toxic.md`: ±3.847 kata, delapan tanda kedewasaan, 3 file ElevenLabs.
 - CTA "Saya menjaga ketenangan saya."
-- Status: menunggu mp3 dari ElevenLabs.
+- Audio: 3 mp3 (urutan file 02:14 → 02:46 → 03:47), jeda 0,9 dtk, total 30:37. Transkripsi faster-whisper small, 3.678/3.847 kata selaras.
+- `projects/parts-v10.json`: seed 410 (musik & timeline), sceneLen 7.6, 59 jangkar tematik, 10 kartu bab, pool v9 + 6 potret baru (436619, 436657, 436942, 436986, 437164, 437487; 437487 bingkai emas dipotong).
+- 244 adegan, 882 baris subtitle. Master −17,0 LUFS.
+- Thumbnail `out-v10/` (mt/lm, script `projects/thumbs-v10.py`), deskripsi `naskah/video10-deskripsi.md`.
 
 ### Detail video 6
 - Naskah ±2.620 kata. Hook: Helvidius Priskus vs Vespasianus. Bagian 1: "dua tali" manipulasi (Epictetus). Bagian 2: Fabricius dan Pirrus. 9 kebiasaan, Penutup.
@@ -98,7 +101,7 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
   - Rekomendasi A/B: dm1 vs jd1.
 
 ### Seed musik terpakai
-- Video 6: 83 (seed video lain tidak tercatat — pakai seed baru tiap video).
+- Video 6: 83 · video 7: 107 · video 8: 211 · video 9: 307 · video 10: 410 (pakai seed baru tiap video).
 
 ## 4. Konteks teknis
 - Remotion 4.0.290 + React 18.3.1. Komposisi 1920×1080, 30 fps, membaca `src/timeline.json`.
