@@ -1,0 +1,543 @@
+{
+ "words": "/home/user/work/v10/words.json",
+ "duration": 1837.32,
+ "script": [
+  "../naskah/video10-elevenlabs-1.txt",
+  "../naskah/video10-elevenlabs-2.txt",
+  "../naskah/video10-elevenlabs-3.txt"
+ ],
+ "imgdir": "../video/public/img",
+ "voiceFile": "voice.wav",
+ "musicFile": "music.wav",
+ "musicVolume": 0.16,
+ "seed": 410,
+ "sceneLen": 7.6,
+ "maxChars": 40,
+ "replace": {},
+ "scenes": [
+  {
+   "at": "Pernahkah Anda merasa lelah, padahal",
+   "img": 437860
+  },
+  {
+   "at": "Mungkin itu teman yang setiap kali",
+   "img": 435691
+  },
+  {
+   "at": "Dan anehnya, Anda tetap bertahan",
+   "img": 437159
+  },
+  {
+   "at": "Jika Anda pernah merasakan salah satu",
+   "img": 435981
+  },
+  {
+   "at": "Banyak orang mengira bahwa menjauh",
+   "img": 439333
+  },
+  {
+   "at": "Ini bukan tentang membenci orang lain",
+   "img": 437941
+  },
+  {
+   "at": "Para filsuf Stoa sudah membicarakan",
+   "img": 438949
+  },
+  {
+   "at": "Sebelum kita mulai, jangan lupa",
+   "img": 438670
+  },
+  {
+   "at": "Orang toxic bukanlah orang yang sekadar",
+   "img": 437895
+  },
+  {
+   "at": "Ada juga alasan yang lebih halus",
+   "img": 436821
+  },
+  {
+   "at": "Lalu, bagaimana cara mengenalinya",
+   "img": 436884
+  },
+  {
+   "at": "Marcus Aurelius, kaisar Roma yang menulis",
+   "img": 441768
+  },
+  {
+   "at": "Bayangkan Anda menyiram sebuah tanaman",
+   "img": 437656
+  },
+  {
+   "at": "Pernahkah Anda menghabiskan bertahun-tahun",
+   "img": 437099
+  },
+  {
+   "at": "Dalam Stoikisme, ada satu prinsip yang",
+   "img": 436942
+  },
+  {
+   "at": "Ada seseorang yang bertahan dalam pertemanan",
+   "img": 437779
+  },
+  {
+   "at": "Bayangkan Anda mencoba mengajari ikan",
+   "img": 437546
+  },
+  {
+   "at": "Pernahkah Anda memperhatikan bahwa setelah",
+   "img": 437925
+  },
+  {
+   "at": "Para filsuf Stoa sangat memahami kekuatan lingkungan",
+   "img": 437103
+  },
+  {
+   "at": "Seneca menulis hal yang sama dalam salah satu",
+   "img": 437487
+  },
+  {
+   "at": "Di kehidupan sehari-hari, ini terlihat sangat jelas",
+   "img": 437585
+  },
+  {
+   "at": "Bayangkan sebuah pohon muda",
+   "img": 437998
+  },
+  {
+   "at": "Pernahkah Anda bangun pagi dengan perasaan",
+   "img": 440729
+  },
+  {
+   "at": "Seneca menulis sebuah buku tentang ketenangan",
+   "img": 437164
+  },
+  {
+   "at": "Marcus Aurelius juga menulis bahwa tidak",
+   "img": 436005
+  },
+  {
+   "at": "Bayangkan sebuah rumah",
+   "img": 437102
+  },
+  {
+   "at": "Latihannya, perhatikan perasaan Anda setelah",
+   "img": 435979
+  },
+  {
+   "at": "Pernahkah Anda disakiti oleh seseorang",
+   "img": 436006
+  },
+  {
+   "at": "Marcus Aurelius memberi nasihat yang sangat dalam",
+   "img": 438644
+  },
+  {
+   "at": "Setiap pagi, Marcus juga mempersiapkan",
+   "img": 436086
+  },
+  {
+   "at": "Anda mungkin melihat dua orang",
+   "img": 438123
+  },
+  {
+   "at": "Bayangkan Anda digigit ular",
+   "img": 436653
+  },
+  {
+   "at": "Dan perlu diingat, memaafkan tidak sama",
+   "img": 436657
+  },
+  {
+   "at": "Pernahkah Anda merasa bahwa satu-satunya",
+   "img": 435570
+  },
+  {
+   "at": "Ini sangat penting, terutama ketika orang toxic",
+   "img": 436965
+  },
+  {
+   "at": "Epictetus memberi pelajaran yang sangat menarik",
+   "img": 436619
+  },
+  {
+   "at": "Ada seorang anak yang orang tuanya",
+   "img": 437817
+  },
+  {
+   "at": "Bayangkan api unggun",
+   "img": 437191
+  },
+  {
+   "at": "Pernahkah Anda terjebak dalam perdebatan",
+   "img": 435868
+  },
+  {
+   "at": "Epictetus memberi contoh yang sangat cerdas",
+   "img": 437475
+  },
+  {
+   "at": "ini juga berlaku saat Anda memutuskan untuk menjauh",
+   "img": 436322
+  },
+  {
+   "at": "Bayangkan dua orang yang menarik tali",
+   "img": 435599
+  },
+  {
+   "at": "Ketika Anda tidak lagi butuh kata terakhir",
+   "img": 438551
+  },
+  {
+   "at": "Pernahkah Anda bertahan dalam sebuah pertemanan",
+   "img": 437812
+  },
+  {
+   "at": "Seneca sangat memahami ketakutan ini",
+   "img": 438641
+  },
+  {
+   "at": "Kesendirian yang dipilih dengan sadar",
+   "img": 437640
+  },
+  {
+   "at": "Seseorang keluar dari lingkaran pertemanan",
+   "img": 437030
+  },
+  {
+   "at": "Bayangkan sebuah gelas",
+   "img": 436023
+  },
+  {
+   "at": "Latihannya, sisihkan satu malam",
+   "img": 436827
+  },
+  {
+   "at": "Sejauh ini, kita sudah berbicara",
+   "img": 436986
+  },
+  {
+   "at": "Para filsuf Stoa selalu memulai dari diri sendiri",
+   "img": 435615
+  },
+  {
+   "at": "Seneca sendiri melakukan ini setiap malam",
+   "img": 438951
+  },
+  {
+   "at": "Bayangkan sebuah sungai",
+   "img": 437518
+  },
+  {
+   "at": "Ketika Anda berani bercermin",
+   "img": 437313
+  },
+  {
+   "at": "Kita sudah membahas delapan tanda",
+   "img": 438030
+  },
+  {
+   "at": "Tetapi ingatlah satu hal penting. Menjauh",
+   "img": 437304
+  },
+  {
+   "at": "Dan jika saat ini Anda sedang berada",
+   "img": 436535
+  },
+  {
+   "at": "Jika video ini bermanfaat bagi Anda",
+   "img": 435906
+  },
+  {
+   "at": "Terima kasih sudah menonton sampai akhir",
+   "img": 437683
+  }
+ ],
+ "chapters": [
+  {
+   "at": "Sebelum masuk ke delapan tanda itu",
+   "num": "PENGANTAR",
+   "title": "Mengapa Kita Bertahan"
+  },
+  {
+   "at": "Tanda pertama. Anda berhenti",
+   "num": "I",
+   "title": "Berhenti Mengubah Orang Lain"
+  },
+  {
+   "at": "Tanda kedua. Anda sadar",
+   "num": "II",
+   "title": "Lingkungan Membentuk Diri Anda"
+  },
+  {
+   "at": "Tanda ketiga. Anda menjaga",
+   "num": "III",
+   "title": "Ketenangan Adalah Harta"
+  },
+  {
+   "at": "Tanda keempat. Anda tidak lagi",
+   "num": "IV",
+   "title": "Tidak Membalas Racun dengan Racun"
+  },
+  {
+   "at": "Tanda kelima. Anda bisa menjaga",
+   "num": "V",
+   "title": "Menjaga Jarak tanpa Membenci"
+  },
+  {
+   "at": "Tanda keenam. Anda tidak lagi",
+   "num": "VI",
+   "title": "Tidak Butuh Kata Terakhir"
+  },
+  {
+   "at": "Tanda ketujuh. Anda tidak lagi",
+   "num": "VII",
+   "title": "Tidak Takut Sendirian"
+  },
+  {
+   "at": "Tanda kedelapan, dan inilah",
+   "num": "VIII",
+   "title": "Berani Bercermin"
+  },
+  {
+   "at": "Kita sudah membahas delapan tanda",
+   "num": "PENUTUP",
+   "title": "Lingkungan yang Pantas untuk Hidup Anda"
+  }
+ ],
+ "pool": [
+  435570,
+  435599,
+  435615,
+  435626,
+  435627,
+  435646,
+  435647,
+  435673,
+  435684,
+  435691,
+  435702,
+  435707,
+  435708,
+  435723,
+  435749,
+  435750,
+  435809,
+  435839,
+  435842,
+  435843,
+  435857,
+  435858,
+  435862,
+  435868,
+  435870,
+  435872,
+  435879,
+  435905,
+  435906,
+  435908,
+  435923,
+  435964,
+  435979,
+  435981,
+  436005,
+  436006,
+  436012,
+  436023,
+  436025,
+  436033,
+  436057,
+  436062,
+  436063,
+  436064,
+  436080,
+  436081,
+  436084,
+  436085,
+  436086,
+  436119,
+  436120,
+  436192,
+  436223,
+  436322,
+  436329,
+  436441,
+  436448,
+  436451,
+  436454,
+  436455,
+  436489,
+  436490,
+  436535,
+  436553,
+  436555,
+  436556,
+  436557,
+  436558,
+  436559,
+  436596,
+  436597,
+  436598,
+  436599,
+  436600,
+  436601,
+  436647,
+  436648,
+  436652,
+  436653,
+  436704,
+  436774,
+  436784,
+  436787,
+  436817,
+  436821,
+  436826,
+  436827,
+  436830,
+  436831,
+  436832,
+  436838,
+  436849,
+  436863,
+  436884,
+  436885,
+  436927,
+  436947,
+  436955,
+  436965,
+  436969,
+  436974,
+  436995,
+  437030,
+  437039,
+  437040,
+  437041,
+  437042,
+  437043,
+  437079,
+  437094,
+  437097,
+  437099,
+  437102,
+  437103,
+  437159,
+  437161,
+  437171,
+  437179,
+  437191,
+  437192,
+  437219,
+  437299,
+  437300,
+  437301,
+  437302,
+  437304,
+  437313,
+  437314,
+  437426,
+  437430,
+  437431,
+  437433,
+  437436,
+  437460,
+  437461,
+  437467,
+  437468,
+  437471,
+  437472,
+  437474,
+  437475,
+  437481,
+  437510,
+  437514,
+  437515,
+  437517,
+  437518,
+  437545,
+  437546,
+  437547,
+  437548,
+  437549,
+  437585,
+  437586,
+  437588,
+  437589,
+  437590,
+  437636,
+  437640,
+  437643,
+  437647,
+  437656,
+  437658,
+  437659,
+  437680,
+  437682,
+  437683,
+  437755,
+  437760,
+  437779,
+  437812,
+  437817,
+  437836,
+  437846,
+  437852,
+  437860,
+  437887,
+  437888,
+  437895,
+  437925,
+  437935,
+  437941,
+  437953,
+  437968,
+  437973,
+  437987,
+  437990,
+  437998,
+  438011,
+  438015,
+  438023,
+  438030,
+  438100,
+  438101,
+  438102,
+  438106,
+  438116,
+  438117,
+  438123,
+  438129,
+  438130,
+  438144,
+  438374,
+  438375,
+  438380,
+  438449,
+  438510,
+  438551,
+  438618,
+  438634,
+  438635,
+  438641,
+  438644,
+  438645,
+  438670,
+  438677,
+  438738,
+  438820,
+  438849,
+  438949,
+  438951,
+  439333,
+  440727,
+  440729,
+  441364,
+  441768,
+  839044,
+  901617,
+  436619,
+  436657,
+  436942,
+  436986,
+  437164,
+  437487
+ ]
+}
