@@ -12,7 +12,17 @@ Banyak orang mengira bahwa menjauh adalah tanda kelemahan. Tetapi para filsuf St
 Dalam video ini, Anda akan belajar cara mengenali orang toxic dan mengapa kita sering sulit meninggalkannya. Setelah itu, ada delapan tanda kedewasaan, masing-masing disertai contoh sehari-hari dan latihan sederhana. Anda juga akan mendengar perumpamaan jelaga dari Epictetus, renungan pagi Marcus Aurelius sebelum menghadapi orang-orang yang sulit, dan jawaban cerdas Epictetus saat dijelek-jelekkan. Tanda terakhir mungkin akan mengejutkan Anda, karena tanda itu tidak berbicara tentang orang lain, tetapi tentang diri kita sendiri.
 
 ⏱️ BAB
-(diisi setelah timeline)
+00:00 Pembuka: Lelah setelah bertemu satu orang
+02:13 Pengantar: Mengapa Kita Bertahan
+04:59 I. Berhenti Mengubah Orang Lain
+07:52 II. Lingkungan Membentuk Diri Anda
+10:30 III. Ketenangan Adalah Harta
+13:29 IV. Tidak Membalas Racun dengan Racun
+16:48 V. Menjaga Jarak tanpa Membenci
+19:45 VI. Tidak Butuh Kata Terakhir
+22:35 VII. Tidak Takut Sendirian
+25:16 VIII. Berani Bercermin
+28:27 Penutup: Lingkungan yang Pantas untuk Hidup Anda
 
 📚 SUMBER
 • Epictetus, *Enchiridion*, 1, 30, 33, dan 51
