@@ -78,6 +78,13 @@ Channel YouTube faceless berbahasa Indonesia tentang filsafat Stoa. Gaya: narasi
   - Daftar gambar video 5 tidak tersimpan, jadi dipilih potret Met yang sesuai tema.
   - Rekomendasi A/B: ke1 vs eb1.
 
+### Detail video 11
+- Judul: 7 Tanda Anda Lebih KUAT dari yang Anda Kira | Stoikisme (durasi tidak disebut; diasumsikan 30 menit seperti video 10).
+- Naskah `naskah/video11-lebih-kuat-dari-yang-anda-kira.md`: ±3.817 kata, tujuh tanda kekuatan, 3 file ElevenLabs (9.692 / 8.435 / 8.287 karakter).
+- Kisah: Epictetus (budak, pincang, diusir dari Roma), Marcus dan pemberontakan Avidius Kasius, Rustikus (Meditasi 1.7), buku Meditasi ditulis di tepi Danube.
+- CTA "Saya lebih kuat dari yang saya kira."
+- Status: naskah terkirim, menunggu mp3. Rencana seed musik 509.
+
 ### Detail video 10
 - Judul: Mengapa Menjauh dari Orang Toxic itu Tanda KEDEWASAAN | Stoikisme (target 30 menit, awalnya 25 menit).
 - Naskah `naskah/video10-menjauh-dari-orang-toxic.md`: ±3.847 kata, delapan tanda kedewasaan, 3 file ElevenLabs.
