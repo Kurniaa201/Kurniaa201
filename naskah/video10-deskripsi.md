@@ -32,7 +32,7 @@ Dalam video ini, Anda akan belajar cara mengenali orang toxic dan mengapa kita s
 
 #Stoikisme #FilsafatStoa #OrangToxic #Kedewasaan #MarcusAurelius #Epictetus #Seneca #PengembanganDiri #KesehatanMental
 
-## Tag
+## Tag (333 karakter)
 stoikisme, filsafat stoa, orang toxic, hubungan toxic, teman toxic, keluarga toxic, kedewasaan, dewasa secara emosional, menjaga jarak, batasan diri, ketenangan batin, kesehatan mental, marcus aurelius, epictetus, seneca, stoikisme indonesia, filosofi teras, pengembangan diri, motivasi hidup, mental kuat, self improvement, stoicism
 
 ## Thumbnail (gaya teks tebal, lukisan dari video)
