@@ -1,5 +1,5 @@
 # STATUS: Vintage Dossier project
-Current stage: **Stage 2 - Research** (active video: 02-videos/marsinah-1993/STATUS.md)
+Current stage: **Stage 3 - Length** (active video: 02-videos/marsinah-1993/STATUS.md)
 Viewer language: Indonesian (Bahasa Indonesia)
 
 ## Setup (2026-12-06)
