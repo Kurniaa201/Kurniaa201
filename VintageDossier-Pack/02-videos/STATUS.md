@@ -1,5 +1,5 @@
 # STATUS: Vintage Dossier project
-Current stage: **Stage 1 - Topics** (10 ideas delivered, waiting for the viewer's choice)
+Current stage: **Stage 1 - Topics** (round 2: Indonesian history, 10 ideas delivered, waiting for choice)
 Viewer language: Indonesian (Bahasa Indonesia)
 
 ## Setup (2026-12-06)
@@ -11,4 +11,5 @@ Viewer language: Indonesian (Bahasa Indonesia)
 - Stage 1: `02-videos/_stage1-topics.md`
 
 ## Decisions
-- (none yet; topic not chosen)
+- Niche narrowed by viewer: Indonesian history (round 2 topics)
+- Topic not chosen yet
