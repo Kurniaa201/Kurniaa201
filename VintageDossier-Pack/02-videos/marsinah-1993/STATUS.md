@@ -1,10 +1,15 @@
 # STATUS: marsinah-1993
-Current stage: **Stage 3 - Length** (menu shown, waiting for choice + narration language)
-Language: viewer writes Indonesian. Narration language to confirm at Stage 3/4.
+Current stage: **Stage 4 - Script** (delivered, waiting for "next" / changes)
+Language: viewer writes Indonesian. Narration: Indonesian.
 ## Decisions
 - Topic: Kasus Marsinah (1993), chosen from Stage 1 round 2 (#10)
+- Length: option 5 = 10 min. Indonesian is read slower (~130 words/min), so script targets ~1350 spoken words instead of 1500
+- Stage 7 note: bundled aligner (pocketsphinx en-us) is English-only -> use a multilingual aligner (e.g. faster-whisper word timestamps, Indonesian) or the silence-map fallback
 - Map: yes after all (Porong -> Kodim -> Wilangan, East Java)
 ## Files
 - research.md
+- script.md (1226 words written / 1350 spoken)
+- script_spoken.txt
+- vo-instructions.md
 ## Stage 3 menu (render estimate = 0.083 s/frame x 30 x seconds; heavy scenes up to ~2x)
 1) 2 min ~5 min render · 2) 3 min ~8 · 3) 5 min ~13 · 4) 8 min ~20 · 5) 10 min ~25 · 6) 12 min ~30 · 7) 15 min ~38 · 8) 20 min ~50
