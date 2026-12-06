@@ -1,5 +1,5 @@
 # STATUS: Vintage Dossier project
-Current stage: **Stage 1 - Topics** (round 2: Indonesian history, 10 ideas delivered, waiting for choice)
+Current stage: **Stage 2 - Research** (active video: 02-videos/marsinah-1993/STATUS.md)
 Viewer language: Indonesian (Bahasa Indonesia)
 
 ## Setup (2026-12-06)
@@ -12,4 +12,4 @@ Viewer language: Indonesian (Bahasa Indonesia)
 
 ## Decisions
 - Niche narrowed by viewer: Indonesian history (round 2 topics)
-- Topic not chosen yet
+- Topic chosen: #10 Kasus Marsinah (1993) -> slug marsinah-1993
