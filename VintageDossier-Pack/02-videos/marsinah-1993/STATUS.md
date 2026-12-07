@@ -30,3 +30,4 @@ Language: viewer writes Indonesian. Narration: Indonesian.
 - Exports: 99-exports/marsinah-1993.mp4, marsinah-1993-voiceover.mp3, marsinah-1993-credits.txt
 - QA v1 -> fixes: year rolls clamped to land >=0.8 s before the camera leaves (plan.py), empty holds before UPAH / MA print / DUGAAN, VERSI PENYIDIK label lifted, final portrait framing, KEADILAN label earlier
 - Delivered 2026-12-07: marsinah-1993.mp4 (586.2 s, 434 MB master) + marsinah-1993-web.mp4 (276 MB, sent to viewer; send limit 400 MB)
+- Thumbnails: 99-exports/marsinah-1993-thumbnail-A.jpg (question) / -B.jpg (1993 vs 2025 contrast); source src/videos/marsinah/Thumbnail.tsx (Stills MarsinahThumbA/B)
