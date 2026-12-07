@@ -8,12 +8,31 @@ def bp(x, lo, hi):
 def save(name, x):
     x = x / (np.max(np.abs(x)) + 1e-9) * 0.708; n = int(0.003 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
     w = wave.open(f'{out}/{name}.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes()); w.close()
-def key(var=0):
-    x = t(0.09); body = 900 + 300 * var
-    clack = bp(rng.standard_normal(len(x)), 1500, 7000) * np.exp(-x * 120)
-    thud = np.sin(2 * np.pi * body * x) * np.exp(-x * 90) * 0.5 + np.sin(2 * np.pi * 180 * x) * np.exp(-x * 60) * 0.6
-    return clack + thud
-for i in range(4): save(f'key{i}', key(i / 3))
+def strike(x, modes, drive, decay):
+    """modal hit: short noise burst exciting a few damped resonances (metal typebar / key)"""
+    exc = rng.standard_normal(len(x)) * np.exp(-x * drive)
+    X = np.fft.rfft(exc); f = np.fft.rfftfreq(len(x), 1 / SR); H = np.zeros_like(f)
+    for fm, q in modes: H += 1 / (1 + ((f - fm) / (fm / q)) ** 2)
+    return np.fft.irfft(X * H, len(x)) * np.exp(-x * decay)
+def key(seed, space=False):
+    """mechanical typewriter keystroke: hard type-bar strike on the platen + low body knock + softer key release"""
+    r = np.random.default_rng(100 + seed); x = t(0.16)
+    if space:  # space bar: duller, lower, wider bar with a little rattle, no type-bar
+        hit = strike(x, [(r.uniform(700, 900), 6), (r.uniform(1500, 1900), 8)], 900, 60)
+        body = bp(rng.standard_normal(len(x)), 90, 450) * np.exp(-x * 38) * 1.4
+        rattle = bp(rng.standard_normal(len(x)), 1500, 4500) * np.exp(-np.abs(x - 0.012) * 160) * 0.12
+        y = hit * 0.7 + body + rattle
+    else:
+        modes = [(r.uniform(1800, 2600), 14), (r.uniform(3200, 4400), 18), (r.uniform(5200, 7000), 22)]
+        hit = strike(x, modes, 2500, r.uniform(90, 140))
+        snap = bp(rng.standard_normal(len(x)), 4000, 12000) * np.exp(-x * 900) * 0.6
+        body = bp(rng.standard_normal(len(x)), r.uniform(120, 180), r.uniform(450, 650)) * np.exp(-x * r.uniform(45, 70)) * 0.9
+        y = hit + snap + body
+    rel_t = r.uniform(0.035, 0.06); rel = np.zeros(len(x)); a = int(rel_t * SR)
+    rx = x[:len(x) - a]; rel[a:] = strike(rx, [(r.uniform(1200, 1800), 8), (r.uniform(2600, 3400), 10)], 3000, 160) * 0.22
+    return y + rel
+for i in range(12): save(f'key{i}', key(i))
+for i in range(3): save(f'space{i}', key(50 + i, space=True))
 # carriage return: ratchet zip + bell
 x = t(0.7); zz = bp(rng.standard_normal(len(x)), 800, 4000) * (np.sin(2 * np.pi * 38 * x) > 0.2) * np.exp(-x * 3) * 0.5
 bell = (np.sin(2 * np.pi * 2093 * x) + 0.5 * np.sin(2 * np.pi * 4186 * x)) * np.exp(-x * 6)

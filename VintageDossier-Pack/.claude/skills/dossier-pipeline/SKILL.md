@@ -34,7 +34,7 @@ Let `V=02-videos/<slug>`, `E=00-setup/engine`, `PUB=$E/public/<slug>`, `SRC=$E/s
   `python3 00-setup/tools/make_map.py 01-assets/maps/world_<Y>.geojson $PUB/map_<name>.json --lon0 .. --lon1 .. --lat-top ..`
   (region centred with ≥ 25 % margin; check the printed area names, e.g. "Germany", "Poland", "USSR", "British Raj").
 - Textures for this video: `python3 00-setup/tools/make_textures.py $E/public --seed <new number>` (record the seed in the ledger).
-- SFX library is already in `$E/public/sfx` (keys0-3, carriage, paper, whip, boom, burst, stamp, pen, string, pin, tick,
+- SFX library is already in `$E/public/sfx` (key0-11, space0-2, carriage, paper, whip, boom, burst, stamp, pen, string, pin, tick,
   beep, projector, flash, plane, tank).
 
 ## 5 Build

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """mix.py <timeline.json> <voice.mp3|wav> <sfx_dir> <out.wav> : voice + SFX derived from timeline events (type -> key per char, roll -> tick per step)."""
-import json, sys, wave, subprocess, numpy as np
+import json, os, sys, wave, subprocess, numpy as np
 tl, vo, sd, out = sys.argv[1:5]; T = json.load(open(tl)); SR = 48000; N = int(T['duration'] * SR) + SR
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', vo, '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True).stdout
 v = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; mix = np.zeros(N, np.float32); mix[:len(v)] += v[:N]
@@ -15,9 +15,17 @@ def put(n, t, db, loop=False, offset=0.0):
 rng = np.random.default_rng(5)
 for k, e in T['ev'].items():
     if e['kind'] == 'type':
+        # human-sounding typing that stays locked to the on-screen characters: each stroke lands within
+        # ~25 % of a character slot of its glyph (no drift), varied force, 12 key + 3 space-bar variants
+        slot = 1 / e['cps']; nk = 12 if os.path.exists(f'{sd}/key11.wav') else 4; ns = 3 if os.path.exists(f'{sd}/space0.wav') else 0
         for i, ch in enumerate(e['text']):
-            if ch != ' ': put(f'key{rng.integers(4)}', e['t'] + i / e['cps'] + rng.uniform(-0.006, 0.006), -17 + rng.uniform(-2, 2))
-        if e.get('ding'): put('carriage', e['t'] + len(e['text']) / e['cps'] + 0.05, -22)
+            tt = e['t'] + i * slot + rng.uniform(-0.25, 0.25) * slot
+            if ch == ' ':
+                if ns: put(f'space{rng.integers(ns)}', tt, -25 + rng.uniform(-1.5, 1.5))
+                continue
+            heavy = ch.isupper() or ch.isdigit() or ch in '.,:?!'
+            put(f'key{rng.integers(nk)}', tt, -20 + rng.normal(0, 1.8) + (1.0 if heavy else 0))
+        # no bell per label: a typewriter only rings near the end of a paper line, so a ding on every long label sounds fake
     if e['kind'] == 'roll':
         steps = e['to'] - e['from']
         for i in range(steps + 1):

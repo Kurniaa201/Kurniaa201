@@ -31,3 +31,4 @@ Language: viewer writes Indonesian. Narration: Indonesian.
 - QA v1 -> fixes: year rolls clamped to land >=0.8 s before the camera leaves (plan.py), empty holds before UPAH / MA print / DUGAAN, VERSI PENYIDIK label lifted, final portrait framing, KEADILAN label earlier
 - Delivered 2026-12-07: marsinah-1993.mp4 (586.2 s, 434 MB master) + marsinah-1993-web.mp4 (276 MB, sent to viewer; send limit 400 MB)
 - Thumbnails: 99-exports/marsinah-1993-thumbnail-A.jpg (question) / -B.jpg (1993 vs 2025 contrast); source src/videos/marsinah/Thumbnail.tsx (Stills MarsinahThumbA/B)
+- Typing SFX v2 (viewer asked for more natural typing): 12 modal-synth typewriter keys (strike + body + release) + 3 space-bar sounds, humanised timing within ±25 % of a character slot (stays locked to the glyphs), varied force, no bell per label. Audio remuxed into both MP4s (no video re-render)
