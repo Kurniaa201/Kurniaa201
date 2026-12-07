@@ -1,5 +1,5 @@
 # STATUS: marsinah-1993
-Current stage: **Stage 6 - Collect material** (complete, waiting for "start")
+Current stage: **Stage 7 - Build** (viewer wrote "start"; final chunked render running)
 Language: viewer writes Indonesian. Narration: Indonesian.
 ## Decisions
 - Topic: Kasus Marsinah (1993), chosen from Stage 1 round 2 (#10)
@@ -21,3 +21,10 @@ Language: viewer writes Indonesian. Narration: Indonesian.
 - C (AI) received 11/11 (batch 2), all 1264x848
 - 07_yudi_susanto: SKIPPED by viewer (watermark) -> typed name card instead
 - Batch 2 voiceover identical to batch 1
+
+## Stage 7 - build
+- Plan: plan.md; generator plan.py (run from pack root) -> engine/public/marsinah/scenes.json + timeline.json
+- VO trimmed 647.7 -> 585.2 s (vo/voiceover-trimmed.wav); alignment faster-whisper small id (84 % matched)
+- Mix: engine/public/marsinah/mix.wav, loudnorm -17.2 LUFS, TP -1.4 dBTP
+- Render: render_long.sh Marsinah, 60 s chunks in 99-exports/.chunks_Marsinah (resumable; delete a chunk to redo it)
+- Exports: 99-exports/marsinah-1993.mp4, marsinah-1993-voiceover.mp3, marsinah-1993-credits.txt
