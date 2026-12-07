@@ -1,5 +1,5 @@
 # STATUS: marsinah-1993
-Current stage: **Stage 7 - Build** (viewer wrote "start"; final chunked render running)
+Current stage: **Stage 7 - Delivered** (waiting for change requests)
 Language: viewer writes Indonesian. Narration: Indonesian.
 ## Decisions
 - Topic: Kasus Marsinah (1993), chosen from Stage 1 round 2 (#10)
@@ -28,3 +28,5 @@ Language: viewer writes Indonesian. Narration: Indonesian.
 - Mix: engine/public/marsinah/mix.wav, loudnorm -17.2 LUFS, TP -1.4 dBTP
 - Render: render_long.sh Marsinah, 60 s chunks in 99-exports/.chunks_Marsinah (resumable; delete a chunk to redo it)
 - Exports: 99-exports/marsinah-1993.mp4, marsinah-1993-voiceover.mp3, marsinah-1993-credits.txt
+- QA v1 -> fixes: year rolls clamped to land >=0.8 s before the camera leaves (plan.py), empty holds before UPAH / MA print / DUGAAN, VERSI PENYIDIK label lifted, final portrait framing, KEADILAN label earlier
+- Delivered 2026-12-07: marsinah-1993.mp4 (586.2 s, 434 MB master) + marsinah-1993-web.mp4 (276 MB, sent to viewer; send limit 400 MB)
