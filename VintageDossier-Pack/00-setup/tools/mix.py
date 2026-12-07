@@ -13,18 +13,19 @@ def put(n, t, db, loop=False, offset=0.0):
     if loop: x = np.tile(x, int(np.ceil((N - a) / len(x))) + 1)
     x = x[:max(0, N - a)]; mix[a:a + len(x)] += x * g
 rng = np.random.default_rng(5)
+import glob; NK = len(glob.glob(f'{sd}/key*.wav')); NS = len(glob.glob(f'{sd}/space*.wav'))  # however many key / space-bar samples the sfx dir holds
 for k, e in T['ev'].items():
     if e['kind'] == 'type':
         # human-sounding typing that stays locked to the on-screen characters: each stroke lands within
         # ~25 % of a character slot of its glyph (no drift), varied force, 12 key + 3 space-bar variants
-        slot = 1 / e['cps']; nk = 12 if os.path.exists(f'{sd}/key11.wav') else 4; ns = 3 if os.path.exists(f'{sd}/space0.wav') else 0
+        slot = 1 / e['cps']; nk = NK; ns = NS
         for i, ch in enumerate(e['text']):
             tt = e['t'] + i * slot + rng.uniform(-0.25, 0.25) * slot
             if ch == ' ':
-                if ns: put(f'space{rng.integers(ns)}', tt, -25 + rng.uniform(-1.5, 1.5))
+                if ns: put(f'space{rng.integers(ns)}', tt, -26 + rng.uniform(-1.5, 1.5))
                 continue
             heavy = ch.isupper() or ch.isdigit() or ch in '.,:?!'
-            put(f'key{rng.integers(nk)}', tt, -20 + rng.normal(0, 1.8) + (1.0 if heavy else 0))
+            put(f'key{rng.integers(nk)}', tt, -23 + rng.normal(0, 1.8) + (1.0 if heavy else 0))
         # no bell per label: a typewriter only rings near the end of a paper line, so a ding on every long label sounds fake
     if e['kind'] == 'roll':
         steps = e['to'] - e['from']
