@@ -392,7 +392,7 @@ c.string(pm['_pin'], (7000, 1910), jb.t + 0.8, 0.45, 70)
 c.title(6450, 2480, 'MALAM 5 MEI, SIDOARJO', km.ts[2], 40)
 c.shot(jb.t - 0.3, 6450, 2150, 0.95)
 ka = cue('keterlibatan aparat keamanan'); tpd = cue('tidak pernah dibuktikan'); ta = cue('Tidak ada satu pun aparat')
-c.title(8600, 850, 'DUGAAN: KETERLIBATAN APARAT', ka.t, 40, red=True)
+c.title(8600, 850, 'DUGAAN: KETERLIBATAN APARAT', ka.t - 0.35, 40, red=True)
 c.title(8600, 1000, 'TIDAK PERNAH DIBUKTIKAN', tpd.t, 44)
 c.tape(8600, 1200, 'APARAT YANG DIADILI: 0', ta.t, size=36)
 c.shot(ka.t - 0.4, 8600, 1000, 1.0)
@@ -425,12 +425,12 @@ c.date(6500, 540, '10 NOVEMBER', y25.t, yc, 1998); c.shot(y25.t - 0.3, 6500, 600
 c.print('13_pahlawan_2025.jpg', 6500, 1600, 880, isn.t - 0.1, r=-1.5, labels=[('ISTANA NEGARA', isn.ts[2]), ('PAHLAWAN NASIONAL', pn.ts[1], 'red')], below=[('BURUH PERTAMA PENERIMA GELAR', bp.t)])
 c.shot(isn.t - 0.3, 6500, 1650, 1.0)
 mw = cue('Marsini dan Wijiyati'); bs = cue('belum selesai')
-c.print('14_keluarga.jpg', 8300, 1550, 860, mw.t - 0.1, r=2, labels=[('MARSINI & WIJIYATI', mw.t + 0.1), ('ATAS NAMA KELUARGA', mw.e + 0.3)], below=[('KEADILAN: BELUM SELESAI', bs.t, 'red')])
+c.print('14_keluarga.jpg', 8300, 1550, 860, mw.t - 0.1, r=2, labels=[('MARSINI & WIJIYATI', mw.t + 0.1), ('ATAS NAMA KELUARGA', mw.e + 0.3)], below=[('KEADILAN: BELUM SELESAI', cue('perjuangan mencari keadilan').t, 'red')])
 c.shot(mw.t - 0.3, 8300, 1600, 1.0)
 nk = cue('Negara kini menyebutnya pahlawan'); sy7 = cue('Siapa yang membunuhnya'); r55 = cue('lima ratus lima puluh rupiah sehari'); ny = cue('dengan nyawanya'); bt = cue('berkasnya masih terbuka')
 fin = c.print('01_marsinah.jpg', 10300, 900, 600, nk.t - 0.1, r=1.5, labels=[('MARSINAH', nk.t + 0.1), ('1969 - 1993', nk.t + 0.5), ('PAHLAWAN NASIONAL', nk.ts[3], 'red')])
 c.title(10300, 1500, 'PELAKU: ?', sy7.ts[2], 48, red=True)
-c.shot(nk.t - 0.3, 10300, 980, 1.0)
+c.shot(nk.t + 0.1, 10300, 960, 0.9)
 c.num(10300, 1800, [(r55.t, 0), (r55.t + 0.9, 550)], prefix='Rp', suffix=' / HARI', size=120)
 c.ellipse(10300, 1800, 520, 110, ny.t)
 c.shot(r55.t - 0.4, 10300, 1450, 0.85)
@@ -471,6 +471,16 @@ def addtype(l, base):
 for k, ch in enumerate(CHS):
     st, en = STARTS[k], ENDS[k]
     cam, whips = camera(ch, st, en)
+    # a year roll must land before the camera leaves its card
+    for e in ch.els:
+        if e['k'] != 'date': continue
+        prev = None
+        for kk in cam:
+            if kk['t'] > e['t'] + 0.3 and prev and (abs(kk['x'] - prev['x']) > 40 or abs(kk['y'] - prev['y']) > 40):
+                lim = prev['t'] - 0.8
+                if e['t2'] > lim: print(f"clamp roll {ch.id} {e['from']}->{e['to']}: t2 {e['t2']:.2f} -> {max(e['t'] + 0.6, lim):.2f}"); e['t2'] = round(max(e['t'] + 0.6, lim), 3)
+                break
+            prev = kk
     els = []
     for e in ch.els:
         e2 = shift(e, st)
