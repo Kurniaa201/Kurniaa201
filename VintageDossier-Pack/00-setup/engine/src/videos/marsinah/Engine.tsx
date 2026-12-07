@@ -44,8 +44,7 @@ const Ink: React.FC<{ circles?: Circle[]; marks?: Mark[] }> = ({ circles = [], m
   </svg>;
 
 const DateCard: React.FC<{ e: Extract<El, { k: "date" }> }> = ({ e }) => {
-  const { s } = useSec(); const size = e.size ?? 190; if (s < (e.dayT ?? e.t) - 0.05) return null;
-  const rule = useProg(e.t, 0.45); const dot = interpolate(s, [e.t2, e.t2 + 0.12], [0, 1], clamp); const yOp = interpolate(s, [e.t - 0.05, e.t + 0.12], [0, 1], clamp);
+  const { s } = useSec(); const rule = useProg(e.t, 0.45); const size = e.size ?? 190; if (s < (e.dayT ?? e.t) - 0.05) return null; const dot = interpolate(s, [e.t2, e.t2 + 0.12], [0, 1], clamp); const yOp = interpolate(s, [e.t - 0.05, e.t + 0.12], [0, 1], clamp);
   const land = interpolate(s, [e.t2, e.t2 + 0.25], [1.08, 1], clamp); const v = Math.round(interpolate(s, [e.t, e.t2], [e.from, e.to], { ...clamp, easing: Easing.out(Easing.quad) }));
   const half = size * 1.45;
   return <div style={{ position: "absolute", left: e.x - 1000, top: e.y - size * 0.7, width: 2000, height: size * 1.6 }}>
