@@ -1,5 +1,5 @@
 # STATUS: marsinah-1993
-Current stage: **Stage 6 - Collect material** (batch 1 received, waiting for more / "start")
+Current stage: **Stage 6 - Collect material** (complete, waiting for "start")
 Language: viewer writes Indonesian. Narration: Indonesian.
 ## Decisions
 - Topic: Kasus Marsinah (1993), chosen from Stage 1 round 2 (#10)
@@ -18,4 +18,6 @@ Language: viewer writes Indonesian. Narration: Indonesian.
 ## Stage 6 - received (in/, not committed: press photos + audio)
 - Voiceover: vo.mp3 (ElevenLabs, 10:47, mono 44.1 kHz, mean -26.8 dB)
 - B received 15/15: 01-15. Only 02 >= 1000 px; others 200-729 px (soft). 07 has a "datatempo" watermark.
-- C (AI) received 0/11: C01-C11 missing
+- C (AI) received 11/11 (batch 2), all 1264x848
+- 07_yudi_susanto: SKIPPED by viewer (watermark) -> typed name card instead
+- Batch 2 voiceover identical to batch 1
