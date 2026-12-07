@@ -1,0 +1,2920 @@
+{
+"fps": 30,
+"duration": 586.2,
+"ev": {
+"ty1": {
+"kind": "type",
+"t": 0.0,
+"text": "8 MEI",
+"cps": 16,
+"ding": false
+},
+"ro2": {
+"kind": "roll",
+"t": 0.7,
+"t2": 3.32,
+"from": 1990,
+"to": 1993
+},
+"ty3": {
+"kind": "type",
+"t": 5.3,
+"text": "WILANGAN, NGANJUK",
+"cps": 14.2,
+"ding": true
+},
+"ty4": {
+"kind": "type",
+"t": 6.66,
+"text": "JAWA TIMUR",
+"cps": 14,
+"ding": false
+},
+"ty5": {
+"kind": "type",
+"t": 10.96,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty6": {
+"kind": "type",
+"t": 12.9,
+"text": "USIA 24 TAHUN",
+"cps": 14,
+"ding": false
+},
+"ty7": {
+"kind": "type",
+"t": 16.6,
+"text": "MOGOK KERJA, 3 MEI 1993",
+"cps": 19.2,
+"ding": true
+},
+"ty8": {
+"kind": "type",
+"t": 21.38,
+"text": "PER HARI",
+"cps": 14,
+"ding": false
+},
+"ty9": {
+"kind": "type",
+"t": 23.5,
+"text": "KLIPING KORAN, 1993",
+"cps": 15.8,
+"ding": true
+},
+"ty10": {
+"kind": "type",
+"t": 25.66,
+"text": "1993   >>>   2025",
+"cps": 14.2,
+"ding": true
+},
+"ty11": {
+"kind": "type",
+"t": 31.08,
+"text": "PELAKU: ?",
+"cps": 14,
+"ding": false
+},
+"ty12": {
+"kind": "type",
+"t": 36.52,
+"text": "10 APRIL",
+"cps": 16,
+"ding": false
+},
+"ro13": {
+"kind": "roll",
+"t": 37.36,
+"t2": 39.92,
+"from": 1950,
+"to": 1969
+},
+"ty14": {
+"kind": "type",
+"t": 40.1,
+"text": "DESA NGLUNDO",
+"cps": 14,
+"ding": false
+},
+"ty15": {
+"kind": "type",
+"t": 40.8,
+"text": "KABUPATEN NGANJUK",
+"cps": 14.2,
+"ding": true
+},
+"ty16": {
+"kind": "type",
+"t": 46.02,
+"text": "MARSINI",
+"cps": 14,
+"ding": false
+},
+"ty17": {
+"kind": "type",
+"t": 46.9,
+"text": "WIJIYATI",
+"cps": 14,
+"ding": false
+},
+"ty18": {
+"kind": "type",
+"t": 49.92,
+"text": "NGLUNDO",
+"cps": 14,
+"ding": false
+},
+"ty19": {
+"kind": "type",
+"t": 51.96,
+"text": "SURABAYA 1989: PABRIK SEPATU BATA",
+"cps": 27.5,
+"ding": true
+},
+"ty20": {
+"kind": "type",
+"t": 60.887,
+"text": "PORONG, SIDOARJO 1990",
+"cps": 17.5,
+"ding": true
+},
+"ty21": {
+"kind": "type",
+"t": 63.618,
+"text": "PT CATUR PUTRA SURYA (CPS)",
+"cps": 21.7,
+"ding": true
+},
+"ty22": {
+"kind": "type",
+"t": 67.66,
+"text": "PABRIK JAM TANGAN",
+"cps": 14.2,
+"ding": true
+},
+"ty23": {
+"kind": "type",
+"t": 68.96,
+"text": "\u00b1 200 BURUH",
+"cps": 14,
+"ding": false
+},
+"ty24": {
+"kind": "type",
+"t": 74.58,
+"text": "UPAH PAS-PASAN",
+"cps": 14,
+"ding": false
+},
+"ty25": {
+"kind": "type",
+"t": 79.86,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty26": {
+"kind": "type",
+"t": 81.44,
+"text": "BERANI BICARA",
+"cps": 14,
+"ding": false
+},
+"ty27": {
+"kind": "type",
+"t": 88.58,
+"text": "PRESIDEN SOEHARTO",
+"cps": 14.2,
+"ding": true
+},
+"ty28": {
+"kind": "type",
+"t": 88.78,
+"text": "ORDE BARU",
+"cps": 14,
+"ding": false
+},
+"ty29": {
+"kind": "type",
+"t": 89.84,
+"text": "SATU SERIKAT RESMI",
+"cps": 15.0,
+"ding": true
+},
+"ty30": {
+"kind": "type",
+"t": 93.873,
+"text": "UPAH MURAH UNTUK INVESTOR",
+"cps": 20.8,
+"ding": true
+},
+"ty31": {
+"kind": "type",
+"t": 98.0,
+"text": "MOGOK = ANCAMAN",
+"cps": 14,
+"ding": true
+},
+"ty32": {
+"kind": "type",
+"t": 102.88,
+"text": "MILITER IKUT CAMPUR",
+"cps": 15.8,
+"ding": true
+},
+"ty33": {
+"kind": "type",
+"t": 116.68,
+"text": "SURAT EDARAN",
+"cps": 14,
+"ding": false
+},
+"ty34": {
+"kind": "type",
+"t": 114.44,
+"text": "GUBERNUR JAWA TIMUR",
+"cps": 15.8,
+"ding": true
+},
+"ty35": {
+"kind": "type",
+"t": 117.676,
+"text": "NO. 50 / 1992",
+"cps": 14,
+"ding": false
+},
+"ty36": {
+"kind": "type",
+"t": 123.42,
+"text": "NAIKKAN GAJI POKOK",
+"cps": 15.0,
+"ding": true
+},
+"ty37": {
+"kind": "type",
+"t": 126.18,
+"text": "SEBESAR 20 %",
+"cps": 14,
+"ding": false
+},
+"ty38": {
+"kind": "type",
+"t": 127.56,
+"text": "IMBAUAN, BUKAN PERINTAH",
+"cps": 19.2,
+"ding": true
+},
+"ty39": {
+"kind": "type",
+"t": 133.86,
+"text": "UPAH BURUH PT CPS",
+"cps": 14.2,
+"ding": true
+},
+"ty40": {
+"kind": "type",
+"t": 135.6,
+"text": "PER HARI",
+"cps": 14,
+"ding": false
+},
+"ty41": {
+"kind": "type",
+"t": 145.74,
+"text": "GAJI POKOK + 20 %",
+"cps": 14.2,
+"ding": true
+},
+"ty42": {
+"kind": "type",
+"t": 150.418,
+"text": "TUNJANGAN",
+"cps": 14,
+"ding": false
+},
+"ty43": {
+"kind": "type",
+"t": 153.98,
+"text": "GAJI POKOK = DASAR LEMBUR & PESANGON",
+"cps": 30.0,
+"ding": true
+},
+"ty44": {
+"kind": "type",
+"t": 155.786,
+"text": "TUNJANGAN = BISA HILANG",
+"cps": 19.2,
+"ding": true
+},
+"ty45": {
+"kind": "type",
+"t": 158.19,
+"text": "2 MEI: RAPAT BURUH",
+"cps": 15.0,
+"ding": true
+},
+"ty46": {
+"kind": "type",
+"t": 162.135,
+"text": "MARSINAH HADIR",
+"cps": 14,
+"ding": false
+},
+"ty47": {
+"kind": "type",
+"t": 164.12,
+"text": "SENIN, 3 MEI",
+"cps": 16,
+"ding": false
+},
+"ro48": {
+"kind": "roll",
+"t": 165.6,
+"t2": 167.96,
+"from": 1990,
+"to": 1993
+},
+"ty49": {
+"kind": "type",
+"t": 168.086,
+"text": "PT CPS, PORONG",
+"cps": 14,
+"ding": false
+},
+"ty50": {
+"kind": "type",
+"t": 173.68,
+"text": "JALUR PERAKITAN BERHENTI",
+"cps": 20.0,
+"ding": true
+},
+"ty51": {
+"kind": "type",
+"t": 170.54,
+"text": "150 DARI 200 BURUH",
+"cps": 15.0,
+"ding": true
+},
+"ty52": {
+"kind": "type",
+"t": 176.52,
+"text": "4 MEI: MOGOK BERLANJUT",
+"cps": 18.3,
+"ding": true
+},
+"ty53": {
+"kind": "type",
+"t": 183.134,
+"text": "PERUNDINGAN DENGAN MANAJEMEN",
+"cps": 23.3,
+"ding": true
+},
+"ty54": {
+"kind": "type",
+"t": 186.04,
+"text": "15 WAKIL BURUH",
+"cps": 14,
+"ding": false
+},
+"ty55": {
+"kind": "type",
+"t": 189.3,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty56": {
+"kind": "type",
+"t": 195.04,
+"text": "UPAH",
+"cps": 14,
+"ding": false
+},
+"ty57": {
+"kind": "type",
+"t": 198.44,
+"text": "KENDALI",
+"cps": 14,
+"ding": false
+},
+"ty58": {
+"kind": "type",
+"t": 202.466,
+"text": "RABU, 5 MEI",
+"cps": 16,
+"ding": false
+},
+"ro59": {
+"kind": "roll",
+"t": 203.66,
+"t2": 205.836,
+"from": 1990,
+"to": 1993
+},
+"ty60": {
+"kind": "type",
+"t": 205.836,
+"text": "13 BURUH",
+"cps": 14,
+"ding": false
+},
+"ty61": {
+"kind": "type",
+"t": 207.38,
+"text": "SURAT PANGGILAN",
+"cps": 14,
+"ding": true
+},
+"ty62": {
+"kind": "type",
+"t": 209.88,
+"text": "KODIM 0816 SIDOARJO",
+"cps": 15.8,
+"ding": true
+},
+"ty63": {
+"kind": "type",
+"t": 212.64,
+"text": "MARKAS MILITER",
+"cps": 14,
+"ding": false
+},
+"ty64": {
+"kind": "type",
+"t": 215.7,
+"text": "TUDUHAN: PENGHASUT MOGOK",
+"cps": 20.0,
+"ding": true
+},
+"ty65": {
+"kind": "type",
+"t": 222.92,
+"text": "PENGACARA",
+"cps": 14,
+"ding": false
+},
+"ty66": {
+"kind": "type",
+"t": 224.24,
+"text": "SERIKAT",
+"cps": 14,
+"ding": false
+},
+"ty67": {
+"kind": "type",
+"t": 228.24,
+"text": "SURAT PENGUNDURAN DIRI",
+"cps": 18.3,
+"ding": true
+},
+"ty68": {
+"kind": "type",
+"t": 237.2,
+"text": "PESANGON DISELESAIKAN DI KODIM",
+"cps": 25.0,
+"ding": true
+},
+"ty69": {
+"kind": "type",
+"t": 238.517,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty70": {
+"kind": "type",
+"t": 239.22,
+"text": "BUKAN SALAH SATU DARI 13",
+"cps": 20.0,
+"ding": true
+},
+"ty71": {
+"kind": "type",
+"t": 249.12,
+"text": "SURAT PROTES",
+"cps": 14,
+"ding": false
+},
+"ty72": {
+"kind": "type",
+"t": 249.72,
+"text": "KEPADA: PT CPS",
+"cps": 14,
+"ding": false
+},
+"ty73": {
+"kind": "type",
+"t": 253.04,
+"text": "PABRIK PT CPS, PORONG",
+"cps": 17.5,
+"ding": true
+},
+"ty74": {
+"kind": "type",
+"t": 254.24,
+"text": "KODIM SIDOARJO",
+"cps": 14,
+"ding": false
+},
+"ty75": {
+"kind": "type",
+"t": 258.16,
+"text": "\u00b1 PUKUL 22.00",
+"cps": 14,
+"ding": false
+},
+"ty76": {
+"kind": "type",
+"t": 260.88,
+"text": "TANPA SAKSI",
+"cps": 14,
+"ding": false
+},
+"ty77": {
+"kind": "type",
+"t": 263.5,
+"text": "6 MEI: LIBUR WAISAK",
+"cps": 15.8,
+"ding": true
+},
+"ty78": {
+"kind": "type",
+"t": 267.32,
+"text": "7 MEI: BURUH KEMBALI BEKERJA",
+"cps": 23.3,
+"ding": true
+},
+"ty79": {
+"kind": "type",
+"t": 269.84,
+"text": "MEJA KERJA MARSINAH",
+"cps": 15.8,
+"ding": true
+},
+"ty80": {
+"kind": "type",
+"t": 270.8,
+"text": "KOSONG",
+"cps": 14,
+"ding": false
+},
+"ty81": {
+"kind": "type",
+"t": 275.78,
+"text": "SABTU, 8 MEI",
+"cps": 16,
+"ding": false
+},
+"ro82": {
+"kind": "roll",
+"t": 277.42,
+"t2": 279.82,
+"from": 1990,
+"to": 1993
+},
+"ty83": {
+"kind": "type",
+"t": 281.5,
+"text": "PORONG",
+"cps": 14,
+"ding": false
+},
+"ty84": {
+"kind": "type",
+"t": 282.192,
+"text": "DUSUN JEGONG, DESA WILANGAN",
+"cps": 22.5,
+"ding": true
+},
+"ty85": {
+"kind": "type",
+"t": 280.62,
+"text": "\u00b1 100 KM",
+"cps": 14,
+"ding": false
+},
+"ty86": {
+"kind": "type",
+"t": 281.42,
+"text": "?",
+"cps": 14,
+"ding": false
+},
+"ty87": {
+"kind": "type",
+"t": 289.96,
+"text": "NGLUNDO (KAMPUNG HALAMAN)",
+"cps": 20.8,
+"ding": true
+},
+"ty88": {
+"kind": "type",
+"t": 294.28,
+"text": "BEBERAPA JAM PERJALANAN",
+"cps": 19.2,
+"ding": true
+},
+"ty89": {
+"kind": "type",
+"t": 298.94,
+"text": "HILANG 5 MEI > DITEMUKAN 8 MEI",
+"cps": 25.0,
+"ding": true
+},
+"ty90": {
+"kind": "type",
+"t": 285.06,
+"text": "GUBUK DI PINGGIR SAWAH",
+"cps": 18.3,
+"ding": true
+},
+"ty91": {
+"kind": "type",
+"t": 308.315,
+"text": "AUTOPSI: 2 KALI",
+"cps": 14,
+"ding": true
+},
+"ty92": {
+"kind": "type",
+"t": 309.175,
+"text": "1. RSUD NGANJUK",
+"cps": 14,
+"ding": true
+},
+"ty93": {
+"kind": "type",
+"t": 311.88,
+"text": "2. RSUD DR. SOETOMO, SURABAYA",
+"cps": 24.2,
+"ding": true
+},
+"ty94": {
+"kind": "type",
+"t": 315.833,
+"text": "HASIL AUTOPSI",
+"cps": 14,
+"ding": false
+},
+"ty95": {
+"kind": "type",
+"t": 318.82,
+"text": "TIDAK WAJAR",
+"cps": 14,
+"ding": false
+},
+"ty96": {
+"kind": "type",
+"t": 320.22,
+"text": "PENYIKSAAN BERAT",
+"cps": 14,
+"ding": true
+},
+"ty97": {
+"kind": "type",
+"t": 323.04,
+"text": "LUKA PARAH",
+"cps": 14,
+"ding": false
+},
+"ty98": {
+"kind": "type",
+"t": 326.74,
+"text": "TANDA KEKERASAN SEKSUAL",
+"cps": 19.2,
+"ding": true
+},
+"ty99": {
+"kind": "type",
+"t": 328.28,
+"text": "MAKAM MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty100": {
+"kind": "type",
+"t": 329.08,
+"text": "NGLUNDO, NGANJUK",
+"cps": 14,
+"ding": true
+},
+"ty101": {
+"kind": "type",
+"t": 335.28,
+"text": "BURUH, MAHASISWA, AKTIVIS",
+"cps": 20.8,
+"ding": true
+},
+"ty102": {
+"kind": "type",
+"t": 336.452,
+"text": "HUMAN RIGHTS WATCH",
+"cps": 15.0,
+"ding": true
+},
+"ty103": {
+"kind": "type",
+"t": 337.58,
+"text": "AMNESTY INTERNATIONAL",
+"cps": 17.5,
+"ding": true
+},
+"ty104": {
+"kind": "type",
+"t": 343.62,
+"text": "TEKANAN INTERNASIONAL",
+"cps": 17.5,
+"ding": true
+},
+"ty105": {
+"kind": "type",
+"t": 348.46,
+"text": "SIMBOL",
+"cps": 14,
+"ding": false
+},
+"ty106": {
+"kind": "type",
+"t": 352.32,
+"text": "PELAKU: ?",
+"cps": 14,
+"ding": false
+},
+"ty107": {
+"kind": "type",
+"t": 352.64,
+"text": "30 SEPTEMBER",
+"cps": 16,
+"ding": false
+},
+"ro108": {
+"kind": "roll",
+"t": 354.1,
+"t2": 356.66,
+"from": 1990,
+"to": 1993
+},
+"ty109": {
+"kind": "type",
+"t": 357.06,
+"text": "TIM TERPADU JAWA TIMUR",
+"cps": 18.3,
+"ding": true
+},
+"ty110": {
+"kind": "type",
+"t": 365.1,
+"text": "PEMILIK & STAF PT CPS",
+"cps": 17.5,
+"ding": true
+},
+"ty111": {
+"kind": "type",
+"t": 369.04,
+"text": "OLEH INTEL MILITER, BUKAN POLISI",
+"cps": 26.7,
+"ding": true
+},
+"ty112": {
+"kind": "type",
+"t": 371.487,
+"text": "PROSEDUR HUKUM: TIDAK JELAS",
+"cps": 22.5,
+"ding": true
+},
+"ty113": {
+"kind": "type",
+"t": 375.22,
+"text": "DIKRITIK LEMBAGA HAM",
+"cps": 16.7,
+"ding": true
+},
+"ty114": {
+"kind": "type",
+"t": 377.78,
+"text": "PT CPS",
+"cps": 14,
+"ding": false
+},
+"ty115": {
+"kind": "type",
+"t": 379.44,
+"text": "YUDI SUSANTO",
+"cps": 14,
+"ding": false
+},
+"ty116": {
+"kind": "type",
+"t": 380.696,
+"text": "PEMILIK PT CPS",
+"cps": 14,
+"ding": false
+},
+"ty117": {
+"kind": "type",
+"t": 382.74,
+"text": "MUTIARI",
+"cps": 14,
+"ding": false
+},
+"ty118": {
+"kind": "type",
+"t": 383.24,
+"text": "STAF PABRIK",
+"cps": 14,
+"ding": false
+},
+"ty119": {
+"kind": "type",
+"t": 385.38,
+"text": "VERSI PENYIDIK: DIRENCANAKAN PERUSAHAAN",
+"cps": 32.5,
+"ding": true
+},
+"ty120": {
+"kind": "type",
+"t": 392.98,
+"text": "PENGADILAN, 1994",
+"cps": 14,
+"ding": true
+},
+"ty121": {
+"kind": "type",
+"t": 393.954,
+"text": "SIDANG KASUS MARSINAH",
+"cps": 17.5,
+"ding": true
+},
+"ty122": {
+"kind": "type",
+"t": 396.4,
+"text": "YUDI SUSANTO",
+"cps": 14,
+"ding": false
+},
+"ty123": {
+"kind": "type",
+"t": 400.0,
+"text": "STAF: 4 - 12 TAHUN",
+"cps": 15.0,
+"ding": true
+},
+"ty124": {
+"kind": "type",
+"t": 401.88,
+"text": "KASUS SELESAI?",
+"cps": 14,
+"ding": false
+},
+"ty125": {
+"kind": "type",
+"t": 408.56,
+"text": "PENGAKUAN TERDAKWA",
+"cps": 15.0,
+"ding": true
+},
+"ty126": {
+"kind": "type",
+"t": 410.94,
+"text": "DIPAKSA, DISIKSA?",
+"cps": 14.2,
+"ding": true
+},
+"ty127": {
+"kind": "type",
+"t": 413.0,
+"text": "(MENURUT TERDAKWA)",
+"cps": 15.0,
+"ding": true
+},
+"ty128": {
+"kind": "type",
+"t": 416.16,
+"text": "REKAYASA? (KATA PENGACARA)",
+"cps": 21.7,
+"ding": true
+},
+"ty129": {
+"kind": "type",
+"t": 419.86,
+"text": "SAKSI MAHKOTA",
+"cps": 14,
+"ding": false
+},
+"ty130": {
+"kind": "type",
+"t": 420.94,
+"text": "TERDAKWA BERSAKSI MELAWAN TERDAKWA LAIN",
+"cps": 32.5,
+"ding": true
+},
+"ty131": {
+"kind": "type",
+"t": 426.8,
+"text": "ADI ANDOJO",
+"cps": 14,
+"ding": false
+},
+"ty132": {
+"kind": "type",
+"t": 426.2,
+"text": "HAKIM AGUNG",
+"cps": 14,
+"ding": false
+},
+"ty133": {
+"kind": "type",
+"t": 434.08,
+"text": "5 MEI 1993, MALAM",
+"cps": 14.2,
+"ding": true
+},
+"ty134": {
+"kind": "type",
+"t": 435.6,
+"text": "PENGADILAN TINGGI",
+"cps": 14.2,
+"ding": true
+},
+"ty135": {
+"kind": "type",
+"t": 441.46,
+"text": "MAHKAMAH AGUNG, JAKARTA",
+"cps": 19.2,
+"ding": true
+},
+"ty136": {
+"kind": "type",
+"t": 442.066,
+"text": "3 MEI",
+"cps": 16,
+"ding": false
+},
+"ro137": {
+"kind": "roll",
+"t": 442.6,
+"t2": 445.08,
+"from": 1993,
+"to": 1995
+},
+"ty138": {
+"kind": "type",
+"t": 445.091,
+"text": "TEPAT 2 TAHUN SETELAH MOGOK",
+"cps": 22.5,
+"ding": true
+},
+"ty139": {
+"kind": "type",
+"t": 447.524,
+"text": "PUTUSAN MAHKAMAH AGUNG",
+"cps": 18.3,
+"ding": true
+},
+"ty140": {
+"kind": "type",
+"t": 448.124,
+"text": "3 MEI 1995",
+"cps": 14,
+"ding": false
+},
+"ty141": {
+"kind": "type",
+"t": 449.84,
+"text": "TIDAK TERBUKTI",
+"cps": 14,
+"ding": false
+},
+"ty142": {
+"kind": "type",
+"t": 453.16,
+"text": "BEBAS DARI SEGALA DAKWAAN",
+"cps": 20.8,
+"ding": true
+},
+"ty143": {
+"kind": "type",
+"t": 456.76,
+"text": "TERDAKWA: AKHIR MIMPI BURUK",
+"cps": 22.5,
+"ding": true
+},
+"ty144": {
+"kind": "type",
+"t": 460.6,
+"text": "KELUARGA: PENANTIAN PANJANG",
+"cps": 22.5,
+"ding": true
+},
+"ty145": {
+"kind": "type",
+"t": 465.5,
+"text": "DITANGKAP",
+"cps": 14,
+"ding": false
+},
+"ty146": {
+"kind": "type",
+"t": 466.4,
+"text": "DIADILI",
+"cps": 14,
+"ding": false
+},
+"ty147": {
+"kind": "type",
+"t": 467.3,
+"text": "DIHUKUM",
+"cps": 14,
+"ding": false
+},
+"ty148": {
+"kind": "type",
+"t": 475.7,
+"text": "PEMBUNUH SEBENARNYA: MASIH BEBAS",
+"cps": 26.7,
+"ding": true
+},
+"ty149": {
+"kind": "type",
+"t": 477.215,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty150": {
+"kind": "type",
+"t": 477.515,
+"text": "?",
+"cps": 14,
+"ding": false
+},
+"ty151": {
+"kind": "type",
+"t": 481.925,
+"text": "MALAM 5 MEI, SIDOARJO",
+"cps": 17.5,
+"ding": true
+},
+"ty152": {
+"kind": "type",
+"t": 489.34,
+"text": "DUGAAN: KETERLIBATAN APARAT",
+"cps": 22.5,
+"ding": true
+},
+"ty153": {
+"kind": "type",
+"t": 492.08,
+"text": "TIDAK PERNAH DIBUKTIKAN",
+"cps": 19.2,
+"ding": true
+},
+"ty154": {
+"kind": "type",
+"t": 494.475,
+"text": "APARAT YANG DIADILI: 0",
+"cps": 18.3,
+"ding": true
+},
+"ty155": {
+"kind": "type",
+"t": 498.855,
+"text": "BERKAS KASUS MARSINAH",
+"cps": 17.5,
+"ding": true
+},
+"ty156": {
+"kind": "type",
+"t": 500.96,
+"text": "1997",
+"cps": 14,
+"ding": false
+},
+"ty157": {
+"kind": "type",
+"t": 506.964,
+"text": "PELAKU: TIDAK PERNAH DITEMUKAN",
+"cps": 25.0,
+"ding": true
+},
+"ty158": {
+"kind": "type",
+"t": 508.604,
+"text": "REFORMASI",
+"cps": 16,
+"ding": false
+},
+"ro159": {
+"kind": "roll",
+"t": 508.9,
+"t2": 511.26,
+"from": 1995,
+"to": 1998
+},
+"ty160": {
+"kind": "type",
+"t": 511.417,
+"text": "MEI 1998",
+"cps": 14,
+"ding": false
+},
+"ty161": {
+"kind": "type",
+"t": 511.9,
+"text": "ORDE BARU RUNTUH",
+"cps": 14,
+"ding": true
+},
+"ty162": {
+"kind": "type",
+"t": 517.373,
+"text": "KASUS MARSINAH: TETAP GELAP",
+"cps": 22.5,
+"ding": true
+},
+"ty163": {
+"kind": "type",
+"t": 519.08,
+"text": "SETIAP MEI",
+"cps": 14,
+"ding": false
+},
+"ty164": {
+"kind": "type",
+"t": 524.88,
+"text": "HARI BURUH",
+"cps": 14,
+"ding": false
+},
+"ty165": {
+"kind": "type",
+"t": 527.02,
+"text": "PUISI",
+"cps": 14,
+"ding": false
+},
+"ty166": {
+"kind": "type",
+"t": 527.94,
+"text": "LAGU",
+"cps": 14,
+"ding": false
+},
+"ty167": {
+"kind": "type",
+"t": 529.18,
+"text": "PENTAS TEATER",
+"cps": 14,
+"ding": false
+},
+"ty168": {
+"kind": "type",
+"t": 529.967,
+"text": "DESAKAN KE KOMNAS HAM",
+"cps": 17.5,
+"ding": true
+},
+"ty169": {
+"kind": "type",
+"t": 534.161,
+"text": "PEMERINTAH BERGANTI",
+"cps": 15.8,
+"ding": true
+},
+"ty170": {
+"kind": "type",
+"t": 536.58,
+"text": "JANJI DEMI JANJI",
+"cps": 14,
+"ding": true
+},
+"ty171": {
+"kind": "type",
+"t": 539.3,
+"text": "TERSANGKA BARU: TIDAK ADA",
+"cps": 20.8,
+"ding": true
+},
+"ty172": {
+"kind": "type",
+"t": 540.68,
+"text": "10 NOVEMBER",
+"cps": 16,
+"ding": false
+},
+"ro173": {
+"kind": "roll",
+"t": 541.88,
+"t2": 543.48,
+"from": 1998,
+"to": 2025
+},
+"ty174": {
+"kind": "type",
+"t": 544.92,
+"text": "ISTANA NEGARA",
+"cps": 14,
+"ding": false
+},
+"ty175": {
+"kind": "type",
+"t": 547.4,
+"text": "PAHLAWAN NASIONAL",
+"cps": 14.2,
+"ding": true
+},
+"ty176": {
+"kind": "type",
+"t": 550.26,
+"text": "BURUH PERTAMA PENERIMA GELAR",
+"cps": 23.3,
+"ding": true
+},
+"ty177": {
+"kind": "type",
+"t": 554.16,
+"text": "MARSINI & WIJIYATI",
+"cps": 15.0,
+"ding": true
+},
+"ty178": {
+"kind": "type",
+"t": 555.68,
+"text": "ATAS NAMA KELUARGA",
+"cps": 15.0,
+"ding": true
+},
+"ty179": {
+"kind": "type",
+"t": 565.64,
+"text": "KEADILAN: BELUM SELESAI",
+"cps": 19.2,
+"ding": true
+},
+"ty180": {
+"kind": "type",
+"t": 567.158,
+"text": "MARSINAH",
+"cps": 14,
+"ding": false
+},
+"ty181": {
+"kind": "type",
+"t": 567.558,
+"text": "1969 - 1993",
+"cps": 14,
+"ding": false
+},
+"ty182": {
+"kind": "type",
+"t": 568.6,
+"text": "PAHLAWAN NASIONAL",
+"cps": 14.2,
+"ding": true
+},
+"ty183": {
+"kind": "type",
+"t": 573.94,
+"text": "PELAKU: ?",
+"cps": 14,
+"ding": false
+}
+},
+"sfx": [
+{
+"t": 0,
+"name": "projector",
+"gain": -27,
+"loop": true
+},
+{
+"t": 2.672,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 3.232,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 3.34,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 8.4,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 9.833,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 10.393,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 19.14,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 20.14,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.182,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.226,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.272,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.322,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.375,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.433,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.497,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.57,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.656,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 20.769,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 21.04,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 21.04,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 22.6,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 23.16,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 24.44,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 24.96,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 29.28,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 31.675,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 34.997,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 39.4,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 39.91,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 39.94,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 45.87,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 46.75,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 48.92,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 49.82,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 56.36,
+"name": "pen",
+"gain": -18
+},
+{
+"t": 57.16,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 60.187,
+"name": "pen",
+"gain": -18
+},
+{
+"t": 60.887,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 61.535,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 62.095,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 67.96,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 77.8,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 78.36,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 87.08,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 88.24,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 88.94,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 89.69,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 89.69,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 93.723,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 93.723,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 93.723,
+"name": "string",
+"gain": -15
+},
+{
+"t": 97.1,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 97.85,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 97.85,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 97.85,
+"name": "string",
+"gain": -15
+},
+{
+"t": 102.73,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 102.73,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 102.73,
+"name": "string",
+"gain": -15
+},
+{
+"t": 106.81,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 108.06,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 108.22,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 111.129,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 111.449,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 127.18,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 132.56,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 133.22,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 134.25,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 135.0,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.037,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.076,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.118,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.162,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.209,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.261,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.318,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.382,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.459,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.559,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.8,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 135.8,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 139.28,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.327,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.375,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.427,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.482,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.541,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.606,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.677,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.758,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.854,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 139.978,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 140.28,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 140.28,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 142.84,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 142.877,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 142.916,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 142.958,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.002,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.049,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.101,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.158,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.222,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.299,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.399,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.64,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 143.64,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 144.74,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 145.61,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 148.06,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 157.44,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 158.06,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 163.22,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 167.086,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 167.846,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 167.98,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 168.84,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 169.04,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 170.04,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.19,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.34,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.49,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.64,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.79,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 170.94,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 171.09,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 171.24,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 171.39,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 175.87,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 176.37,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 182.984,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 184.68,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 185.68,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 185.76,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 185.84,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 185.92,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.0,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.08,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.16,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.24,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.32,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 186.4,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 187.89,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 188.2,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 189.5,
+"name": "string",
+"gain": -15
+},
+{
+"t": 193.69,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 198.674,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 202.116,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 205.136,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 205.696,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 205.856,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 208.98,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 209.69,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 221.41,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 221.93,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 223.6,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 224.74,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 226.94,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 227.94,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.02,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.1,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.18,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.26,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.34,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.42,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.5,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.58,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 228.66,
+"name": "pen",
+"gain": -22
+},
+{
+"t": 229.691,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 237.517,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 238.277,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 248.47,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 248.99,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 250.1,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 251.94,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 252.84,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 253.04,
+"name": "pen",
+"gain": -18
+},
+{
+"t": 254.24,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 256.66,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 259.612,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 259.68,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 260.372,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 262.6,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 263.35,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 267.17,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 269.09,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 269.55,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 273.007,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 275.43,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 278.832,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 279.84,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 280.22,
+"name": "pen",
+"gain": -18
+},
+{
+"t": 281.5,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 283.58,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 283.86,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 284.72,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 285.36,
+"name": "string",
+"gain": -15
+},
+{
+"t": 288.96,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 289.96,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 301.3,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 305.7,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 306.56,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 315.083,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 315.703,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 319.32,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 327.085,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 327.945,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 333.98,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 334.64,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 335.452,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 336.302,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 337.43,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 347.39,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 351.3,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 352.29,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 356.68,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 356.91,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 361.58,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 362.66,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 376.68,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 377.65,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 379.31,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 380.04,
+"name": "string",
+"gain": -15
+},
+{
+"t": 382.61,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 383.34,
+"name": "string",
+"gain": -15
+},
+{
+"t": 390.891,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 391.751,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 393.004,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 393.614,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 394.88,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 395.6,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 397.22,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.257,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.296,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.338,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.382,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.429,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.481,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.538,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.602,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.679,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 397.779,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 398.02,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 398.02,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 407.56,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 408.43,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 409.62,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 419.11,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 419.73,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 425.1,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 425.96,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 432.87,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 433.59,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 434.55,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 434.8,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 435.45,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 438.82,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 439.48,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 441.316,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 441.32,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 445.1,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 446.524,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 447.394,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 451.52,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 456.01,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 464.5,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 465.37,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 471.26,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 471.51,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 471.76,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 476.015,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 476.875,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 477.285,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 477.815,
+"name": "string",
+"gain": -15
+},
+{
+"t": 488.24,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 494.325,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 497.655,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 498.515,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 505.04,
+"name": "stamp",
+"gain": -11
+},
+{
+"t": 508.254,
+"name": "flash",
+"gain": -14
+},
+{
+"t": 510.317,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 511.177,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 511.28,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 517.404,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 518.264,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 526.27,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 526.87,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 527.79,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 528.967,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 529.03,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 529.817,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 529.817,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 534.011,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 534.011,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 534.011,
+"name": "string",
+"gain": -15
+},
+{
+"t": 535.58,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 536.43,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 536.43,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 536.43,
+"name": "string",
+"gain": -15
+},
+{
+"t": 539.15,
+"name": "pin",
+"gain": -18
+},
+{
+"t": 539.15,
+"name": "paper",
+"gain": -17
+},
+{
+"t": 539.15,
+"name": "string",
+"gain": -15
+},
+{
+"t": 539.68,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 543.5,
+"name": "stamp",
+"gain": -16
+},
+{
+"t": 543.79,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 544.4,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 553.06,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 553.92,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 566.058,
+"name": "whip",
+"gain": -16
+},
+{
+"t": 566.918,
+"name": "paper",
+"gain": -15
+},
+{
+"t": 575.31,
+"name": "whip",
+"gain": -19
+},
+{
+"t": 576.16,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.202,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.246,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.292,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.342,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.395,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.453,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.517,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.59,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.676,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 576.789,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 577.06,
+"name": "tick",
+"gain": -21
+},
+{
+"t": 577.06,
+"name": "beep",
+"gain": -24
+},
+{
+"t": 579.56,
+"name": "pen",
+"gain": -15
+},
+{
+"t": 583.54,
+"name": "stamp",
+"gain": -11
+}
+]
+}
