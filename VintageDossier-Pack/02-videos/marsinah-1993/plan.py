@@ -465,7 +465,7 @@ def shift(o, off):
         return [shift(v, off) for v in o]
     return o
 
-chapters = []; ev = {}; sfx = [{'t': 0, 'name': 'projector', 'gain': -27, 'loop': True}]; n = 0
+chapters = []; ev = {}; sfx = []; n = 0  # projector bed removed at the viewer's request (heard as background music)
 def addtype(l, base):
     global n; n += 1; ev[f'ty{n}'] = {'kind': 'type', 't': round(base + l['t'], 3), 'text': l['text'], 'cps': l['cps'], 'ding': len(l['text']) > 14}
 for k, ch in enumerate(CHS):

@@ -1286,12 +1286,6 @@
 },
 "sfx": [
 {
-"t": 0,
-"name": "projector",
-"gain": -27,
-"loop": true
-},
-{
 "t": 1.842,
 "name": "stamp",
 "gain": -16
