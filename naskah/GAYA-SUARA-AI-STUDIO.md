@@ -1,47 +1,60 @@
 # Gaya Pembicara "Stoic Core" untuk Google AI Studio (Gemini TTS)
 
-Tempel bagian **Style instructions** ke kolom gaya, lalu tempel teks naskah di kolom teks.
-Mode: **Single-speaker audio**.
+**Mode:** Single-speaker audio.
+**Cara pakai:**
+- Tempel **Style instructions** ke kolom gaya.
+- Tempel satu file teks dari `naskah/videoNN-aistudio/` ke kolom teks.
+- Generate.
 
-## Style instructions (tempel apa adanya)
+## Style instructions: versi konsisten (pakai ini)
+
+Tempel apa adanya. Jangan diubah antarbagian, satu huruf pun.
 
 ```
-Read aloud in Indonesian (Bahasa Indonesia, standard Jakarta pronunciation, not Malaysian) as the calm, warm narrator of a philosophy channel about Stoicism.
+AUDIO PROFILE
+One single narrator for a Stoic philosophy channel, speaking Bahasa Indonesia with standard Jakarta pronunciation (not Malaysian). A calm man around 50 years old with a low, warm, steady voice. He sounds like a patient mentor talking quietly to one person.
 
-Voice: a mature man in his 40s or 50s, deep and steady, intimate as if speaking to one listener late at night. Wise and reassuring, like a mentor who has lived through hardship himself. Never preachy, never theatrical.
-
-Pacing: slow and unhurried, about 125 to 130 words per minute. Take a clear breath and a pause of about one second between paragraphs. Pause briefly before and after every quotation from Seneca, Epictetus, or Marcus Aurelius, and read the quotation itself slightly slower and with more weight. After a rhetorical question, pause as if letting the listener think.
-
-Tone by moment:
-- Questions to the listener ("Pernahkah Anda..."): gentle and empathetic, as if you understand the pain.
-- Stories and historical facts: storytelling, slightly lower energy, vivid but calm.
-- Metaphors ("Bayangkan..."): soft, almost visual, give the image time to land.
-- "Latihannya..." sections: warm and practical, like friendly advice.
-- Short closing lines of each section: firm, quiet confidence, slightly slower on the final sentence.
-
-Avoid: movie-trailer drama, shouting, whispering, sing-song intonation, sounding like an advertisement or a news anchor, rushing through commas. Keep the volume and character consistent from start to finish.
+DIRECTOR'S NOTES
+Style: calm, sincere, and even. Keep one fixed emotional level for the whole text: gentle warmth with quiet confidence. Do not act out the content. Questions, quotations, stories, and closing lines are read in the same voice and the same energy, only with a natural rise for questions.
+Pacing: slow and constant, about 125 words per minute from the first sentence to the last. Never speed up or slow down across the text. Short pause at commas, a one-second pause between paragraphs, and a short pause before and after a quotation.
+Pitch and volume: the same low pitch and the same moderate volume in every sentence. No whispering, no shouting, no dramatic drops at the end of sentences.
+Consistency: this text is one part of a longer recording made in many takes. Every take must sound like the same man, in the same room, on the same day, at the same distance from the microphone.
+Avoid: theatrical or movie-trailer delivery, news-anchor or advertisement tone, sing-song intonation, emotional swings, laughter, sighs, and breathy effects.
 ```
 
-## Pelafalan nama (jika perlu, tambahkan di akhir style instructions)
+## Pengaturan wajib, sama untuk semua bagian
+
+1. **Satu suara saja untuk seluruh video.** Rekomendasi: **Charon**. Jangan ganti suara di tengah video.
+2. **Temperature tetap**, misalnya **0,6**.
+   - Makin rendah, makin seragam, tetapi bisa terdengar lebih datar.
+   - Kalau terlalu datar, naikkan sedikit, lalu pakai angka itu untuk semua bagian.
+3. **Panjang teks per generate mirip**, sekitar 1.500–3.000 karakter, yaitu satu bagian naskah.
+   - Teks yang sangat panjang cenderung berubah gaya di tengah atau terpotong.
+   - Pakai file per bagian di `naskah/videoNN-aistudio/`.
+4. **Jangan memotong di tengah bagian.** Batas file sudah di akhir paragraf.
+5. **Bandingkan setiap take dengan take pertama.** Dengarkan 10 detik awal hasil `01` dan hasil yang baru.
+   - Kalau warna suara, kecepatan, atau jarak mikrofon terasa beda, **generate ulang** bagian itu. Jangan disimpan.
+   - Biasanya 1–2 kali ulang sudah cukup.
+6. **Unduh dengan nama urut**: `01.wav`, `02.wav`, dan seterusnya.
+
+## Yang saya rapikan saat menggabungkan
+
+- **Volume:** setiap bagian dinormalkan dulu ke level yang sama, baru digabung. Bagian yang sedikit lebih keras atau pelan akan disamakan.
+- **Kecepatan:** saya ukur kecepatan bicara per bagian dari hasil transkripsi.
+  - Bagian yang meleset lebih dari ±8% dari rata-rata saya sesuaikan sedikit, tanpa mengubah nada suara.
+  - Kalau melesetnya jauh, saya kabari supaya bagian itu di-generate ulang.
+- **Jeda antarbagian:** dibuat seragam, 0,9 detik seperti biasa.
+
+## Pelafalan nama (tambahkan di akhir style instructions bila meleset)
 
 ```
 Pronounce names the Indonesian way: Seneka (SE-ne-ka), Epiktetus (e-PIK-te-tus), Markus Aurelius (MAR-kus au-RE-li-us), Stoa (STO-a), Lusilius (lu-SI-li-us), Avidius Kasius (a-VI-di-us KA-si-us), Rustikus (RUS-ti-kus), Zeus (ZE-us), Danube (DA-nu-be).
 ```
 
-## Pilihan suara
+Kalau dipakai, tambahkan di **semua** bagian, bukan hanya bagian yang meleset. Tujuannya supaya semua take memakai instruksi yang sama persis.
 
-Uji 2–3 suara dengan satu paragraf yang sama, lalu pakai satu suara untuk seluruh video.
-- **Charon**: informatif, dalam. Pilihan utama.
-- **Gacrux**: matang, cocok untuk kesan mentor.
-- **Algenib**: sedikit serak, lebih dramatis.
-- **Iapetus** atau **Sadaltager**: jernih dan berpengetahuan, lebih ringan.
+## Suara alternatif (uji dengan satu paragraf yang sama)
 
-## Pengaturan dan cara generate
-
-- **Temperature:** sekitar 0,7–1,0. Makin rendah, makin konsisten.
-- **Pakai satu suara dan style instructions yang sama untuk semua bagian.** Ini menjaga karakter suara tetap sama antarpotongan.
-- **Generate per bagian naskah, bukan satu file 10.000 karakter.** Contoh: Pembuka, Pengantar, I, II, dan seterusnya.
-  - Audio TTS yang panjang cenderung berubah gaya di tengah, atau terpotong.
-  - Bagian yang dipotong lebih pendek juga lebih mudah diulang kalau ada salah ucap.
-- **Unduh hasilnya dengan nama berurutan**, misalnya `01-pembuka.wav`, `02-pengantar.wav`, dan seterusnya. Saya akan menggabungkannya sesuai urutan naskah, seperti biasa.
-- **Jangan ikutkan penanda `[...]` dari naskah.** Pakai teks dari file `video11-elevenlabs-*.txt` yang sudah bersih.
+- **Charon:** dalam dan informatif. Pilihan utama.
+- **Gacrux:** terdengar matang, kesan mentor.
+- **Algenib:** sedikit serak, lebih dramatis, dan kurang stabil untuk naskah panjang.
