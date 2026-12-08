@@ -1,0 +1,659 @@
+{
+ "words": "/home/user/work/v11/words.json",
+ "duration": 2005.74,
+ "script": [
+  "../naskah/video11-elevenlabs-1.txt",
+  "../naskah/video11-elevenlabs-2.txt",
+  "../naskah/video11-elevenlabs-3.txt"
+ ],
+ "imgdir": "../video/public/img",
+ "voiceFile": "voice.wav",
+ "musicFile": "music.wav",
+ "musicVolume": 0.16,
+ "seed": 509,
+ "sceneLen": 7.6,
+ "maxChars": 40,
+ "replace": {},
+ "scenes": [
+  {
+   "at": "Pernahkah Anda merasa begitu lelah",
+   "img": 437860
+  },
+  {
+   "at": "Mungkin Anda pernah menangis diam-diam",
+   "img": 435981
+  },
+  {
+   "at": "Atau mungkin Anda sering membuka media sosial",
+   "img": 437658
+  },
+  {
+   "at": "Jika Anda pernah merasakan salah satu",
+   "img": 438123
+  },
+  {
+   "at": "Tetapi bagaimana jika selama ini",
+   "img": 436107
+  },
+  {
+   "at": "Ini bukan tentang berpura-pura kuat",
+   "img": 437515
+  },
+  {
+   "at": "Para filsuf Stoa punya cara",
+   "img": 438949
+  },
+  {
+   "at": "Sebelum kita mulai, jangan lupa",
+   "img": 437179
+  },
+  {
+   "at": "Alasan pertama, kita membandingkan",
+   "img": 436927
+  },
+  {
+   "at": "Alasan kedua, kita mengira",
+   "img": 436005
+  },
+  {
+   "at": "Dan alasan ketiga, ingatan kita",
+   "img": 436653
+  },
+  {
+   "at": "Dan alasan keempat, kita terlalu sering",
+   "img": 435691
+  },
+  {
+   "at": "Epictetus, seorang mantan budak",
+   "img": 437475
+  },
+  {
+   "at": "Bayangkan sebuah otot",
+   "img": 437041
+  },
+  {
+   "at": "Pernahkah Anda mengingat kembali masa-masa",
+   "img": 439333
+  },
+  {
+   "at": "Dalam Stoikisme, penderitaan tidak dipandang",
+   "img": 438670
+  },
+  {
+   "at": "Perhatikan baik-baik maksud Seneca",
+   "img": 435635
+  },
+  {
+   "at": "Epictetus sendiri adalah contoh hidup",
+   "img": 437471
+  },
+  {
+   "at": "Di kehidupan sehari-hari, kita sering lupa",
+   "img": 437099
+  },
+  {
+   "at": "Bayangkan sebuah pohon tua",
+   "img": 437998
+  },
+  {
+   "at": "Latihannya, ambil selembar kertas",
+   "img": 437636
+  },
+  {
+   "at": "Jadi, saat Anda merasa tidak sanggup lagi",
+   "img": 436535
+  },
+  {
+   "at": "Pernahkah seseorang mengatakan sesuatu",
+   "img": 436006
+  },
+  {
+   "at": "Dalam Stoikisme, kekuatan tidak diukur",
+   "img": 436941
+  },
+  {
+   "at": "Marcus Aurelius bahkan menulis bahwa kelembutan",
+   "img": 438644
+  },
+  {
+   "at": "Dan Marcus membuktikannya sendiri",
+   "img": 438129
+  },
+  {
+   "at": "Di kehidupan sehari-hari, ini terlihat dalam momen-momen kecil",
+   "img": 437895
+  },
+  {
+   "at": "Bayangkan seekor kuda",
+   "img": 435702
+  },
+  {
+   "at": "Latihannya, setiap kali Anda merasa marah",
+   "img": 437941
+  },
+  {
+   "at": "Jadi, saat Anda memilih untuk tidak membalas",
+   "img": 435707
+  },
+  {
+   "at": "Pernahkah Anda berkata",
+   "img": 436884
+  },
+  {
+   "at": "Mengapa? Karena bagi orang yang rapuh",
+   "img": 438015
+  },
+  {
+   "at": "Marcus Aurelius, orang paling berkuasa",
+   "img": 436043
+  },
+  {
+   "at": "Epictetus juga memberi nasihat yang sama",
+   "img": 437472
+  },
+  {
+   "at": "Di halaman pertama bukunya",
+   "img": 437640
+  },
+  {
+   "at": "Coba lihat di kehidupan sehari-hari. Di kantor",
+   "img": 438023
+  },
+  {
+   "at": "Bayangkan sebuah kapal yang sedang berlayar",
+   "img": 437103
+  },
+  {
+   "at": "Ketika Anda mulai bisa mengakui kesalahan",
+   "img": 437683
+  },
+  {
+   "at": "Latihannya, pikirkan satu kesalahan kecil",
+   "img": 437159
+  },
+  {
+   "at": "Jadi, saat Anda takut mengakui kesalahan",
+   "img": 435842
+  },
+  {
+   "at": "Pernahkah Anda membantu seseorang",
+   "img": 437846
+  },
+  {
+   "at": "Tetapi Anda tetap melakukannya",
+   "img": 437453
+  },
+  {
+   "at": "Marcus Aurelius menulis sebuah perumpamaan",
+   "img": 435809
+  },
+  {
+   "at": "Menjadi orang ketiga itu sangat sulit",
+   "img": 437433
+  },
+  {
+   "at": "Di kehidupan sehari-hari, ini terlihat dari orang-orang yang tetap jujur",
+   "img": 437304
+  },
+  {
+   "at": "Bayangkan seorang perawat",
+   "img": 436120
+  },
+  {
+   "at": "Bayangkan matahari",
+   "img": 436086
+  },
+  {
+   "at": "Tetapi ingatlah satu hal penting. Tetap berbuat baik",
+   "img": 437682
+  },
+  {
+   "at": "Latihannya, lakukan satu kebaikan kecil",
+   "img": 436774
+  },
+  {
+   "at": "Jadi, saat kebaikan Anda tidak dihargai",
+   "img": 436085
+  },
+  {
+   "at": "Pernahkah Anda merasa jantung berdebar",
+   "img": 436223
+  },
+  {
+   "at": "Banyak orang mengira bahwa orang yang berani",
+   "img": 438106
+  },
+  {
+   "at": "Seneca memahami ini dengan sangat baik",
+   "img": 437468
+  },
+  {
+   "at": "Coba ingat kembali semua hal",
+   "img": 435857
+  },
+  {
+   "at": "Ada satu hal lagi yang perlu Anda ketahui",
+   "img": 437514
+  },
+  {
+   "at": "Di kehidupan sehari-hari, keberanian jarang",
+   "img": 435862
+  },
+  {
+   "at": "Bayangkan seseorang yang berdiri di tepi kolam",
+   "img": 435879
+  },
+  {
+   "at": "Ketika Anda mulai melangkah meskipun takut",
+   "img": 437436
+  },
+  {
+   "at": "Latihannya, pilih satu hal kecil",
+   "img": 437755
+  },
+  {
+   "at": "Jadi, saat rasa takut datang",
+   "img": 437973
+  },
+  {
+   "at": "Pernahkah Anda menghabiskan bertahun-tahun",
+   "img": 436192
+  },
+  {
+   "at": "Lalu suatu hari, Anda berhenti melawan",
+   "img": 438951
+  },
+  {
+   "at": "Epictetus menulis salah satu nasihat",
+   "img": 438645
+  },
+  {
+   "at": "Penerimaan ini sering disalahpahami",
+   "img": 437097
+  },
+  {
+   "at": "Epictetus memberi contoh dari hidupnya sendiri",
+   "img": 436553
+  },
+  {
+   "at": "Marcus Aurelius memberi gambaran",
+   "img": 437426
+  },
+  {
+   "at": "Di kehidupan sehari-hari, ini terlihat dari orang yang kehilangan",
+   "img": 437042
+  },
+  {
+   "at": "Bayangkan Anda sedang berlayar",
+   "img": 436012
+  },
+  {
+   "at": "Ketika Anda mulai bisa menerima",
+   "img": 436455
+  },
+  {
+   "at": "Latihannya, tuliskan satu hal yang selama ini",
+   "img": 437301
+  },
+  {
+   "at": "Jadi, saat angin bertiup",
+   "img": 435599
+  },
+  {
+   "at": "Coba pikirkan sejenak",
+   "img": 435870
+  },
+  {
+   "at": "Itulah tanda ketujuh",
+   "img": 437517
+  },
+  {
+   "at": "Marcus Aurelius menulis sebuah nasihat untuk dirinya sendiri",
+   "img": 437887
+  },
+  {
+   "at": "Perhatikan, Marcus tidak menuntut",
+   "img": 437546
+  },
+  {
+   "at": "Tahukah Anda, buku Meditasi itu",
+   "img": 440727
+  },
+  {
+   "at": "Di kehidupan sehari-hari, pertumbuhan jarang",
+   "img": 437656
+  },
+  {
+   "at": "Bayangkan sebuah bibit",
+   "img": 437647
+  },
+  {
+   "at": "Mungkin saat ini Anda sedang berada di bawah tanah",
+   "img": 437079
+  },
+  {
+   "at": "Latihannya, setiap malam selama satu minggu",
+   "img": 440729
+  },
+  {
+   "at": "Jadi, saat Anda merasa tidak ada kemajuan",
+   "img": 438738
+  },
+  {
+   "at": "Kita sudah membahas tujuh tanda",
+   "img": 436831
+  },
+  {
+   "at": "Tetapi ingatlah satu hal penting. Menjadi kuat",
+   "img": 437430
+  },
+  {
+   "at": "Perhatikan juga, tidak satu pun",
+   "img": 435923
+  },
+  {
+   "at": "Jadi, mulai hari ini, cobalah",
+   "img": 437313
+  },
+  {
+   "at": "Seneca pernah berkata bahwa api",
+   "img": 437191
+  },
+  {
+   "at": "Jika video ini bermanfaat bagi Anda",
+   "img": 438551
+  },
+  {
+   "at": "Terima kasih sudah menonton",
+   "img": 436827
+  }
+ ],
+ "chapters": [
+  {
+   "at": "Sebelum masuk ke tujuh tanda itu",
+   "num": "PENGANTAR",
+   "title": "Mengapa Kita Meremehkan Diri"
+  },
+  {
+   "at": "Tanda pertama. Anda masih berdiri",
+   "num": "I",
+   "title": "Anda Masih Berdiri"
+  },
+  {
+   "at": "Tanda kedua. Anda bisa menahan",
+   "num": "II",
+   "title": "Mampu Menahan Diri"
+  },
+  {
+   "at": "Tanda ketiga. Anda bisa mengakui",
+   "num": "III",
+   "title": "Berani Mengakui Kesalahan"
+  },
+  {
+   "at": "Tanda keempat. Anda tetap berbuat",
+   "num": "IV",
+   "title": "Tetap Berbuat Baik"
+  },
+  {
+   "at": "Tanda kelima. Anda tetap melangkah",
+   "num": "V",
+   "title": "Melangkah Meskipun Takut"
+  },
+  {
+   "at": "Tanda keenam. Anda bisa menerima",
+   "num": "VI",
+   "title": "Menerima yang Tak Bisa Diubah"
+  },
+  {
+   "at": "Tanda ketujuh, dan inilah",
+   "num": "VII",
+   "title": "Terus Mencari Cara untuk Tumbuh"
+  },
+  {
+   "at": "Kita sudah membahas tujuh tanda",
+   "num": "PENUTUP",
+   "title": "Anda Lebih Kuat dari yang Anda Kira"
+  }
+ ],
+ "pool": [
+  435570,
+  435599,
+  435615,
+  435626,
+  435627,
+  435646,
+  435647,
+  435673,
+  435684,
+  435691,
+  435702,
+  435707,
+  435708,
+  435723,
+  435749,
+  435750,
+  435809,
+  435839,
+  435842,
+  435843,
+  435857,
+  435858,
+  435862,
+  435868,
+  435870,
+  435872,
+  435879,
+  435905,
+  435906,
+  435908,
+  435923,
+  435964,
+  435979,
+  435981,
+  436005,
+  436006,
+  436012,
+  436023,
+  436025,
+  436033,
+  436057,
+  436062,
+  436063,
+  436064,
+  436080,
+  436081,
+  436084,
+  436085,
+  436086,
+  436119,
+  436120,
+  436192,
+  436223,
+  436322,
+  436329,
+  436441,
+  436448,
+  436451,
+  436454,
+  436455,
+  436489,
+  436490,
+  436535,
+  436553,
+  436555,
+  436556,
+  436557,
+  436558,
+  436559,
+  436596,
+  436597,
+  436598,
+  436599,
+  436600,
+  436601,
+  436647,
+  436648,
+  436652,
+  436653,
+  436704,
+  436774,
+  436784,
+  436787,
+  436817,
+  436821,
+  436826,
+  436827,
+  436830,
+  436831,
+  436832,
+  436838,
+  436849,
+  436863,
+  436884,
+  436885,
+  436927,
+  436947,
+  436955,
+  436965,
+  436969,
+  436974,
+  436995,
+  437030,
+  437039,
+  437040,
+  437041,
+  437042,
+  437043,
+  437079,
+  437094,
+  437097,
+  437099,
+  437102,
+  437103,
+  437159,
+  437161,
+  437171,
+  437179,
+  437191,
+  437192,
+  437219,
+  437299,
+  437300,
+  437301,
+  437302,
+  437304,
+  437313,
+  437314,
+  437426,
+  437430,
+  437431,
+  437433,
+  437436,
+  437460,
+  437461,
+  437467,
+  437468,
+  437471,
+  437472,
+  437474,
+  437475,
+  437481,
+  437510,
+  437514,
+  437515,
+  437517,
+  437518,
+  437545,
+  437546,
+  437547,
+  437548,
+  437549,
+  437585,
+  437586,
+  437588,
+  437589,
+  437590,
+  437636,
+  437640,
+  437643,
+  437647,
+  437656,
+  437658,
+  437659,
+  437680,
+  437682,
+  437683,
+  437755,
+  437760,
+  437779,
+  437812,
+  437817,
+  437836,
+  437846,
+  437852,
+  437860,
+  437887,
+  437888,
+  437895,
+  437925,
+  437935,
+  437941,
+  437953,
+  437968,
+  437973,
+  437987,
+  437990,
+  437998,
+  438011,
+  438015,
+  438023,
+  438030,
+  438100,
+  438101,
+  438102,
+  438106,
+  438116,
+  438117,
+  438123,
+  438129,
+  438130,
+  438144,
+  438374,
+  438375,
+  438380,
+  438449,
+  438510,
+  438551,
+  438618,
+  438634,
+  438635,
+  438641,
+  438644,
+  438645,
+  438670,
+  438677,
+  438738,
+  438820,
+  438849,
+  438949,
+  438951,
+  439333,
+  440727,
+  440729,
+  441364,
+  441768,
+  839044,
+  901617,
+  436619,
+  436657,
+  436942,
+  436986,
+  437164,
+  437487,
+  436107,
+  435635,
+  436941,
+  436043,
+  437453
+ ]
+}
